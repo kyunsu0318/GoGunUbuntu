@@ -4,8 +4,6 @@
 
 ---
 
-# GoGunUbuntu
-
 고군우분투 팀의 **MORAI + Autoware + OpenCV 기반 자율주행 시스템 구현 프로젝트** 저장소입니다.
 
 본 프로젝트는 MORAI 시뮬레이터에서 차량 및 센서 데이터를 생성하고, ROS2를 통해 Autoware와 연동하여 **인지(Perception) → 판단/경로 계획(Planning) → 차량 제어(Control)** 과정을 구현하는 것을 목표로 한다.
