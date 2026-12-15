@@ -1,0 +1,2017 @@
+[
+  {
+    "idx": "B1256W000001",
+    "link_id_list": [
+      "A2256W000241"
+    ],
+    "road_id": "4000232",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -35.49434522151908,
+      -366.195977999556,
+      31.318920707794124
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000002",
+    "link_id_list": [
+      "A2256W000241"
+    ],
+    "road_id": "4000232",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -35.83958769522394,
+      -365.85001111650854,
+      31.319755187419638
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000003",
+    "link_id_list": [
+      "A2256W000369"
+    ],
+    "road_id": "4000179",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -10.188634392998965,
+      -295.9377216396937,
+      34.30977726496772
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000004",
+    "link_id_list": [
+      "A2256W000369"
+    ],
+    "road_id": "4000179",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -9.856982704488015,
+      -295.71238224102456,
+      34.273184964600304
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000005",
+    "link_id_list": [
+      "A2256W000748"
+    ],
+    "road_id": "4000694",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -121.70080834697,
+      -431.3863875186071,
+      30.79688027768804
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000006",
+    "link_id_list": [
+      "A2256W000441"
+    ],
+    "road_id": "4000101",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -91.86413302680552,
+      -556.7335583994361,
+      31.016847201516637
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000007",
+    "link_id_list": [
+      "A2256W000241"
+    ],
+    "road_id": "4000232",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -35.66866545300187,
+      -366.0212919989583,
+      31.779603285883155
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000008",
+    "link_id_list": [
+      "A2256W000336"
+    ],
+    "road_id": "4000162",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -107.29994791462113,
+      -366.25235282683224,
+      31.324080248676726
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000013",
+    "link_id_list": [
+      "A2256W000424"
+    ],
+    "road_id": "4000111",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      76.78790528041661,
+      -347.9147168478495,
+      31.542742033986425
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000014",
+    "link_id_list": [
+      "A2256W000369"
+    ],
+    "road_id": "4000179",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -12.427857403387467,
+      -297.51496230659245,
+      30.66294642738426
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000016",
+    "link_id_list": [
+      "A2256W000424"
+    ],
+    "road_id": "4000111",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      72.31710745051404,
+      -347.9135620465777,
+      31.453401188895274
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000030",
+    "link_id_list": [
+      "A2256W001076"
+    ],
+    "road_id": "4000466",
+    "type": "indication",
+    "sub_type": "228",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -285.39032978093263,
+      -468.64713206675515,
+      30.639180526583292
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000041",
+    "link_id_list": [],
+    "road_id": "",
+    "type": "marker",
+    "sub_type": "499",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      85.84946669879847,
+      386.9751817478982,
+      30.487134695030356
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.4,
+    "width": 0.4,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000067",
+    "link_id_list": [
+      "A2256W000403"
+    ],
+    "road_id": "4000118",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -380.5560803874662,
+      373.5248178511157,
+      31.13921104850059
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000068",
+    "link_id_list": [
+      "A2256W000743"
+    ],
+    "road_id": "4000685",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -211.3133499949876,
+      574.032456032102,
+      30.824115966366712
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000069",
+    "link_id_list": [
+      "A2256W000861"
+    ],
+    "road_id": "4000598",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -332.10193924954643,
+      -7.568901940834451,
+      31.79301061012061
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000070",
+    "link_id_list": [
+      "A2256W000861"
+    ],
+    "road_id": "4000598",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -332.09056912254556,
+      -7.568557776896796,
+      31.165352051614956
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000071",
+    "link_id_list": [],
+    "road_id": "",
+    "type": "indication",
+    "sub_type": "214",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      107.56396785567202,
+      -742.4325349391113,
+      31.533476167991765
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000072",
+    "link_id_list": [],
+    "road_id": "",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      107.50270474506016,
+      -742.4120059689537,
+      33.67430530690591
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000078",
+    "link_id_list": [
+      "A2256W000124"
+    ],
+    "road_id": "4000316",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -395.18079592617676,
+      -176.47404056972533,
+      31.544279204973478
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000081",
+    "link_id_list": [
+      "A2256W000336"
+    ],
+    "road_id": "4000162",
+    "type": "indication",
+    "sub_type": "228",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -153.86006950393306,
+      -446.84280115725335,
+      30.321481408509044
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000082",
+    "link_id_list": [
+      "A2256W000128"
+    ],
+    "road_id": "4000860",
+    "type": "indication",
+    "sub_type": "228",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -150.14395165954664,
+      -512.8549908348789,
+      30.499554944151583
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000083",
+    "link_id_list": [
+      "A2256W000220"
+    ],
+    "road_id": "4000204",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -55.5285067210793,
+      -106.9836140745632,
+      31.194028286479924
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000084",
+    "link_id_list": [
+      "A2256W000324"
+    ],
+    "road_id": "4000132",
+    "type": "indication",
+    "sub_type": "212",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -79.2698262224966,
+      -365.773528568062,
+      30.91799581891558
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000085",
+    "link_id_list": [
+      "A2256W001081"
+    ],
+    "road_id": "4000869",
+    "type": "indication",
+    "sub_type": "228",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -269.0421258083126,
+      -517.0031789953974,
+      29.85534818157992
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000087",
+    "link_id_list": [
+      "A2256W000367"
+    ],
+    "road_id": "4000157",
+    "type": "indication",
+    "sub_type": "213",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      7.3355010691428255,
+      -170.34560859483258,
+      30.911122045885566
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000088",
+    "link_id_list": [
+      "A2256W001081"
+    ],
+    "road_id": "4000869",
+    "type": "indication",
+    "sub_type": "228",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -207.1125987459551,
+      -505.3991463322131,
+      30.121784865697634
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000089",
+    "link_id_list": [
+      "A2256W000955"
+    ],
+    "road_id": "4000942",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -334.38931233224116,
+      392.1723443384957,
+      31.20431254428477
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000090",
+    "link_id_list": [
+      "A2256W000955"
+    ],
+    "road_id": "4000942",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -334.39516713914185,
+      392.1714448950124,
+      31.843021540544832
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000091",
+    "link_id_list": [
+      "A2256W001211"
+    ],
+    "road_id": "4000905",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -332.9638919340542,
+      192.3046998149042,
+      31.263997054227975
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000092",
+    "link_id_list": [
+      "A2256W001211"
+    ],
+    "road_id": "4000905",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -332.9261986626236,
+      192.30512795606035,
+      31.838777895883975
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000099",
+    "link_id_list": [
+      "A2256W001057"
+    ],
+    "road_id": "4000482",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -290.4852218187525,
+      -739.1880460579978,
+      31.275811893839116
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000100",
+    "link_id_list": [
+      "A2256W001076"
+    ],
+    "road_id": "4000466",
+    "type": "marker",
+    "sub_type": "227",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -285.4136671343677,
+      -468.6519468670415,
+      30.017815370183005
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.4,
+    "width": 0.4,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000110",
+    "link_id_list": [
+      "A2256W001057"
+    ],
+    "road_id": "4000482",
+    "type": "indication",
+    "sub_type": "228",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -290.47579199376133,
+      -739.2184515297097,
+      30.70891693011175
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000119",
+    "link_id_list": [],
+    "road_id": "",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      107.5504543526467,
+      -742.4398004177067,
+      32.31872886186668
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000121",
+    "link_id_list": [
+      "A2256W000124"
+    ],
+    "road_id": "4000316",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -395.21147010488636,
+      -176.47078515090146,
+      32.39294227851248
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000122",
+    "link_id_list": [
+      "A2256W000403"
+    ],
+    "road_id": "4000118",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -380.5186664801487,
+      373.51714920901236,
+      31.94775034214911
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000129",
+    "link_id_list": [
+      "A2256W000234"
+    ],
+    "road_id": "4000241",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -25.690291951002937,
+      -269.80577836929115,
+      30.847539420584315
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000130",
+    "link_id_list": [
+      "A2256W000353"
+    ],
+    "road_id": "4000148",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -96.29013886294368,
+      -287.7893496051555,
+      30.084683829086394
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000132",
+    "link_id_list": [
+      "A2256W000201"
+    ],
+    "road_id": "4000215",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -51.74776575892397,
+      -35.36698432189317,
+      30.748162202673722
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000133",
+    "link_id_list": [
+      "A2256W000329"
+    ],
+    "road_id": "4000135",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -115.19621939681679,
+      -300.96136618992927,
+      30.772674152311847
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000134",
+    "link_id_list": [
+      "A2256W000214"
+    ],
+    "road_id": "4000252",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -109.62335750781867,
+      -269.7457777220774,
+      30.087372902378533
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000135",
+    "link_id_list": [
+      "A2256W000353"
+    ],
+    "road_id": "4000148",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -96.26563492403547,
+      -287.7364474629509,
+      30.823863452272747
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000136",
+    "link_id_list": [
+      "A2256W000329"
+    ],
+    "road_id": "4000135",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -115.21608652199475,
+      -300.9438423375628,
+      30.016964912724173
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000141",
+    "link_id_list": [
+      "A2256W000220"
+    ],
+    "road_id": "4000204",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -55.508089177484194,
+      -106.98217152967342,
+      31.68176622242188
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000142",
+    "link_id_list": [
+      "A2256W000232"
+    ],
+    "road_id": "4000254",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -22.827169232274876,
+      -319.14679676107625,
+      31.168582164438686
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000143",
+    "link_id_list": [
+      "A2256W000217"
+    ],
+    "road_id": "4000200",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -62.39487927573178,
+      -261.70229908575874,
+      30.7740167188778
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000144",
+    "link_id_list": [
+      "A2256W000228"
+    ],
+    "road_id": "4000235",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -48.778973438981176,
+      -312.1660535177619,
+      31.043685247002642
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000145",
+    "link_id_list": [
+      "A2256W000446"
+    ],
+    "road_id": "4000140",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      51.966288417619786,
+      -458.08317984400253,
+      30.392221935046237
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000146",
+    "link_id_list": [
+      "A2256W000136"
+    ],
+    "road_id": "4000924",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -115.99048647994798,
+      343.11675046549874,
+      30.7378640817307
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000147",
+    "link_id_list": [
+      "A2256W000128"
+    ],
+    "road_id": "4000860",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -150.12324349052483,
+      -512.8519876823527,
+      30.99891208795811
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000148",
+    "link_id_list": [
+      "A2256W000128"
+    ],
+    "road_id": "4000860",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -132.8245798678847,
+      -534.8975399402119,
+      30.403342077832338
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000149",
+    "link_id_list": [
+      "A2256W000148"
+    ],
+    "road_id": "4000767",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -101.5679223050429,
+      329.56376150397386,
+      30.68083276136333
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000150",
+    "link_id_list": [
+      "A2256W000351"
+    ],
+    "road_id": "4000124",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -43.93742593154432,
+      -282.42475671420505,
+      30.959949640073624
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000151",
+    "link_id_list": [
+      "A2256W000844"
+    ],
+    "road_id": "4000563",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -102.19590687689823,
+      357.48688835806115,
+      30.647758411800282
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000152",
+    "link_id_list": [
+      "A2256W000150"
+    ],
+    "road_id": "4000882",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -88.1239188026016,
+      343.0019553533466,
+      30.571976754734997
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000153",
+    "link_id_list": [
+      "A2256W000241"
+    ],
+    "road_id": "4000232",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -26.539616332158403,
+      -349.1443216499756,
+      31.010092799559462
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000154",
+    "link_id_list": [
+      "A2256W000324"
+    ],
+    "road_id": "4000132",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -39.73374145701961,
+      -371.93347923997965,
+      30.841263996188818
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000155",
+    "link_id_list": [
+      "A2256W000214"
+    ],
+    "road_id": "4000252",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -109.6561345514262,
+      -269.7094820555861,
+      30.785007525889
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000156",
+    "link_id_list": [
+      "A2256W000610"
+    ],
+    "road_id": "4000728",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -71.66710129037529,
+      0.029095973751452675,
+      30.813652640896713
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000157",
+    "link_id_list": [
+      "A2256W000355"
+    ],
+    "road_id": "4000149",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -64.07305987499828,
+      -288.4428974004807,
+      30.78005003971431
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000158",
+    "link_id_list": [
+      "A2256W000341"
+    ],
+    "road_id": "4000163",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -43.520324770309664,
+      -247.7644681053436,
+      30.803953126468766
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000159",
+    "link_id_list": [
+      "A2256W000208"
+    ],
+    "road_id": "4000205",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -43.935371140442946,
+      -9.491153052038271,
+      30.764509808473793
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000160",
+    "link_id_list": [
+      "A2256W000336"
+    ],
+    "road_id": "4000162",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -153.8718357507734,
+      -446.8329951180906,
+      30.809340283436644
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000169",
+    "link_id_list": [
+      "A2256W001081"
+    ],
+    "road_id": "4000869",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -207.11364177447751,
+      -505.3970804597473,
+      30.633036197202184
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000171",
+    "link_id_list": [
+      "A2256W000239"
+    ],
+    "road_id": "4000246",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -58.91159662847555,
+      -322.68841531488107,
+      31.19423766301052
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000172",
+    "link_id_list": [
+      "A2256W000335"
+    ],
+    "road_id": "4000127",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -70.4686981921626,
+      -329.8564308484665,
+      31.075347173348234
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000175",
+    "link_id_list": [],
+    "road_id": "",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -414.7417178609037,
+      -208.33459459938126,
+      31.664771228941902
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000213",
+    "link_id_list": [
+      "A2256W000847"
+    ],
+    "road_id": "4000562",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -46.945537283820656,
+      372.03845390037384,
+      30.850901915824036
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000215",
+    "link_id_list": [
+      "A2256W000857"
+    ],
+    "road_id": "4000607",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -115.49435079938017,
+      410.2401917356077,
+      30.725291829449546
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000217",
+    "link_id_list": [
+      "A2256W000717"
+    ],
+    "road_id": "4000660",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -121.39699680322836,
+      -10.734560939535868,
+      30.768967515485294
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000220",
+    "link_id_list": [
+      "A2256W000525"
+    ],
+    "road_id": "4000800",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -91.65437958373022,
+      -457.97459778060806,
+      30.720259390547458
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000221",
+    "link_id_list": [
+      "A2256W000717"
+    ],
+    "road_id": "4000660",
+    "type": "indication",
+    "sub_type": "228",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -111.44863640614993,
+      -10.870894421180708,
+      30.784991302465343
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000222",
+    "link_id_list": [
+      "A2256W001150"
+    ],
+    "road_id": "4000661",
+    "type": "indication",
+    "sub_type": "228",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -151.03859660687073,
+      105.15484635633157,
+      30.817577297328146
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000231",
+    "link_id_list": [
+      "A2256W000128"
+    ],
+    "road_id": "4000860",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -154.3052020650453,
+      -487.9456960237843,
+      30.767676811644133
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000232",
+    "link_id_list": [
+      "A2256W000239"
+    ],
+    "road_id": "4000246",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -57.37386374723679,
+      -320.31758489955166,
+      34.691794578715054
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000233",
+    "link_id_list": [
+      "A2256W000282"
+    ],
+    "road_id": "4000166",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      5.618973455595551,
+      92.58083368674852,
+      33.86959510039179
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000236",
+    "link_id_list": [
+      "A2256W000239"
+    ],
+    "road_id": "4000246",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -57.18071822576083,
+      -320.00768842002964,
+      34.681047679479526
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000238",
+    "link_id_list": [
+      "A2256W001194"
+    ],
+    "road_id": "4000765",
+    "type": "regulatory",
+    "sub_type": "299",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -152.61687071450578,
+      -12.081697366068397,
+      30.871081369601598
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000239",
+    "link_id_list": [
+      "A2256W001176"
+    ],
+    "road_id": "4000902",
+    "type": "indication",
+    "sub_type": "399",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -213.69151603844708,
+      -444.5535143538582,
+      31.016222508009378
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.6,
+    "width": 0.6,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  },
+  {
+    "idx": "B1256W000240",
+    "link_id_list": [
+      "A2256W001176"
+    ],
+    "road_id": "4000902",
+    "type": "warning",
+    "sub_type": "199",
+    "dynamic": false,
+    "orientation": "+",
+    "point": [
+      -204.84979345020506,
+      -455.25350768284835,
+      31.09162633543003
+    ],
+    "value": 0,
+    "country": "KR",
+    "z_offset": 2.1,
+    "height": 0.73,
+    "width": 0.9,
+    "type_def": "mgeo",
+    "ref_crosswalk_id": "",
+    "heading": 0,
+    "info": ""
+  }
+]
