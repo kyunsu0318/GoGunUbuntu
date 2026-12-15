@@ -1,0 +1,501 @@
+#!/usr/bin/env python3
+"""Bounded Autoware path-following commissioning candidate, MORAI SIM ONLY.
+Uses official Autoware operation/motion services, a private trial actuator topic,
+and existing V4 parked handoff. Does not grant production release or clear latch.
+Requires a reviewed simulation-only test scope; no physical vehicle connection.
+"""
+import argparse, hashlib, importlib.util, json, math, multiprocessing as mp
+import os, signal, subprocess, sys, time
+from pathlib import Path
+
+H=Path.home(); TOOLS=H/'morai_ws/tools'; DOWNLOADS=H/'Downloads'
+V4=DOWNLOADS/'city30_commissioning_handoff_v4.py'
+V4_SHA='f9d545875c5d7dcc0307d1c15aedc18b241520348bab258342f62ede392f5edc'
+CONVERTER_SHA='856a3c61d3e529bbd91e94b9a31a6e86e72831cf026022c033e0bf2dca7016a0'
+OLD=TOOLS/'morai_vehicle_interface_v5_city30_parked_producer.py'
+EXPECTED=TOOLS/'kcity_city/city30_final_review_1797142625121323453/city30_release_1797146685363937348.json'
+CMD='/city30_commissioning/ctrl_cmd'; NAME='morai_vehicle_interface_v5'
+CAP=3.; MAX=3.5; MOTION_SEC=8.; MAX_TRAVEL=4.; HEARTBEAT=.6
+TOPICS={'cmd':'/control/command/control_cmd','ego':'/ego_vehicle_status',
+ 'gear':'/vehicle/status/gear_status','pause':'/control/vehicle_cmd_gate/is_paused',
+ 'op':'/system/operation_mode/state','gate':'/control/vehicle_cmd_gate/operation_mode',
+ 'mrm':'/system/fail_safe/mrm_state','emergency':'/control/command/emergency_cmd',
+ 'holding':'/system/emergency_holding','plan':'/planning/trajectory',
+ 'route':'/planning/mission_planning/route','limit':'/planning/scenario_planning/current_max_velocity',
+ 'motion':'/api/motion/state','odom':'/localization/kinematic_state',
+ 'api_mode':'/api/operation_mode/state','availability':'/system/operation_mode/availability',
+ 'transition_debug':'/control/autoware_operation_mode_transition_manager/debug_info'}
+
+def require(x,msg):
+    if not x: raise RuntimeError(msg)
+
+def module_v4():
+    require(V4.is_file() and hashlib.sha256(V4.read_bytes()).hexdigest()==V4_SHA,'V4 source missing/changed')
+    spec=importlib.util.spec_from_file_location('city30_v4_dependency',V4)
+    mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod);return mod
+
+def verify_converter():
+    f=TOOLS/'morai_command_converter.py'
+    require(f.is_file() and hashlib.sha256(f.read_text().rstrip('\n').encode()).hexdigest()==CONVERTER_SHA,'actual V5 converter differs from reviewed source')
+
+def finite_command(v,a,s,converter):
+    require(all(map(math.isfinite,(v,a,s))) and v>=0 and abs(s)<=math.radians(35),'invalid Autoware command')
+    # Preserve the existing project's converter, including conservative brake on deceleration.
+    d=converter(velocity_ms=v,acceleration_ms2=a,steering_rad=s,max_steering_rad=math.radians(35),max_speed_kmh=CAP)
+    fields=('velocity','accel','brake','front_steer','rear_steer')
+    require(all(math.isfinite(float(d[k])) for k in fields),'invalid converted fields')
+    require((d['longl_cmd_type']==1 and tuple(d[k] for k in fields)==(0.,0.,1.,0.,0.)) or
+            (d['longl_cmd_type']==2 and 0<d['velocity']<=CAP and d['accel']==d['brake']==d['rear_steer']==0. and abs(d['front_steer'])<=1.),'invalid converted contract')
+    return d
+
+def speed(m):return math.hypot(float(m.velocity.x),float(m.velocity.y),float(m.velocity.z))*3.6
+
+def position(m):return tuple(float(getattr(m.position,k)) for k in ('x','y','z'))
+
+def stationary(m):return m is not None and math.isfinite(speed(m)) and speed(m)<.05 and .9<=float(m.brake)<=1.
+
+def path_error(odom,plan):
+    require(odom.header.frame_id and odom.header.frame_id==plan.header.frame_id,'odometry/trajectory frame mismatch')
+    p=odom.pose.pose.position;xy=(float(p.x),float(p.y))
+    pts=[(float(q.pose.position.x),float(q.pose.position.y)) for q in plan.points]
+    require(len(pts)>5 and all(math.isfinite(x) for q in [xy,*pts] for x in q),'invalid path geometry')
+    best=math.inf
+    for a,b in zip(pts,pts[1:]):
+        dx,dy=b[0]-a[0],b[1]-a[1];norm=dx*dx+dy*dy
+        t=max(0.,min(1.,((xy[0]-a[0])*dx+(xy[1]-a[1])*dy)/norm)) if norm>0 else 0.
+        best=min(best,math.hypot(xy[0]-a[0]-t*dx,xy[1]-a[1]-t*dy))
+    return best
+
+def endpoint_names(n,t,sub=False):
+    f=n.get_subscriptions_info_by_topic if sub else n.get_publishers_info_by_topic
+    return [(e.node_namespace,e.node_name.lower()) for e in f(t)]
+
+def trial_graph(n,owner=True):
+    sim=('/', 'moraisimnode'); old=('/', 'city30_parked_single_writer')
+    return (endpoint_names(n,CMD)==([('/',NAME)] if owner else []) and
+            endpoint_names(n,CMD,True)==[sim] and
+            sim not in endpoint_names(n,'/ctrl_cmd',True) and
+            endpoint_names(n,'/ctrl_cmd')==[old] and endpoint_names(n,TOPICS['ego'])==[sim])
+
+def pause_client():
+    sys.path.insert(0,str(H/'morai_ws/morai_grpc_official/scripts/lib/grpc/src/proto'))
+    import grpc
+    from morai.common import enum_pb2,type_pb2,result_pb2
+    channel=grpc.insecure_channel('127.0.0.1:7789')
+    grpc.channel_ready_future(channel).result(timeout=2)
+    rpc=channel.unary_unary('/morai_sim_api.simulation.Simulation/Pause',request_serializer=type_pb2.Empty.SerializeToString,response_deserializer=result_pb2.Result.FromString)
+    return channel,lambda:rpc(type_pb2.Empty(),timeout=1.5).status==enum_pb2.STATUS_CODE_SUCCESS
+
+SERVICE = "/control/control_mode_request"
+V5_TOPICS = ("/vehicle/status/control_mode", "/morai/city30/validated_final_cmd", "/morai/v5/candidate_ctrl_cmd")
+
+def v5_graph(n, probe):
+    nodes = sorted(n.get_node_names_and_namespaces())
+    pubs = {t: endpoint_names(n,t) for t in V5_TOPICS}
+    services = dict(n.get_service_names_and_types())
+    servers = []
+    errors = []
+    # The global list also contains client-only service names in Humble.
+    # Per-node SERVER enumeration and actual server availability are independent
+    # checks; the probe never makes a service request.
+    for name, ns in sorted(set(nodes)):
+        try:
+            by_node = dict(n.get_service_names_and_types_by_node(name, ns))
+            if SERVICE in by_node:
+                servers.append([ns, name, sorted(by_node[SERVICE])])
+        except Exception as exc:
+            errors.append([ns, name, type(exc).__name__])
+    return {'pubs': pubs, 'v5_nodes': nodes.count((NAME,'/')),
+            'mode_name_listed': SERVICE in services,
+            'mode_servers': servers, 'mode_server_ready': bool(probe.service_is_ready()),
+            'graph_errors': errors}
+
+
+def v5_graph_empty(g):
+    return (not any(g['pubs'].values()) and g['v5_nodes'] == 0
+            and not g['mode_servers'] and g['mode_server_ready'] is False
+            and not g['graph_errors'])
+
+
+def v5_graph_expected(g):
+    return (g['v5_nodes'] == 1 and g['mode_server_ready'] is True
+            and g['mode_servers'] == [['/',NAME,['autoware_vehicle_msgs/srv/ControlModeCommand']]]
+            and not g['graph_errors']
+            and all(x == [('/',NAME)] for x in g['pubs'].values()))
+
+
+
+def wait_v5(h, probe, producer, expected, seconds=35.):
+    end=time.monotonic()+seconds; stable=None; last=None
+    while time.monotonic()<end:
+        h.rclpy.spin_once(h.n,timeout_sec=.05)
+        g=v5_graph(h.n,probe); matches=producer.find()
+        require(len(matches)<=1,'multiple parked V5 processes')
+        if g!=last:
+            print('V5 GRAPH:',json.dumps(g),'parked_processes:',len(matches),flush=True);last=g
+        ok=(len(matches)==1 and v5_graph_expected(g)) if expected else (not matches and v5_graph_empty(g))
+        if ok:
+            stable=time.monotonic() if stable is None else stable
+            if time.monotonic()-stable>=1.:return
+        else:stable=None
+    raise RuntimeError(('original V5 graph not confirmed' if expected else 'actual V5 endpoints/server not retired')+'; no duplicate producer; last='+repr(last))
+
+
+class Inputs:
+    def __init__(self,n,keys):
+        self.n=n;self.keys=keys;self.data={};self.subs={};self.gids={}
+    def discover(self):
+        from rosidl_runtime_py.utilities import get_message
+        from rclpy.qos import QoSProfile
+        types=dict(self.n.get_topic_names_and_types())
+        for k in self.keys:
+            if k in self.subs:continue
+            topic=TOPICS[k];eps=self.n.get_publishers_info_by_topic(topic)
+            if len(eps)!=1 or len(types.get(topic,[]))!=1:continue
+            q=eps[0].qos_profile;self.gids[k]=tuple(eps[0].endpoint_gid)
+            self.subs[k]=self.n.create_subscription(get_message(types[topic][0]),topic,
+                lambda m,k=k:self.data.update({k:(time.monotonic(),m)}),
+                QoSProfile(depth=5,reliability=q.reliability,durability=q.durability))
+    def get(self,k,ttl=None):
+        if k not in self.data:return None
+        t,m=self.data[k];eps=self.n.get_publishers_info_by_topic(TOPICS[k])
+        if len(eps)!=1 or tuple(eps[0].endpoint_gid)!=self.gids[k]:return None
+        return m if ttl is None or 0<=time.monotonic()-t<ttl else None
+    def mode(self,mode,enabled):
+        for k,ttl in [('op',None),('gate',.5)]:
+            m=self.get(k,ttl)
+            if m is None or m.mode!=mode or bool(m.is_autoware_control_enabled)!=enabled or m.is_in_transition:return False
+        return True
+    def safe(self,route_ids):
+        # State-change-only pause/op/route/limit are tied to the original live endpoint;
+        # periodically published safety/command/ego/plan/gear must be fresh.
+        ages={'cmd':.5,'ego':.5,'gear':1.,'pause':None,'op':None,'gate':.5,'mrm':.5,'emergency':.5,'holding':.5,'plan':1.,'odom':.5,'route':None,'limit':None}
+        d={k:self.get(k,ttl) for k,ttl in ages.items()}
+        missing=[k for k,m in d.items() if m is None]
+        if missing:return False,'missing/stale/replaced:'+','.join(missing)
+        try:
+            from autoware_vehicle_msgs.msg import GearReport
+            m=d['mrm'];e=d['ego'];l=float(d['limit'].max_velocity)
+            ok=(m.state==m.NORMAL and m.behavior==m.NONE and not d['emergency'].emergency and not d['holding'].is_holding
+              and d['gear'].report==GearReport.DRIVE and math.isfinite(speed(e)) and speed(e)<=MAX
+              and all(map(math.isfinite,position(e))) and math.isfinite(float(e.brake)) and 0<=e.brake<=1
+              and path_error(d['odom'],d['plan'])<=1.0 and 0<=l<=CAP/3.6+1e-5
+              and [int(s.preferred_primitive.id) for s in d['route'].segments]==route_ids)
+            return ok,'ok' if ok else 'MRM/emergency/gear/speed/route/plan/limit not valid'
+        except (ValueError,TypeError,AttributeError,OverflowError) as exc:return False,repr(exc)
+
+def trial_writer(pipe,route_ids):
+    n=pub=None; ros=None; channel=None; pause=None; state='BOOT'; last_parent=time.monotonic()
+    fault=None; approved=False; armed=False; go=False; peak=0.; drive_count=0; max_path_error=0.; origin=None; start=None; stop_since=None; stop_samples=0; last_stop_rx=None; last_beat=0.; last_pub=0.; travelled=0.
+    try:
+        pipe.send(dict(state='BOOT'));v4=module_v4(); latch,original=v4.check_environment();channel,pause=pause_client()
+        verify_converter();sys.path.insert(0,str(TOOLS));from morai_command_converter import build_morai_command
+        import rclpy as ros
+        from rclpy.node import Node
+        from morai_ros2_msgs.msg import CtrlCmd
+        from autoware_vehicle_msgs.msg import ControlModeReport
+        from autoware_vehicle_msgs.srv import ControlModeCommand
+        ros.init(args=[]);n=Node(NAME);inputs=Inputs(n,[k for k in TOPICS if k not in ('motion','api_mode','availability','transition_debug')])
+        mode_pub=n.create_publisher(ControlModeReport,'/vehicle/status/control_mode',10)
+        def mode_request(req,res):
+            nonlocal approved,fault
+            res.success=False
+            if req.mode==ControlModeCommand.Request.MANUAL:
+                approved=False
+                res.success=stationary(inputs.get('ego',.5));return res
+            if req.mode==ControlModeCommand.Request.AUTONOMOUS:
+                ok,_=inputs.safe(route_ids);p=inputs.get('pause')
+                approved=bool(armed and not fault and not go and ok and p is not None and p.data and stationary(inputs.get('ego',.5)) and trial_graph(n) and time.monotonic()-last_parent<HEARTBEAT)
+                res.success=approved
+            return res
+        srv=n.create_service(ControlModeCommand,'/control/control_mode_request',mode_request)
+        deadline=time.monotonic()+12
+        while time.monotonic()<deadline:
+            ros.spin_once(n,timeout_sec=.03);inputs.discover()
+            if time.monotonic()-last_beat>=.2:pipe.send(dict(state='DISCOVERY'));last_beat=time.monotonic()
+            if trial_graph(n,False) and inputs.get('ego',.5) is not None:break
+            if pipe.poll():
+                msg=pipe.recv();last_parent=time.monotonic();require(msg=='HEARTBEAT','unexpected setup input')
+        else:raise RuntimeError('test graph not exclusive or ego missing')
+        pub=n.create_publisher(CtrlCmd,CMD,10)
+        def brake():
+            m=CtrlCmd();m.header.stamp=n.get_clock().now().to_msg();m.longl_cmd_type=1;m.brake=1.;pub.publish(m)
+        deadline=time.monotonic()+3
+        while not trial_graph(n) and time.monotonic()<deadline:
+            ros.spin_once(n,timeout_sec=.03)
+            if time.monotonic()-last_beat>=.2:pipe.send(dict(state='DISCOVERY'));last_beat=time.monotonic()
+            if pipe.poll():
+                msg=pipe.recv();last_parent=time.monotonic();require(msg=='HEARTBEAT','unexpected setup input')
+        require(trial_graph(n),'test graph discovery failed')
+        state='PARKED';ready_since=None
+        while True:
+            ros.spin_once(n,timeout_sec=.01);now=time.monotonic();inputs.discover()
+            while pipe.poll():
+                msg=pipe.recv();last_parent=now
+                if msg=='ARM':
+                    require(state=='READY' and not fault,'ARM before ready');armed=True;state='ARMED'
+                elif msg=='GO':
+                    require(armed and approved and not fault and not go and state=='ARMED' and stationary(inputs.get('ego',.5)),'GO without official control approval/stationary brake');go=True;start=now;origin=position(inputs.get('ego',.5));state='DRIVE'
+                elif msg=='HOLD':
+                    armed=False;go=False;approved=False;state='STOPPING';stop_since=None;stop_samples=0;last_stop_rx=None
+                elif msg=='EXIT':
+                    require(state=='STOPPED','EXIT without stop');return
+                elif msg!='HEARTBEAT':raise RuntimeError('unknown parent instruction')
+            ok,reason=inputs.safe(route_ids);ego=inputs.get('ego',.5)
+            if now-last_parent>=HEARTBEAT:raise RuntimeError('parent heartbeat lost')
+            require(latch.read_bytes()==original,'project latch changed')
+            require(trial_graph(n),'trial actuator graph changed')
+            if ego is not None and (not math.isfinite(speed(ego)) or speed(ego)>MAX):raise RuntimeError('trial overspeed/invalid feedback')
+            if state=='PARKED':
+                if stationary(ego):
+                    ready_since=now if ready_since is None else ready_since
+                    if now-ready_since>=.5:state='BRAKE_READY'
+                else:ready_since=None
+            if state=='BRAKE_READY' and ok and inputs.mode(1,False) and bool(inputs.get('pause').data):state='READY'
+            if state=='READY' and not ok:state='BRAKE_READY'
+            if state in ('BRAKE_READY','READY','ARMED') and not stationary(ego):
+                fault='movement or brake loss before GO';armed=False;approved=False;go=False;state='STOPPING'
+            if state in ('ARMED','DRIVE') and not ok:
+                fault=reason;armed=False;approved=False;go=False;state='STOPPING'
+            if state=='DRIVE':
+                require(ego is not None,'ego lost')
+                travelled=max(travelled,math.dist(origin,position(ego)));peak=max(peak,speed(ego));max_path_error=max(max_path_error,path_error(inputs.get('odom',.5),inputs.get('plan',1.)))
+                p=inputs.get('pause')
+                if not inputs.mode(2,True) or p is None or p.data:
+                    fault='official drive mode/gate lost';go=False;armed=False;approved=False;state='STOPPING'
+                elif now-start>=MOTION_SEC or travelled>=MAX_TRAVEL:
+                    go=False;armed=False;approved=False;state='STOPPING'
+            if state=='STOPPING':
+                if stationary(ego):
+                    rx=inputs.data['ego'][0]
+                    if rx!=last_stop_rx:
+                        last_stop_rx=rx;stop_samples+=1;stop_since=rx if stop_since is None else stop_since
+                    if stop_samples>=3 and rx-stop_since>=.5:state='STOPPED'
+                else:stop_since=None;stop_samples=0;last_stop_rx=None
+            if now-last_pub>=.04:
+                if state=='DRIVE' and go and approved:
+                    c=inputs.get('cmd',.5);require(c is not None,'gated command missing')
+                    d=finite_command(float(c.longitudinal.velocity),float(c.longitudinal.acceleration),float(c.lateral.steering_tire_angle),build_morai_command)
+                    m=CtrlCmd();m.header.stamp=n.get_clock().now().to_msg()
+                    for k,v in d.items():setattr(m,k,v)
+                    pub.publish(m)
+                    if d['longl_cmd_type']==2:drive_count+=1
+                else:brake()
+                m=ControlModeReport();m.stamp=n.get_clock().now().to_msg();m.mode=ControlModeReport.AUTONOMOUS if approved else (ControlModeReport.MANUAL if stationary(ego) else ControlModeReport.NOT_READY);mode_pub.publish(m);last_pub=now
+            if now-last_beat>=.1:
+                pipe.send(dict(state=state,reason=fault or reason,peak=peak,travel=travelled,drive_count=drive_count,max_path_error_m=max_path_error,speed=None if ego is None else speed(ego),brake=None if ego is None else float(ego.brake),approved=approved));last_beat=now
+    except BaseException as exc:
+        fault=repr(exc)
+        try:pipe.send(dict(state='FAULT',reason=fault,peak=peak,travel=travelled))
+        except Exception:pass
+        # Keep existing single test publisher braking before Pause where possible.
+        if n is not None and pub is not None:
+            try:
+                until=time.monotonic()+1.5
+                while time.monotonic()<until and trial_graph(n):
+                    brake();ros.spin_once(n,timeout_sec=.02)
+                    if stationary(inputs.get('ego',.5)):break
+            except Exception:pass
+        if pause is not None:
+            try:pause()
+            except Exception:pass
+        raise
+    finally:
+        if n is not None:n.destroy_node()
+        if ros is not None:ros.try_shutdown()
+        if channel is not None:channel.close()
+        pipe.close()
+
+class Producer:
+    def __init__(self,v4):self.v4=v4;self.saved=None;self.retired=False
+    def find(self):
+        out=[]
+        for p in Path('/proc').iterdir():
+            if not p.name.isdigit():continue
+            try:
+                if p.stat().st_uid!=os.getuid():continue
+                a=[os.fsdecode(x) for x in (p/'cmdline').read_bytes().split(b'\0') if x]
+                if a and str(OLD) in a[1:] and Path(a[0]).name.startswith('python'):out.append((p,a))
+            except OSError:pass
+        return out
+    def retire(self):
+        matches=self.find();require(len(matches)==1,'original producer not unique')
+        p,a=matches[0];pid=int(p.name);token=self.v4.Handoff.token(pid)
+        require(token is not None,'original producer absent')
+        env=dict(os.fsdecode(x).split('=',1) for x in (p/'environ').read_bytes().split(b'\0') if b'=' in x)
+        self.saved=(pid,token,a,env,os.readlink(p/'cwd'))
+        require(self.v4.Handoff.token(pid)==token,'producer identity changed')
+        os.kill(pid,signal.SIGINT);self.retired=True
+        deadline=time.monotonic()+8
+        while self.v4.Handoff.token(pid)==token and time.monotonic()<deadline:time.sleep(.05)
+        require(self.v4.Handoff.token(pid)!=token,'original producer did not exit; do not start duplicate')
+    def restore(self):
+        if not self.retired:return True
+        if self.find():return len(self.find())==1
+        pid,token,a,env,cwd=self.saved
+        require(self.v4.Handoff.token(pid)!=token,'original producer still alive')
+        log=H/'morai_ws/state/city30_autoware_commissioning_restore.log'
+        with log.open('a') as f:p=subprocess.Popen(a,env=env,cwd=cwd,stdin=subprocess.DEVNULL,stdout=f,stderr=subprocess.STDOUT,start_new_session=True)
+        time.sleep(.5);return p.poll() is None
+
+class Supervisor:
+    def __init__(self,h,pipe,proc):
+        self.h=h;self.n=h.n;self.pipe=pipe;self.proc=proc;self.last=None;self.hb=time.monotonic();self.sent=0.;self.inputs=Inputs(self.n,['op','gate','pause','motion','ego','api_mode','availability','transition_debug']);self.active=True;self.cleanup=False
+    def poll(self):
+        self.h.rclpy.spin_once(self.n,timeout_sec=.01);self.inputs.discover();now=time.monotonic()
+        while self.pipe.poll():
+            self.last=self.pipe.recv();self.hb=now
+            if self.last.get('state')=='FAULT':raise RuntimeError(self.last['reason'])
+        require(self.proc.is_alive() and now-self.hb<(3. if self.last is None or self.last.get('state') in ('BOOT','DISCOVERY') else .6),'test writer heartbeat/process lost')
+        if now-self.sent>=.08:self.pipe.send('HEARTBEAT');self.sent=now
+    def wait(self,fn,seconds,label):
+        end=time.monotonic()+seconds
+        while time.monotonic()<end:
+            self.poll()
+            if fn():return
+            if not self.cleanup and self.last is not None and self.last.get('state')=='STOPPED' and self.last.get('reason') not in (None,'ok'):
+                raise RuntimeError(label+': '+str(self.last.get('reason')))
+        raise RuntimeError(label+' timed out; last='+repr(self.last))
+    def service(self,name,seconds=5.):
+        from rosidl_runtime_py.utilities import get_service
+        types=dict(self.n.get_service_names_and_types());require(len(types.get(name,[]))==1,'missing/ambiguous service '+name)
+        cls=get_service(types[name][0]);c=self.n.create_client(cls,name)
+        try:
+            self.wait(c.service_is_ready,3.,name+' ready');future=c.call_async(cls.Request());self.wait(future.done,seconds,name)
+            r=future.result();require(r is not None,'service no response '+name)
+            if hasattr(r,'status'):require(r.status.success,name+' rejected: '+str(r.status))
+            if hasattr(r,'success'):require(r.success,name+' rejected')
+            print('OFFICIAL SERVICE PASS:',name,flush=True)
+        finally:self.n.destroy_client(c)
+    def state(self,s):return self.last is not None and self.last.get('state')==s
+    def mode(self,mode,enabled):
+        api=self.inputs.get('api_mode');return self.inputs.mode(mode,enabled) and api is not None and api.mode==mode and bool(api.is_autoware_control_enabled)==enabled and not api.is_in_transition
+    def ready(self,mode):
+        p=self.inputs.get('pause');a=self.inputs.get('availability',1.);d=self.inputs.get('transition_debug',1.)
+        return self.mode(mode,False) and p is not None and p.data and stationary(self.inputs.get('ego',.5)) and a is not None and a.autonomous and d is not None and d.is_all_ok and all(self.inputs.get(k) is not None and self.inputs.get(k).is_autonomous_mode_available for k in ('op','gate','api_mode'))
+
+def run():
+    v4=module_v4();latch,original=v4.check_environment()
+    require(EXPECTED.is_file(),'expected route release file missing')
+    route_ids=json.loads(EXPECTED.read_text())['main_route_ids'];require(isinstance(route_ids,list) and len(route_ids)>0,'invalid route IDs')
+    require(OLD.is_file(),'parked producer file missing');verify_converter()
+    producer=Producer(v4);require(len(producer.find())==1,'parked producer not unique')
+    channel,pause=pause_client();h=None;s=None;proc=None;parent=None;probe=None;report={'version':'2-server-graph-fix','scope':'MORAI-only temporary Autoware commissioning; original production latch retained','production_drive_authorized':False,'relay_death_brake_verified':False,'trial_pass':False,'parked_restored':False}
+    try:
+        h=v4.Handoff(pause,latch,original)
+        from autoware_vehicle_msgs.srv import ControlModeCommand
+        probe=h.n.create_client(ControlModeCommand,SERVICE)
+        h.request_pause()
+        require(h.wait_parked(10),'initial parked command/feedback not confirmed')
+        wait_v5(h,probe,producer,True,15.)
+        print('ORIGINAL V5 SERVER CONFIRMED',flush=True)
+        h.begin();producer.retire()
+        wait_v5(h,probe,producer,False)
+        require(not producer.find() and v5_graph_empty(v5_graph(h.n,probe)),'V5 endpoints reappeared; no duplicate started')
+        print('OLD V5 SERVER RETIRED | CLIENT-ONLY SERVICE NAME ALLOWED',flush=True)
+        ctx=mp.get_context('spawn');parent,child=ctx.Pipe();proc=ctx.Process(target=trial_writer,args=(child,route_ids));proc.start();child.close();s=Supervisor(h,parent,proc)
+        s.wait(lambda:s.state('BRAKE_READY') or s.state('READY'),25.,'initial brake and stationary feedback')
+        print('BRAKE CONFIRMED | full brake held; Autoware readiness will be checked before official enable.',flush=True)
+        print('Close settings, confirm clear simulator roadway, ESC once. Only after visible Pause disappears type START (CANCEL cancels).',flush=True)
+        s.wait(lambda:v4.tty_ack('START',0),600.,'operator START')
+        s.wait(lambda:s.state('READY') and s.ready(1),15.,'stationary route and operation availability');s.service('/api/operation_mode/change_to_autonomous');s.wait(lambda:s.ready(2),10.,'selected autonomous mode and enable readiness')
+        parent.send('ARM');s.wait(lambda:s.state('ARMED'),2.,'temporary interface armed')
+        s.service('/api/operation_mode/enable_autoware_control');s.wait(lambda:s.mode(2,True) and s.last.get('approved') is True,10.,'official control approval')
+        from autoware_adapi_v1_msgs.msg import MotionState
+        def starting():
+            m=s.inputs.get('motion',1.);p=s.inputs.get('pause');return m is not None and m.state==MotionState.STARTING and p is not None and p.data and stationary(s.inputs.get('ego',.5))
+        s.wait(starting,6.,'official STARTING')
+        s.service('/api/motion/accept_start');s.wait(lambda:s.inputs.get('pause') is not None and not s.inputs.get('pause').data,4.,'gate unpaused after official approval')
+        parent.send('GO');print('AUTOWARE 3 KM/H BOUNDED PATH TRIAL STARTED',flush=True)
+        s.wait(lambda:s.state('STOPPED'),MOTION_SEC+5.,'bounded path and stop')
+        report['measurements']=s.last;require(s.last.get('reason')=='ok' and s.last['peak']>=2.5 and s.last['travel']>=.5 and s.last['drive_count']>0 and s.last['max_path_error_m']<=1.0,'target motion or safe normal stop not achieved')
+        report['trial_pass']=True;print('AUTOWARE BOUNDED PATH TRIAL PASS',s.last,flush=True)
+    except BaseException as exc:
+        report['fault']=repr(exc);print('TRIAL FAILED:',repr(exc),flush=True)
+    finally:
+        # Hold and observe actual stop before pausing whenever test writer is still available.
+        if s is not None and proc.is_alive():
+            try:
+                s.cleanup=True;parent.send('HOLD');s.wait(lambda:s.state('STOPPED'),4.,'actual stop before pause')
+                # Official gate pause is stateful; disable control and restore stop mode.
+                from rosidl_runtime_py.utilities import get_service
+                name='/control/vehicle_cmd_gate/set_pause';types=dict(h.n.get_service_names_and_types());cls=get_service(types[name][0]);c=h.n.create_client(cls,name)
+                try:
+                    s.wait(c.service_is_ready,2.,'set_pause service');req=cls.Request();key=next(k for k in ('pause','data') if k in req.get_fields_and_field_types());setattr(req,key,True);f=c.call_async(req);s.wait(f.done,3.,'gate pause');require(f.result() is not None,'gate pause response missing')
+                finally:h.n.destroy_client(c)
+                s.service('/api/operation_mode/disable_autoware_control');s.service('/api/operation_mode/change_to_stop');s.wait(lambda:s.mode(1,False) and s.inputs.get('pause') is not None and s.inputs.get('pause').data,6.,'official stop mode restored')
+                report['official_stop_restored']=True
+            except BaseException as exc:report['stop_error']=repr(exc)
+        try:report['pause_ack']=pause()
+        except BaseException as exc:report['pause_error']=repr(exc)
+        if s is not None and proc.is_alive():
+            try:parent.send('EXIT');proc.join(2.)
+            except Exception:pass
+            if proc.is_alive():proc.terminate();proc.join(2.)
+        if proc is not None:
+            report['writer_exitcode']=proc.exitcode
+            if proc.is_alive():report['stop_error']='trial writer still alive; manual pause and review required'
+        if h is not None:
+            try:
+                require(proc is None or not proc.is_alive(),'trial writer still alive')
+                # Wait for test V5 endpoints to leave the graph before restoring original.
+                # If the original process is still present, never spawn a replacement.
+                require(probe is not None,'server probe unavailable; no producer restart')
+                if producer.retired and not producer.find():
+                    wait_v5(h,probe,producer,False)
+                    require(not producer.find() and v5_graph_empty(v5_graph(h.n,probe)),'V5 endpoints reappeared; no duplicate started')
+                else:
+                    wait_v5(h,probe,producer,True,15.)
+                require(producer.restore(),'producer restart failed')
+                wait_v5(h,probe,producer,True,25.)
+                report['producer_restored']=True
+                report['parked_restored']=h.restore()
+            except BaseException as exc:report['restore_error']=repr(exc);print('RESTORE FAILED | KEEP MORAI PAUSED:',repr(exc),flush=True)
+            finally:
+                if probe is not None:h.n.destroy_client(probe)
+                h.close()
+        if parent is not None:parent.close()
+        channel.close();report['original_latch_preserved']=latch.is_file() and latch.read_bytes()==original
+        out=H/f'city30_autoware_commissioning_{time.time_ns()}.json';out.write_text(json.dumps(report,indent=2,allow_nan=False));print('REPORT:',out);print(json.dumps(report,indent=2))
+    return 0 if all(report.get(k) for k in ('trial_pass','parked_restored','official_stop_restored','pause_ack','original_latch_preserved')) and report.get('writer_exitcode')==0 else 1
+
+def selftest():
+    # This tests conversion contracts only; it cannot certify ROS/DDS or the mode transition.
+    def converter(**k):
+        v=k['velocity_ms'];a=k['acceleration_ms2'];s=k['steering_rad']
+        if v<=.01 or a<-.01:return dict(longl_cmd_type=1,velocity=0.,accel=0.,brake=1.,front_steer=0.,rear_steer=0.)
+        return dict(longl_cmd_type=2,velocity=min(v*3.6,k['max_speed_kmh']),accel=0.,brake=0.,front_steer=-s/k['max_steering_rad'],rear_steer=0.)
+    assert finite_command(1.,.1,.1,converter)['velocity']==3.
+    assert finite_command(0.,0.,0.,converter)['brake']==1.
+    assert finite_command(.5,-.1,0.,converter)['brake']==1.
+    for v,a,s in [(-1,0,0),(math.nan,0,0),(1,0,1.)]:
+        try:finite_command(v,a,s,converter)
+        except RuntimeError:pass
+        else:raise AssertionError('invalid command accepted')
+    from types import SimpleNamespace as N
+    q=lambda x,y:N(pose=N(position=N(x=x,y=y)))
+    h=N(frame_id='map');plan=N(header=h,points=[q(i,0) for i in range(6)])
+    od=N(header=h,pose=N(pose=N(position=N(x=2.5,y=.4))))
+    assert math.isclose(path_error(od,plan),.4)
+    od.header=N(frame_id='odom')
+    try:path_error(od,plan)
+    except RuntimeError:pass
+    else:raise AssertionError('frame mismatch accepted')
+    print('8/8 synthetic conversion/geometry cases PASS; ROS integration not executed')
+    empty=dict(pubs={t:[] for t in V5_TOPICS},v5_nodes=0,mode_name_listed=True,mode_servers=[],mode_server_ready=False,graph_errors=[])
+    expected=dict(empty,pubs={t:[('/',NAME)] for t in V5_TOPICS},v5_nodes=1,mode_servers=[['/',NAME,['autoware_vehicle_msgs/srv/ControlModeCommand']]],mode_server_ready=True)
+    cases=[(empty,True,False),(dict(empty,mode_name_listed=False),True,False),(dict(empty,mode_server_ready=True),False,False),(dict(empty,mode_servers=expected['mode_servers']),False,False),(dict(empty,graph_errors=[['/','node','error']]),False,False),(dict(empty,v5_nodes=1),False,False),(dict(empty,pubs=expected['pubs']),False,False),(expected,False,True),(dict(expected,mode_server_ready=False),False,False),(dict(expected,mode_servers=[['/','other',['autoware_vehicle_msgs/srv/ControlModeCommand']]]),False,False),(dict(expected,v5_nodes=2),False,False),(dict(expected,graph_errors=[['/','node','error']]),False,False)]
+    for g,e,r in cases:
+        assert v5_graph_empty(g)==e and v5_graph_expected(g)==r
+    print('12/12 synthetic V5 server-graph cases PASS; no ROS or MORAI commands')
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__);g=p.add_mutually_exclusive_group(required=True);g.add_argument('--self-test',action='store_true');g.add_argument('--sim-only-trial',action='store_true');a=p.parse_args()
+    if a.self_test:selftest();sys.exit(0)
+    # An explicit separate commissioning scope is required, not production release.
+    print('MORAI SIM ONLY. Original production latch remains blocked. Requires approved test scope, clear road, manual Pause, and existing healthy parked monitor. Never use a physical vehicle.')
+    v4=module_v4();print('Type MORAI SIM ONLY to acknowledge (CANCEL cancels).',flush=True)
+    deadline=time.monotonic()+600
+    while time.monotonic()<deadline:
+        if v4.tty_ack('MORAI SIM ONLY',.2):sys.exit(run())
+    sys.exit('operator acknowledgement timeout')
