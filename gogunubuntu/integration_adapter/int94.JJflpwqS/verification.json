@@ -1,0 +1,54 @@
+{
+  "status": "PARTIAL",
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false,
+  "archive_frame_events": {
+    "frame": 9,
+    "map": 1,
+    "diagnostics": 1
+  },
+  "last_native_ego_ns": 1797367180533411969,
+  "planner_probe_file_mtime_ns": 1797367188884969245,
+  "planner_perception_input_at_probe": {
+    "publishers": 0,
+    "types": [
+      "autoware_perception_msgs/msg/PredictedObjects"
+    ]
+  },
+  "native_stationary_map_comparison": {
+    "lanelet": "5043853",
+    "xy_to_center_m": 0.02652210604227895,
+    "z_minus_center_m": -0.00107534642890883,
+    "heading_delta_deg": 1.6376970871207135
+  },
+  "h2_prefab_bbox_width_height_length_m": [
+    1.1382453441619873,
+    0.6232914924621582,
+    1.638014316558838
+  ],
+  "h2_prefab_sha256": "dceb7a5771ea3cec330ff1803123ae0e06cd878394ce630d7927684b85ca813a",
+  "stored_lidar_pose": {
+    "x": "0.425",
+    "y": "0.021",
+    "z": "0.600"
+  },
+  "stored_lidar_rpy_deg": {
+    "roll": "0.000",
+    "pitch": "0.000",
+    "yaw": "0.000"
+  },
+  "stored_lidar_frame": "Lidar3D-4",
+  "live_pose_pivot_lidar_tf_and_erp42_param_match": "UNVERIFIED",
+  "reported_existing_ground_filter_hz": [
+    8.56,
+    9.65
+  ],
+  "live_cloud_comparison_and_detection": "NOT_RUN_DOCKER_ACCESS_DENIED",
+  "original_frame_recording_cause": "UNDETERMINED; later planner probe confirms planning graph still running",
+  "adapter_verification": [
+    "shell and Python syntax",
+    "PointCloud2 metadata and statistics",
+    "frame recording",
+    "RViz MarkerArray construction and ROS serialization"
+  ]
+}

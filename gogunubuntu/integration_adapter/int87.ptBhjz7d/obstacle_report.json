@@ -1,0 +1,1469 @@
+{
+  "obstacle_position_m": 28.0,
+  "baseline_stop_m": 59.99999999999999,
+  "obstacle_stop_m": 59.99999999999999,
+  "baseline": [
+    {
+      "s": 0.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 0.5000000000000003,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 1.0000000000000007,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 1.500000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 2.0000000000000013,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 2.499999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 2.9999999999999987,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 3.4999999999999987,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 3.9999999999999987,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 4.499999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 4.999999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 5.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 6.000000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 6.500000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 7.000000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 7.500000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 8.000000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 8.500000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 9.000000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 9.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 9.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 10.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 11.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 11.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 12.000000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 12.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 12.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 13.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 13.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 14.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 14.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 15.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 15.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 16.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 17.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 17.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 18.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 18.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 19.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 19.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 19.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 20.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 21.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 21.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 22.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 22.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 23.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 23.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 24.000000000000004,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 24.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 24.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 25.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 26.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 26.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 26.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 27.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 28.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 28.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 29.000000000000004,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 29.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 29.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 30.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 31.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 31.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 31.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 32.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 33.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 33.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 34.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 34.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 35.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 35.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 36.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 36.50000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 37.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 37.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 38.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 38.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 39.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 39.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 39.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 40.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 40.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 41.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 42.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 42.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 43.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 43.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 44.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 44.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 45.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 45.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 46.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 46.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 47.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 47.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 48.00000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 48.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 48.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 49.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 49.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 50.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 50.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 51.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 52.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 52.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 53.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 53.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 53.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 54.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 55.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 55.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 56.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 56.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 57.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 57.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 58.00000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 58.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 58.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 59.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 59.99999999999999,
+      "velocity_mps": 0.0
+    }
+  ],
+  "blocked": [
+    {
+      "s": 0.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 0.5000000000000003,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 1.0000000000000007,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 1.500000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 2.0000000000000013,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 2.499999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 2.9999999999999987,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 3.4999999999999987,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 3.9999999999999987,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 4.499999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 4.999999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 5.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 6.000000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 6.500000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 7.000000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 7.500000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 8.000000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 8.500000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 9.000000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 9.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 9.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 10.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 11.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 11.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 12.000000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 12.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 12.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 13.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 13.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 14.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 14.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 15.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 15.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 16.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 17.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 17.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 18.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 18.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 19.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 19.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 19.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 20.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 21.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 21.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 22.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 22.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 23.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 23.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 24.000000000000004,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 24.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 24.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 25.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 26.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 26.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 26.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 27.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 28.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 28.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 29.000000000000004,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 29.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 29.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 30.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 31.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 31.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 31.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 32.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 33.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 33.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 34.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 34.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 35.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 35.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 36.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 36.50000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 37.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 37.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 38.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 38.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 39.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 39.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 39.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 40.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 40.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 41.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 42.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 42.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 43.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 43.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 44.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 44.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 45.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 45.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 46.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 46.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 47.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 47.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 48.00000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 48.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 48.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 49.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 49.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 50.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 50.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 51.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 52.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 52.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 53.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 53.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 53.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 54.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 55.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 55.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 56.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 56.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 57.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 57.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 58.00000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 58.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 58.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 59.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 59.99999999999999,
+      "velocity_mps": 0.0
+    }
+  ],
+  "cleared": [
+    {
+      "s": 0.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 0.5000000000000003,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 1.0000000000000007,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 1.500000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 2.0000000000000013,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 2.499999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 2.9999999999999987,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 3.4999999999999987,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 3.9999999999999987,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 4.499999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 4.999999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 5.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 6.000000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 6.500000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 7.000000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 7.500000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 8.000000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 8.500000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 9.000000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 9.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 9.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 10.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 11.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 11.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 12.000000000000002,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 12.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 12.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 13.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 13.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 14.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 14.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 15.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 15.999999999999998,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 16.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 17.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 17.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 18.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 18.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 19.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 19.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 19.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 20.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 21.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 21.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 22.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 22.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 23.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 23.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 24.000000000000004,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 24.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 24.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 25.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 26.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 26.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 26.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 27.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 28.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 28.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 29.000000000000004,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 29.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 29.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 30.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 31.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 31.499999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 31.999999999999996,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 32.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 33.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 33.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 34.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 34.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 35.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 35.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 36.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 36.50000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 37.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 37.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 38.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 38.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 39.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 39.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 39.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 40.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 40.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 41.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 42.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 42.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 43.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 43.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 44.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 44.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 45.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 45.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 46.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 46.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 47.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 47.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 48.00000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 48.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 48.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 49.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 49.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 50.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 50.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 51.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 52.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 52.49999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 53.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 53.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 53.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 54.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 55.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 55.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 56.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 56.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 57.0,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 57.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 58.00000000000001,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 58.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 58.99999999999999,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 59.5,
+      "velocity_mps": 4.0
+    },
+    {
+      "s": 59.99999999999999,
+      "velocity_mps": 0.0
+    }
+  ],
+  "clear_stop_m": 59.99999999999999,
+  "obstacle_source": "synthetic_pointcloud",
+  "predicted_objects_empty": true,
+  "synthetic_inputs": true,
+  "test_only": true,
+  "driving_permitted": false
+}

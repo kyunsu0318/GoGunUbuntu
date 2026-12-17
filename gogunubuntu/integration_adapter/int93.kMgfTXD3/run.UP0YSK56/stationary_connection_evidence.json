@@ -1,0 +1,54 @@
+{
+  "native_graph": {
+    "kind": "native_graph",
+    "sent_ns": 1797367180493164377,
+    "control_writers": [],
+    "types": {
+      "/ego_vehicle_status": [
+        "morai_ros2_msgs/msg/EgoVehicleStatus"
+      ],
+      "/object_status": [
+        "morai_ros2_msgs/msg/ObjectStatusList"
+      ],
+      "/traffic_light_status": [
+        "morai_ros2_msgs/msg/GetTrafficLightStatus"
+      ]
+    },
+    "ego_publishers": 1,
+    "object_publishers": 1,
+    "signal_publishers": 1
+  },
+  "ego": {
+    "kind": "ego",
+    "sent_ns": 1797367180533411969,
+    "position": [
+      -14.04735279083252,
+      -223.94190979003906,
+      28.461830139160156,
+      1.0929288208032204
+    ],
+    "frame": "MoraiInfo",
+    "ego_id": 0,
+    "raw_speed_mps": 2.4037327240358787e-05,
+    "estimate": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "stopped_for_s": 7.8679598859998805
+  },
+  "map_comparison": {
+    "lanelet": "5043853",
+    "xy_to_center_m": 0.02652210604227895,
+    "z_minus_center_m": -0.00107534642890883,
+    "heading_delta_deg": 1.6376970871207135
+  },
+  "native_stationary_samples_confirmed": true,
+  "native_object_boxes": 0,
+  "native_signal_codes_observed": {
+    "C1256W000045": 16
+  },
+  "coordinates_corrected": false,
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false
+}

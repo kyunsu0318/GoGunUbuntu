@@ -1,0 +1,11 @@
+{
+  "obstacle_distance_m": 61.99512563883405,
+  "fresh_path_messages": 21,
+  "candidate_messages": 0,
+  "final_path_deviation_m": 0.0,
+  "candidate_deviation_m": null,
+  "synthetic_inputs": true,
+  "avoidance_verified": false,
+  "lane_change_verified": false,
+  "driving_permitted": false
+}

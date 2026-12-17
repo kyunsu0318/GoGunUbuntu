@@ -1,0 +1,7 @@
+{
+  "event": "observer_health",
+  "observed_ns": 1797418694859623378,
+  "pid": 12150,
+  "wchan": "futex_wait_queue",
+  "diagnostics_mtime_ns": 1797418693966456163
+}

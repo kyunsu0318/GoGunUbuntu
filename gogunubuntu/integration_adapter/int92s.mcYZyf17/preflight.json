@@ -1,0 +1,17 @@
+{
+  "status": "PARTIAL",
+  "synthetic_map_and_routing": "PASS_REUSED_INT92R",
+  "normal_lane_change_final_and_running_module": "PASS_REUSED_INT92R",
+  "normal_lane_change_candidate_publication": "EMPTY_IN_OBSERVED_RUNNING_STATE",
+  "archived_parked_behavior": "LATERAL_AVOIDANCE_AND_RETURN_OBSERVED",
+  "archived_parked_collision_avoidance_test": "INVALID_BASELINE_NO_OVERLAP",
+  "parked_overlap_retest": "NOT_RUN",
+  "avoidance_by_lane_change_retest": "NOT_RUN",
+  "obstacle_response_integration": "INCOMPLETE",
+  "runtime_blocker": "Docker socket access denied",
+  "real_kcity_avoidance": "UNVERIFIED",
+  "pcd_registration": "UNRESOLVED",
+  "real_erp42_dimensions": "UNVERIFIED",
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false
+}

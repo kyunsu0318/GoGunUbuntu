@@ -1,0 +1,12 @@
+{
+  "map_received": true,
+  "planner": [],
+  "planner_inputs": {},
+  "planner_parameters_read_only": {},
+  "topic_counts": {},
+  "abl_module_evidence": [],
+  "abl_exclusion_messages": [],
+  "abl_exclusion": "UNDETERMINED",
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false
+}

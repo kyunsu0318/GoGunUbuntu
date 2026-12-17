@@ -1,0 +1,249 @@
+{
+  "direct_reasons": [
+    {
+      "stamp": {
+        "sec": 1797360865,
+        "nanosec": 113339734
+      },
+      "reason": "FURTHER_THAN_THRESHOLD",
+      "fields": "ratio:0.00 [-]\nlateral:0.00 [m]\nclip:false [-]\nnecessity:false [-]\nstoppable:false [-]\nstop_factor:inf [m]\nmove_time:0.00 [s]\nstop_time:9.40 [s]\n",
+      "position": {
+        "x": -34.07097867093612,
+        "y": 180.3266864451964,
+        "z": 29.216984126971955
+      }
+    },
+    {
+      "stamp": {
+        "sec": 1797360865,
+        "nanosec": 213393389
+      },
+      "reason": "FURTHER_THAN_THRESHOLD",
+      "fields": "ratio:0.00 [-]\nlateral:0.00 [m]\nclip:false [-]\nnecessity:false [-]\nstoppable:false [-]\nstop_factor:inf [m]\nmove_time:0.00 [s]\nstop_time:9.50 [s]\n",
+      "position": {
+        "x": -34.07097867093612,
+        "y": 180.3266864451964,
+        "z": 29.216984126971955
+      }
+    },
+    {
+      "stamp": {
+        "sec": 1797360865,
+        "nanosec": 313319323
+      },
+      "reason": "FURTHER_THAN_THRESHOLD",
+      "fields": "ratio:0.00 [-]\nlateral:0.00 [m]\nclip:false [-]\nnecessity:false [-]\nstoppable:false [-]\nstop_factor:inf [m]\nmove_time:0.00 [s]\nstop_time:9.60 [s]\n",
+      "position": {
+        "x": -34.07097867093612,
+        "y": 180.3266864451964,
+        "z": 29.216984126971955
+      }
+    },
+    {
+      "stamp": {
+        "sec": 1797360865,
+        "nanosec": 413537685
+      },
+      "reason": "FURTHER_THAN_THRESHOLD",
+      "fields": "ratio:0.00 [-]\nlateral:0.00 [m]\nclip:false [-]\nnecessity:false [-]\nstoppable:false [-]\nstop_factor:inf [m]\nmove_time:0.00 [s]\nstop_time:9.70 [s]\n",
+      "position": {
+        "x": -34.07097867093612,
+        "y": 180.3266864451964,
+        "z": 29.216984126971955
+      }
+    },
+    {
+      "stamp": {
+        "sec": 1797360865,
+        "nanosec": 513312893
+      },
+      "reason": "FURTHER_THAN_THRESHOLD",
+      "fields": "ratio:0.00 [-]\nlateral:0.00 [m]\nclip:false [-]\nnecessity:false [-]\nstoppable:false [-]\nstop_factor:inf [m]\nmove_time:0.00 [s]\nstop_time:9.80 [s]\n",
+      "position": {
+        "x": -34.07097867093612,
+        "y": 180.3266864451964,
+        "z": 29.216984126971955
+      }
+    }
+  ],
+  "geometry_reconstruction": {
+    "distance_m": 61.99512563883405,
+    "obstacle_lane_station_m": 77.97716424703326,
+    "start_lane_station_m": 14.999999999999996,
+    "goal_minus_obstacle_station_m": 132.33707655370466,
+    "center_station_delta_m": 62.97716424703326,
+    "box_nearest_vertex_station_delta_m_no_planner_envelope": 60.944352604325516,
+    "signed_lateral_centerline_offset_m": 0.599351905296064,
+    "source_cross_section_edges_signed_m": [
+      -1.7443729016003577,
+      1.7385854171859845
+    ],
+    "corridor_cross_section_edges_signed_m": [
+      -5.209608902361804,
+      1.7385854171859845
+    ],
+    "source_width_m": 3.482958318786342,
+    "destination_width_m": 3.4652360007614464,
+    "corridor_width_m": 6.948194319547788,
+    "right_shift_needed_estimate_m": 2.048,
+    "right_shift_available_source_estimate_m": 0.4963729016003578,
+    "right_shift_available_corridor_estimate_m": 3.961608902361804,
+    "raw_box_within_source_polygon": true,
+    "marker_cube_scale_is_visualization_not_input_dimensions": {
+      "x": 3.0,
+      "y": 1.5,
+      "z": 1.5
+    }
+  },
+  "route_report": {
+    "pass": true,
+    "loaded_lanelets": 534,
+    "regulatory_elements": 35,
+    "shared_ways": [
+      5111389,
+      5111979
+    ],
+    "outbound_follow_return": [
+      3006520,
+      5039556,
+      5112489,
+      5112272
+    ],
+    "source_follow": [
+      3006520,
+      5112272
+    ],
+    "pose_route_pass": true,
+    "reverse_blocked": true,
+    "solid_crossing_blocked": true,
+    "external_connections_blocked": true
+  },
+  "captured_live_parameters": {
+    "avoidance.avoidance.lateral.th_avoid_execution": 0.09,
+    "avoidance_by_lane_change.enable_rtc": false,
+    "bidirectional_traffic.enable_rtc": false,
+    "goal_planner.enable_rtc": false,
+    "lane_change_left.enable_rtc": false,
+    "lane_change_right.enable_rtc": false,
+    "side_shift.enable_rtc": false,
+    "start_planner.enable_rtc": false,
+    "static_obstacle_avoidance.enable_rtc": false
+  },
+  "results": {
+    "status": "PARTIAL",
+    "routing": "PASS",
+    "avoidance": "NOT_VERIFIED",
+    "control": "CONTROL_BLOCKED",
+    "driving_permitted": false,
+    "candidate_counts": {
+      "static_obstacle_avoidance": 99,
+      "avoidance_by_lane_change": 99
+    },
+    "path_geometry": {
+      "normal": {
+        "poses": 106,
+        "scored_footprints": 1007,
+        "boundary_intrusions": 0,
+        "obstacle_intersection_footprints": 47,
+        "minimum_obstacle_clearance_m": 0.0,
+        "signed_lateral_from_normal_m": [
+          -1.3880782926072026e-14,
+          1.3325551609029145e-14
+        ],
+        "peak_abs_lateral_m": 1.3880782926072026e-14,
+        "past_obstacle_m": 132.33707655370466,
+        "returned_to_source_footprint_after_obstacle": true,
+        "last_path_speed_mps": 0.0
+      },
+      "final": {
+        "poses": 106,
+        "scored_footprints": 1007,
+        "boundary_intrusions": 0,
+        "obstacle_intersection_footprints": 47,
+        "minimum_obstacle_clearance_m": 0.0,
+        "signed_lateral_from_normal_m": [
+          -1.3880782926072026e-14,
+          1.3325551609029145e-14
+        ],
+        "peak_abs_lateral_m": 1.3880782926072026e-14,
+        "past_obstacle_m": 132.33707655370466,
+        "returned_to_source_footprint_after_obstacle": true,
+        "last_path_speed_mps": 0.0
+      },
+      "candidates": {},
+      "scoring": {
+        "kind": "sampled oriented footprint on physical vector corridor",
+        "max_sampling_m": 0.2,
+        "max_yaw_step_rad": 0.05,
+        "vehicle": {
+          "front": 3.79,
+          "rear": 1.1,
+          "half_width": 0.948
+        },
+        "obstacle_xy": [
+          -34.07097867093612,
+          180.3266864451964
+        ],
+        "obstacle_station_m": 77.97716424703326,
+        "fixture_length_m": 222.31424080073785,
+        "normal_collision_is_against_the_later_obstacle_pose": true
+      }
+    },
+    "rtc_status_observed": true,
+    "shift_threshold_m": null,
+    "final_avoidance_verified": false,
+    "candidate_clearance_verified": {},
+    "reason": "Candidate, final-path clearance/return, or RTC evidence did not meet verification"
+  },
+  "recording_limitations": {
+    "marker_samples_retained": 5,
+    "marker_messages_observed": 101,
+    "effective_forward_range_and_internal_projected_object_distance_not_recorded": true,
+    "lane_change_specific_rejection_not_recorded": true,
+    "full_installed_parameter_dump_not_saved": true
+  },
+  "cdr_comparison": {
+    "length_bytes": 13772,
+    "same_after_stamp": true,
+    "changed_byte_positions_one_based": [
+      5,
+      9,
+      10,
+      11,
+      12
+    ],
+    "normal_stamp_sec_ns": [
+      1797360855,
+      510132622
+    ],
+    "obstacle_stamp_sec_ns": [
+      1797360865,
+      610141695
+    ]
+  },
+  "input_comparison": {
+    "int92b_target_distance_m": 25,
+    "int92n_target_distance_m": 60,
+    "ego_longitudinal_twist_mps_default": 0,
+    "published_velocity_limit_mps": 4,
+    "class_label_field": "CAR",
+    "classification_probability_explicitly_set": false,
+    "existence_probability": 1.0,
+    "object_dimensions_m": [
+      4,
+      1.8,
+      1.5
+    ],
+    "static_range_mode_int92b_snapshot": false,
+    "forward_range_min_m_int92b_snapshot": 50,
+    "forward_range_max_m_int92b_snapshot": 150,
+    "backward_range_m_int92b_snapshot": 10,
+    "forward_range_nominal_model_estimate_m_not_measured": 50
+  },
+  "reporting_defects": {
+    "shift_parameter_lookup_expected": "avoidance.avoidance.lateral.th_avoid_execution",
+    "shift_parameter_lookup_actual_requires_substring": "static_obstacle_avoidance",
+    "effective_threshold_m": 0.09,
+    "candidate_counts_counts_all_published_messages": true
+  }
+}

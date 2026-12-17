@@ -1,0 +1,391 @@
+{
+  "ros_or_simulator_started": false,
+  "cloud_callbacks": {
+    "detector_min_x": [
+      4.0,
+      8.0,
+      "inf",
+      "inf",
+      "inf"
+    ],
+    "monitor_states": [
+      "STOP",
+      "SLOW_DOWN",
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ]
+  },
+  "planner_and_controller": {
+    "near_8m": {
+      "poses": 0,
+      "max_y": null,
+      "first_x_at_least_4_y": null,
+      "end_y": null,
+      "mock_target_speed_mps": 0.0,
+      "mock_target_steer_rad": 0.0
+    },
+    "shift_12m": {
+      "poses": 41,
+      "max_y": 1.5,
+      "first_x_at_least_4_y": 0.0,
+      "end_y": 0.0,
+      "mock_target_speed_mps": 2.0,
+      "mock_target_steer_rad": 0.0
+    },
+    "infinite_distance": {
+      "poses": 41,
+      "max_y": 0.0,
+      "first_x_at_least_4_y": 0.0,
+      "end_y": 0.0,
+      "mock_target_speed_mps": 2.0,
+      "mock_target_steer_rad": 0.0
+    },
+    "nan_distance": {
+      "poses": 0,
+      "max_y": null,
+      "first_x_at_least_4_y": null,
+      "end_y": null,
+      "mock_target_speed_mps": 0.0,
+      "mock_target_steer_rad": 0.0
+    },
+    "stale": {
+      "poses": 0,
+      "max_y": null,
+      "first_x_at_least_4_y": null,
+      "end_y": null,
+      "mock_target_speed_mps": 0.0,
+      "mock_target_steer_rad": 0.0
+    }
+  },
+  "csv_candidates": [
+    {
+      "csv_data_index_zero_based": 100,
+      "x": 21.049599,
+      "y": 1113.663208,
+      "raw_delta_to_fixed_goal": 1367.073,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 200,
+      "x": 45.499317,
+      "y": 1157.279785,
+      "raw_delta_to_fixed_goal": 1411.813,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 300,
+      "x": 69.73542,
+      "y": 1200.9375,
+      "raw_delta_to_fixed_goal": 1456.922,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 400,
+      "x": 94.296791,
+      "y": 1244.512817,
+      "raw_delta_to_fixed_goal": 1502.281,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 500,
+      "x": 117.928612,
+      "y": 1288.448975,
+      "raw_delta_to_fixed_goal": 1548.195,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 600,
+      "x": 135.184128,
+      "y": 1335.370483,
+      "raw_delta_to_fixed_goal": 1596.629,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 700,
+      "x": 138.276779,
+      "y": 1385.204712,
+      "raw_delta_to_fixed_goal": 1646.512,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 800,
+      "x": 140.647202,
+      "y": 1435.134766,
+      "raw_delta_to_fixed_goal": 1696.42,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 900,
+      "x": 140.581924,
+      "y": 1484.88562,
+      "raw_delta_to_fixed_goal": 1745.908,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 1000,
+      "x": 140.449493,
+      "y": 1535.269043,
+      "raw_delta_to_fixed_goal": 1796.035,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 1100,
+      "x": 139.666489,
+      "y": 1585.038452,
+      "raw_delta_to_fixed_goal": 1845.503,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 1200,
+      "x": 137.467392,
+      "y": 1634.971191,
+      "raw_delta_to_fixed_goal": 1895.021,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 1300,
+      "x": 115.610962,
+      "y": 1678.962158,
+      "raw_delta_to_fixed_goal": 1937.032,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 1400,
+      "x": 72.538155,
+      "y": 1703.142456,
+      "raw_delta_to_fixed_goal": 1958.337,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 1500,
+      "x": 39.036083,
+      "y": 1738.118042,
+      "raw_delta_to_fixed_goal": 1991.76,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 1600,
+      "x": 35.953133,
+      "y": 1787.826782,
+      "raw_delta_to_fixed_goal": 2041.33,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 1700,
+      "x": 40.464073,
+      "y": 1836.368042,
+      "raw_delta_to_fixed_goal": 2089.998,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 1800,
+      "x": 84.681374,
+      "y": 1852.730591,
+      "raw_delta_to_fixed_goal": 2108.367,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 1900,
+      "x": 134.627472,
+      "y": 1855.140259,
+      "raw_delta_to_fixed_goal": 2114.158,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 2000,
+      "x": 178.526169,
+      "y": 1835.369629,
+      "raw_delta_to_fixed_goal": 2098.431,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 2100,
+      "x": 195.500732,
+      "y": 1789.039917,
+      "raw_delta_to_fixed_goal": 2054.167,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 2200,
+      "x": 197.197815,
+      "y": 1739.105591,
+      "raw_delta_to_fixed_goal": 2004.746,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 2300,
+      "x": 198.395264,
+      "y": 1689.067505,
+      "raw_delta_to_fixed_goal": 1955.191,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 2400,
+      "x": 201.820313,
+      "y": 1639.471313,
+      "raw_delta_to_fixed_goal": 1906.374,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 2500,
+      "x": 202.188858,
+      "y": 1589.3125,
+      "raw_delta_to_fixed_goal": 1856.656,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 2600,
+      "x": 202.310089,
+      "y": 1539.30835,
+      "raw_delta_to_fixed_goal": 1807.083,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 2700,
+      "x": 202.377441,
+      "y": 1489.298462,
+      "raw_delta_to_fixed_goal": 1757.522,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 2800,
+      "x": 202.534424,
+      "y": 1439.274658,
+      "raw_delta_to_fixed_goal": 1707.986,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 2900,
+      "x": 204.647324,
+      "y": 1389.398071,
+      "raw_delta_to_fixed_goal": 1658.904,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 3000,
+      "x": 209.395752,
+      "y": 1339.629028,
+      "raw_delta_to_fixed_goal": 1610.376,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 3100,
+      "x": 210.270859,
+      "y": 1289.74646,
+      "raw_delta_to_fixed_goal": 1561.219,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 3200,
+      "x": 209.485809,
+      "y": 1239.779053,
+      "raw_delta_to_fixed_goal": 1511.758,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 3300,
+      "x": 209.365479,
+      "y": 1189.784302,
+      "raw_delta_to_fixed_goal": 1462.416,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 3400,
+      "x": 209.422165,
+      "y": 1139.798706,
+      "raw_delta_to_fixed_goal": 1413.158,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 3500,
+      "x": 207.211533,
+      "y": 1089.951904,
+      "raw_delta_to_fixed_goal": 1363.689,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 3600,
+      "x": 187.979919,
+      "y": 1044.112305,
+      "raw_delta_to_fixed_goal": 1315.219,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 3700,
+      "x": 149.547867,
+      "y": 1012.905396,
+      "raw_delta_to_fixed_goal": 1278.401,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 3800,
+      "x": 105.465019,
+      "y": 989.087219,
+      "raw_delta_to_fixed_goal": 1249.164,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 3900,
+      "x": 61.166687,
+      "y": 965.779053,
+      "raw_delta_to_fixed_goal": 1221.774,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 4000,
+      "x": 12.905921,
+      "y": 963.438354,
+      "raw_delta_to_fixed_goal": 1216.645,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    },
+    {
+      "csv_data_index_zero_based": 4100,
+      "x": -20.826542,
+      "y": 998.463623,
+      "raw_delta_to_fixed_goal": 1250.849,
+      "identity_matches_fixed_goal": false,
+      "erp42_map_compatibility": "unverified"
+    }
+  ]
+}

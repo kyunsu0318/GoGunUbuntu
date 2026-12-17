@@ -1,0 +1,507 @@
+{
+  "event": "summary",
+  "observed_ns": 1797418683881638487,
+  "status": "PARTIAL",
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false,
+  "graph": {
+    "/int93/lidar/raw": {
+      "types": [
+        "sensor_msgs/msg/PointCloud2"
+      ],
+      "publishers": [
+        "/int93_lidar_relay"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/localization/kinematic_state": {
+      "types": [
+        "nav_msgs/msg/Odometry"
+      ],
+      "publishers": [
+        "/int93/observer"
+      ],
+      "subscribers": [
+        "/planning/mission_planning/mission_planner",
+        "/planning/scenario_planning/scenario_selector",
+        "/planning/mission_planning/manual_lane_change_handler",
+        "/int94/int94_live_probe",
+        "/planning/scenario_planning/parking/freespace_planner",
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner",
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner",
+        "/planning/planning_evaluator",
+        "/planning/planning_validator",
+        "/planning/planning_validator",
+        "/planning/scenario_planning/velocity_smoother",
+        "/planning/remaining_distance_time_calculator",
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner",
+        "/planning/scenario_planning/lane_driving/motion_planning/elastic_band_smoother",
+        "/planning/scenario_planning/lane_driving/motion_planning/path_optimizer"
+      ]
+    },
+    "/perception/object_recognition/objects": {
+      "types": [
+        "autoware_perception_msgs/msg/PredictedObjects"
+      ],
+      "publishers": [],
+      "subscribers": [
+        "/int94/int94_live_probe",
+        "/planning/scenario_planning/parking/costmap_generator",
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner",
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner",
+        "/planning/planning_evaluator",
+        "/int93/observer",
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ]
+    },
+    "/perception/traffic_light_recognition/traffic_signals": {
+      "types": [
+        "autoware_perception_msgs/msg/TrafficLightGroupArray"
+      ],
+      "publishers": [
+        "/kcity2025_city_loop_signal_bridge"
+      ],
+      "subscribers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner",
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner",
+        "/planning/planning_validator",
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ]
+    },
+    "/planning/path_candidate/avoidance_by_lane_change": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe",
+        "/int93/observer"
+      ]
+    },
+    "/planning/path_candidate/bidirectional_traffic": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_candidate/goal_planner": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_candidate/lane_change_left": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_candidate/lane_change_right": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_candidate/side_shift": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_candidate/start_planner": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_candidate/static_obstacle_avoidance": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe",
+        "/int93/observer"
+      ]
+    },
+    "/planning/path_reference/avoidance_by_lane_change": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe",
+        "/int93/observer"
+      ]
+    },
+    "/planning/path_reference/bidirectional_traffic": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_reference/goal_planner": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_reference/lane_change_left": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_reference/lane_change_right": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_reference/side_shift": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_reference/start_planner": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/path_reference/static_obstacle_avoidance": {
+      "types": [
+        "autoware_planning_msgs/msg/Path"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe",
+        "/int93/observer"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/behavior_planning/path_with_lane_id": {
+      "types": [
+        "autoware_internal_planning_msgs/msg/PathWithLaneId"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe",
+        "/planning/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner",
+        "/int93/observer"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/debug/boundary_departure_prevention/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/debug/dynamic_obstacle_stop/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/debug/obstacle_cruise/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/debug/obstacle_slow_down/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/debug/obstacle_stop/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/debug/obstacle_velocity_limiter/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/debug/out_of_lane/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/debug/road_user_stop/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/debug/run_out/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/motion_planning/path_optimizer/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/motion_planning/path_optimizer"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe",
+        "/planning/planning_evaluator",
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner"
+      ],
+      "subscribers": [
+        "/planning/scenario_planning/scenario_selector",
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/scenario_planning/parking/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/parking/freespace_planner"
+      ],
+      "subscribers": [
+        "/planning/scenario_planning/scenario_selector",
+        "/int94/int94_live_probe"
+      ]
+    },
+    "/planning/scenario_planning/scenario_selector/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/scenario_selector"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe",
+        "/planning/scenario_planning/velocity_smoother"
+      ]
+    },
+    "/planning/scenario_planning/velocity_smoother/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/scenario_planning/velocity_smoother"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe",
+        "/planning/planning_validator"
+      ]
+    },
+    "/planning/trajectory": {
+      "types": [
+        "autoware_planning_msgs/msg/Trajectory"
+      ],
+      "publishers": [
+        "/planning/planning_validator"
+      ],
+      "subscribers": [
+        "/int94/int94_live_probe",
+        "/planning/planning_evaluator"
+      ]
+    },
+    "/tf": {
+      "types": [
+        "tf2_msgs/msg/TFMessage"
+      ],
+      "publishers": [
+        "/int93/observer"
+      ],
+      "subscribers": [
+        "/planning/mission_planning/mission_planner",
+        "/int94/int94_live_probe",
+        "/planning/scenario_planning/parking/transform_listener_impl_71799c52d798",
+        "/planning/scenario_planning/parking/transform_listener_impl_71799c559460",
+        "/planning/scenario_planning/lane_driving/behavior_planning/transform_listener_impl_7e976802fab8",
+        "/planning/planning_evaluator",
+        "/planning/planning_validator",
+        "/planning/scenario_planning/lane_driving/motion_planning/transform_listener_impl_79ada00898a8"
+      ]
+    },
+    "/tf_static": {
+      "types": [
+        "tf2_msgs/msg/TFMessage"
+      ],
+      "publishers": [
+        "/static_transform_publisher_JQUZB974mkYF5aBm"
+      ],
+      "subscribers": [
+        "/planning/mission_planning/mission_planner",
+        "/int94/int94_live_probe",
+        "/planning/scenario_planning/parking/transform_listener_impl_71799c52d798",
+        "/planning/scenario_planning/parking/transform_listener_impl_71799c559460",
+        "/planning/scenario_planning/lane_driving/behavior_planning/transform_listener_impl_7e976802fab8",
+        "/planning/planning_evaluator",
+        "/planning/planning_validator",
+        "/planning/scenario_planning/lane_driving/motion_planning/transform_listener_impl_79ada00898a8"
+      ]
+    },
+    "raw_filter_edges": {},
+    "raw_consumers_with_cloud_output": []
+  },
+  "counts": {
+    "/localization/kinematic_state": 4950,
+    "/int93/lidar/raw": 4634
+  },
+  "hz": {
+    "/localization/kinematic_state": 9.75350308197768,
+    "/int93/lidar/raw": 9.398479791627683
+  },
+  "cloud_pairs": {},
+  "lidar": {
+    "frame": "Lidar3D-4",
+    "stamp_ns": 1797369732474000000,
+    "transforms": {
+      "base_link": {
+        "error": "Lookup would require extrapolation into the future.  Requested time 1797369732.474000 but the latest data is at time 1797369732.363081, when looking up transform from frame [Lidar3D-4] to frame [base_link]"
+      },
+      "map": {
+        "error": "Could not find a connection between 'map' and 'Lidar3D-4' because they are not part of the same tree.Tf has two or more unconnected trees."
+      }
+    }
+  },
+  "vehicle_runtime_parameters": {
+    "/planning/mission_planning/mission_planner": {},
+    "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner": {}
+  },
+  "latest_perception": {},
+  "relay": "NO_VALIDATED_TRACKING_PREDICTION_CHAIN",
+  "relay_source": null,
+  "ground_classification_accuracy": "NEEDS_SAME_SCENE_GROUND_TRUTH",
+  "detection_accuracy": "NEEDS_SAME_SCENE_GROUND_TRUTH"
+}

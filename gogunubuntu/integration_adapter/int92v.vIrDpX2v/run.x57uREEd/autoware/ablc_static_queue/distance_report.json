@@ -1,0 +1,42 @@
+{
+  "fixed_ego_odometry_speed_mps": 0.0,
+  "fixture_speed_cap_mps": 4.0,
+  "detection_static_mode": false,
+  "configured_min_forward_m": 50.0,
+  "configured_max_forward_m": 150.0,
+  "stationary_unshifted_forward_range_m": 50.0,
+  "forward_range_provenance": "calculated from live parameters for zero-speed, unshifted ego",
+  "static_avoidance_nominal_prepare_m": 2.78,
+  "lane_change_configured_min_speed_mps": 2.78,
+  "lane_change_min_speed_mps": 2.78,
+  "lane_change_max_lon_acc_mps2": 1.0,
+  "lane_change_configured_prepare_duration_s": [
+    2.0,
+    4.0
+  ],
+  "lane_change_adjusted_min_prepare_duration_s": 2.78,
+  "lane_change_prepare_at_max_accel_m": 3.8641999999999994,
+  "selected_placement": {
+    "obstacle": {
+      "x": 105.0,
+      "y": 1.1,
+      "z": 0.75,
+      "yaw": 0.0
+    },
+    "additional_objects": [
+      {
+        "x": 125.0,
+        "y": 1.1,
+        "z": 0.75,
+        "yaw": 0.0
+      }
+    ],
+    "object_center_distance_m": 90.0,
+    "ablc_longitudinal_margin_parameter_m": 80.0,
+    "queue_count": 2,
+    "static_range_m": 50.0
+  },
+  "runtime_lane_change_condition_samples": [],
+  "visual_detection_polygon_forward_m": 62.790000915527344,
+  "visual_polygon_is_effective_filter_threshold": false
+}

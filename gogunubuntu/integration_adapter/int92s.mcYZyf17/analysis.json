@@ -1,0 +1,518 @@
+{
+  "historical_native_route": "PASS_REUSED_INT92R",
+  "normal_lane_change": {
+    "geometry": {
+      "candidate": {
+        "path_received": false,
+        "verified": false
+      },
+      "final": {
+        "path_received": true,
+        "verified": true,
+        "source_footprint_seen_before_target": true,
+        "initial_lateral_m": 0.0,
+        "peak_lateral_m": 3.5,
+        "target_entry_x_m": 43.19679825995718,
+        "source_return_x_m": null,
+        "terminal_deviation_from_goal_lane_center_m": 0.0,
+        "boundary_intrusions": 0
+      },
+      "obstacles_in_scenario": 0
+    },
+    "markers": [
+      "Current lanes: 3006520, 5112272 | Target lanes: 5039556, 5112489",
+      "Normal : SafeToLaneChange",
+      "lat_accel[m/s2]  | lon_accel[m/s2]  |  velocity[m/s]  |  duration[s]  |   length[m]   |  max_length_th[m]  |  path_index   \n----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\nprep_metrics:      0.000           1.000           4.000         4.000          8.000          173.988            -       \nlc_metrics:         \n                 0.400           0.640           4.170         6.770         28.231          184.000            0       \n",
+      "type: ConstantJerk | vel: 4.000[m/s] | lon_acc: 0.640[m/s2] | lat_acc: 0.400[m/s2] | t: 6.770[s] | L: 28.231[m]",
+      "vel: 4.000[m/s] | lon_acc: 1.000[m/s2] | t: 4.000[s] | L: 8.000[m]"
+    ],
+    "rtc_right": [
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 107927882
+        },
+        "uuid": {
+          "uuid": [
+            110,
+            141,
+            27,
+            77,
+            162,
+            193,
+            110,
+            2,
+            213,
+            231,
+            152,
+            66,
+            121,
+            187,
+            182,
+            0
+          ]
+        },
+        "module": {
+          "type": 2
+        },
+        "safe": true,
+        "requested": false,
+        "command_status": {
+          "type": 0
+        },
+        "state": {
+          "type": 1
+        },
+        "auto_mode": true,
+        "start_distance": 9.0,
+        "finish_distance": 37.55910110473633
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 207789038
+        },
+        "uuid": {
+          "uuid": [
+            110,
+            141,
+            27,
+            77,
+            162,
+            193,
+            110,
+            2,
+            213,
+            231,
+            152,
+            66,
+            121,
+            187,
+            182,
+            0
+          ]
+        },
+        "module": {
+          "type": 2
+        },
+        "safe": true,
+        "requested": false,
+        "command_status": {
+          "type": 0
+        },
+        "state": {
+          "type": 1
+        },
+        "auto_mode": true,
+        "start_distance": 9.0,
+        "finish_distance": 37.55910110473633
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 307675102
+        },
+        "uuid": {
+          "uuid": [
+            110,
+            141,
+            27,
+            77,
+            162,
+            193,
+            110,
+            2,
+            213,
+            231,
+            152,
+            66,
+            121,
+            187,
+            182,
+            0
+          ]
+        },
+        "module": {
+          "type": 2
+        },
+        "safe": true,
+        "requested": false,
+        "command_status": {
+          "type": 0
+        },
+        "state": {
+          "type": 1
+        },
+        "auto_mode": true,
+        "start_distance": 9.0,
+        "finish_distance": 37.55910110473633
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 407634139
+        },
+        "uuid": {
+          "uuid": [
+            110,
+            141,
+            27,
+            77,
+            162,
+            193,
+            110,
+            2,
+            213,
+            231,
+            152,
+            66,
+            121,
+            187,
+            182,
+            0
+          ]
+        },
+        "module": {
+          "type": 2
+        },
+        "safe": true,
+        "requested": false,
+        "command_status": {
+          "type": 0
+        },
+        "state": {
+          "type": 1
+        },
+        "auto_mode": true,
+        "start_distance": 9.0,
+        "finish_distance": 37.55910110473633
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 508014013
+        },
+        "uuid": {
+          "uuid": [
+            110,
+            141,
+            27,
+            77,
+            162,
+            193,
+            110,
+            2,
+            213,
+            231,
+            152,
+            66,
+            121,
+            187,
+            182,
+            0
+          ]
+        },
+        "module": {
+          "type": 2
+        },
+        "safe": true,
+        "requested": false,
+        "command_status": {
+          "type": 0
+        },
+        "state": {
+          "type": 1
+        },
+        "auto_mode": true,
+        "start_distance": 9.0,
+        "finish_distance": 37.55910110473633
+      }
+    ],
+    "candidate_counts": {
+      "received": 99,
+      "valid": 0,
+      "empty_or_single_point": 99
+    }
+  },
+  "parked": {
+    "original_predicates": {
+      "final_exists": true,
+      "baseline_intersects_obstacle": false,
+      "final_lateral_threshold": true,
+      "scored_footprints_positive": true,
+      "zero_final_overlap": true,
+      "zero_boundary_intrusion": true,
+      "progress_at_least_8m_past_obstacle": true,
+      "returned_to_source_footprint": true,
+      "terminal_return_tolerance": true
+    },
+    "failed_original_predicates": [
+      "baseline_intersects_obstacle"
+    ],
+    "original_final_avoidance_verified": false,
+    "geometry": {
+      "normal": {
+        "poses": 104,
+        "scored_footprints": 968,
+        "boundary_intrusions": 0,
+        "obstacle_intersection_footprints": 0,
+        "minimum_obstacle_clearance_m": 0.17200000000000015,
+        "signed_lateral_from_normal_m": [
+          0.0,
+          0.0
+        ],
+        "peak_abs_lateral_m": 0.0,
+        "past_obstacle_m": 153.0,
+        "returned_to_source_footprint_after_obstacle": true,
+        "last_path_speed_mps": 0.0
+      },
+      "final": {
+        "poses": 105,
+        "scored_footprints": 1018,
+        "boundary_intrusions": 0,
+        "obstacle_intersection_footprints": 0,
+        "minimum_obstacle_clearance_m": 0.7729266093811731,
+        "signed_lateral_from_normal_m": [
+          -0.6179035280900058,
+          -0.5452790747538572
+        ],
+        "peak_abs_lateral_m": 0.6179035280900058,
+        "past_obstacle_m": 153.0,
+        "returned_to_source_footprint_after_obstacle": true,
+        "last_path_speed_mps": 0.0
+      },
+      "candidates": {
+        "static_obstacle_avoidance": {
+          "poses": 499,
+          "scored_footprints": 997,
+          "boundary_intrusions": 0,
+          "obstacle_intersection_footprints": 0,
+          "minimum_obstacle_clearance_m": 0.8755861159083399,
+          "signed_lateral_from_normal_m": [
+            -0.5940082797163402,
+            -0.29745925638294624
+          ],
+          "peak_abs_lateral_m": 0.5940082797163402,
+          "past_obstacle_m": 152.90000000000194,
+          "returned_to_source_footprint_after_obstacle": true,
+          "last_path_speed_mps": 0.0
+        }
+      },
+      "scoring": {
+        "kind": "sampled oriented footprint on physical vector corridor",
+        "max_sampling_m": 0.2,
+        "max_yaw_step_rad": 0.05,
+        "vehicle": {
+          "front": 3.79,
+          "rear": 1.1,
+          "half_width": 0.948
+        },
+        "obstacle_xy": [
+          55.0,
+          2.02
+        ],
+        "obstacle_station_m": 55.0,
+        "fixture_length_m": 220.0,
+        "normal_collision_is_against_the_later_obstacle_pose": true
+      }
+    },
+    "terminal_return_m": 0.0,
+    "stationary_hard_margin_m": 0.2,
+    "soft_margin_m": 0.5,
+    "envelope_buffer_m": 0.1,
+    "class_markers": [
+      "NONE(PARKED)"
+    ],
+    "planning_factors": [
+      {
+        "module": "static_obstacle_avoidance",
+        "is_driving_forward": true,
+        "control_points": [
+          {
+            "pose": {
+              "position": {
+                "x": 17.700000000000006,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "orientation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              }
+            },
+            "velocity": 8.333333015441895,
+            "shift_length": 0.0,
+            "distance": 2.700000047683716
+          },
+          {
+            "pose": {
+              "position": {
+                "x": 58.19999999999986,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "orientation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              }
+            },
+            "velocity": 8.333333015441895,
+            "shift_length": -0.6000000238418579,
+            "distance": 43.20000076293945
+          }
+        ],
+        "behavior": 5,
+        "detail": "right shift",
+        "safety_factors": {
+          "header": {
+            "stamp": {
+              "sec": 0,
+              "nanosec": 0
+            },
+            "frame_id": ""
+          },
+          "factors": [],
+          "is_safe": true,
+          "detail": ""
+        }
+      },
+      {
+        "module": "static_obstacle_avoidance",
+        "is_driving_forward": true,
+        "control_points": [
+          {
+            "pose": {
+              "position": {
+                "x": 198.62518726677172,
+                "y": -0.6000000000000001,
+                "z": 0.0
+              },
+              "orientation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              }
+            },
+            "velocity": 0.0,
+            "shift_length": 0.0,
+            "distance": 183.63223266601562
+          }
+        ],
+        "behavior": 3,
+        "detail": "",
+        "safety_factors": {
+          "header": {
+            "stamp": {
+              "sec": 0,
+              "nanosec": 0
+            },
+            "frame_id": ""
+          },
+          "factors": [],
+          "is_safe": false,
+          "detail": ""
+        }
+      },
+      {
+        "module": "static_obstacle_avoidance",
+        "is_driving_forward": true,
+        "control_points": [
+          {
+            "pose": {
+              "position": {
+                "x": 58.19999999999986,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "orientation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              }
+            },
+            "velocity": 8.333333015441895,
+            "shift_length": 0.0,
+            "distance": 43.20000076293945
+          },
+          {
+            "pose": {
+              "position": {
+                "x": 96.8999999999995,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "orientation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              }
+            },
+            "velocity": 8.333333015441895,
+            "shift_length": 0.6000000238418579,
+            "distance": 81.9000015258789
+          }
+        ],
+        "behavior": 4,
+        "detail": "left shift",
+        "safety_factors": {
+          "header": {
+            "stamp": {
+              "sec": 0,
+              "nanosec": 0
+            },
+            "frame_id": ""
+          },
+          "factors": [],
+          "is_safe": true,
+          "detail": ""
+        }
+      }
+    ]
+  },
+  "parked_overlap_scenario_dry_check": {
+    "pose_x_m": 55,
+    "pose_y_m": 1.8,
+    "same_archived_baseline_overlap_samples": 44
+  },
+  "avoidance_by_lane_change": {
+    "historical": {
+      "candidate_counts": {
+        "received": 83,
+        "valid": 0,
+        "empty_or_single_point": 83
+      },
+      "module_debug_marker_texts": [
+        [
+          "obstacle:/int92r/behavior_path_planner/debug/avoidance_by_lane_change",
+          " |  | Normal : "
+        ],
+        [
+          "obstacle:/int92r/behavior_path_planner/debug/lane_change_right",
+          "Insufficient data for lane change decision."
+        ]
+      ],
+      "module_exclusion_log": [],
+      "exact_exclusion": "UNDETERMINED"
+    },
+    "captured_settings": {
+      "avoidance_by_lane_change.enable_simultaneous_execution_as_approved_module": false,
+      "avoidance_by_lane_change.enable_simultaneous_execution_as_candidate_module": false,
+      "avoidance_by_lane_change.execute_object_longitudinal_margin": 80.0,
+      "avoidance_by_lane_change.execute_only_when_lane_change_finish_before_object": false,
+      "avoidance_by_lane_change.target_object.car.envelope_buffer_margin": 0.3,
+      "avoidance_by_lane_change.target_object.car.lateral_margin.hard_margin": 0.0,
+      "avoidance_by_lane_change.target_object.car.lateral_margin.hard_margin_for_parked_vehicle": 0.0,
+      "avoidance_by_lane_change.target_object.car.lateral_margin.soft_margin": 0.0,
+      "avoidance_by_lane_change.target_object.car.max_expand_ratio": 0.0,
+      "avoidance_by_lane_change.target_object.car.th_moving_speed": 1.0,
+      "avoidance_by_lane_change.target_object.car.th_moving_time": 1.0
+    }
+  }
+}

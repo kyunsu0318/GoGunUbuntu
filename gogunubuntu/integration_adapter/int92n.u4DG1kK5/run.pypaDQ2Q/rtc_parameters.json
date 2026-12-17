@@ -1,0 +1,11 @@
+{
+  "avoidance.avoidance.lateral.th_avoid_execution": 0.09,
+  "avoidance_by_lane_change.enable_rtc": false,
+  "bidirectional_traffic.enable_rtc": false,
+  "goal_planner.enable_rtc": false,
+  "lane_change_left.enable_rtc": false,
+  "lane_change_right.enable_rtc": false,
+  "side_shift.enable_rtc": false,
+  "start_planner.enable_rtc": false,
+  "static_obstacle_avoidance.enable_rtc": false
+}

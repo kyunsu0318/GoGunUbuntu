@@ -1,0 +1,507 @@
+{
+  "live_parameters": {
+    "avoidance_by_lane_change.enable_rtc": false,
+    "bidirectional_traffic.enable_rtc": false,
+    "goal_planner.enable_rtc": false,
+    "lane_change_left.enable_rtc": false,
+    "lane_change_right.enable_rtc": false,
+    "side_shift.enable_rtc": false,
+    "start_planner.enable_rtc": false,
+    "static_obstacle_avoidance.enable_rtc": false
+  },
+  "observed_messages": {
+    "baseline:/int92r/planning/auto_mode_status/lane_change_left": [
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      }
+    ],
+    "baseline:/int92r/planning/cooperate_status/static_obstacle_avoidance_left": [
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 110578648
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 210442567
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 310267177
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 410157755
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 510606520
+        },
+        "statuses": []
+      }
+    ],
+    "baseline:/int92r/planning/cooperate_status/static_obstacle_avoidance_right": [
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 110561677
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 210426774
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 310251760
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 410142352
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 510589532
+        },
+        "statuses": []
+      }
+    ],
+    "baseline:/int92r/planning/cooperate_status/lane_change_left": [
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 110625989
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 210489709
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 310308437
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 410195285
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 510653577
+        },
+        "statuses": []
+      }
+    ],
+    "baseline:/int92r/planning/cooperate_status/lane_change_right": [
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 110608270
+        },
+        "statuses": [
+          {
+            "stamp": {
+              "sec": 1797362561,
+              "nanosec": 107927882
+            },
+            "uuid": {
+              "uuid": [
+                110,
+                141,
+                27,
+                77,
+                162,
+                193,
+                110,
+                2,
+                213,
+                231,
+                152,
+                66,
+                121,
+                187,
+                182,
+                0
+              ]
+            },
+            "module": {
+              "type": 2
+            },
+            "safe": true,
+            "requested": false,
+            "command_status": {
+              "type": 0
+            },
+            "state": {
+              "type": 1
+            },
+            "auto_mode": true,
+            "start_distance": 9.0,
+            "finish_distance": 37.55910110473633
+          }
+        ]
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 210471130
+        },
+        "statuses": [
+          {
+            "stamp": {
+              "sec": 1797362561,
+              "nanosec": 207789038
+            },
+            "uuid": {
+              "uuid": [
+                110,
+                141,
+                27,
+                77,
+                162,
+                193,
+                110,
+                2,
+                213,
+                231,
+                152,
+                66,
+                121,
+                187,
+                182,
+                0
+              ]
+            },
+            "module": {
+              "type": 2
+            },
+            "safe": true,
+            "requested": false,
+            "command_status": {
+              "type": 0
+            },
+            "state": {
+              "type": 1
+            },
+            "auto_mode": true,
+            "start_distance": 9.0,
+            "finish_distance": 37.55910110473633
+          }
+        ]
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 310292092
+        },
+        "statuses": [
+          {
+            "stamp": {
+              "sec": 1797362561,
+              "nanosec": 307675102
+            },
+            "uuid": {
+              "uuid": [
+                110,
+                141,
+                27,
+                77,
+                162,
+                193,
+                110,
+                2,
+                213,
+                231,
+                152,
+                66,
+                121,
+                187,
+                182,
+                0
+              ]
+            },
+            "module": {
+              "type": 2
+            },
+            "safe": true,
+            "requested": false,
+            "command_status": {
+              "type": 0
+            },
+            "state": {
+              "type": 1
+            },
+            "auto_mode": true,
+            "start_distance": 9.0,
+            "finish_distance": 37.55910110473633
+          }
+        ]
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 410180454
+        },
+        "statuses": [
+          {
+            "stamp": {
+              "sec": 1797362561,
+              "nanosec": 407634139
+            },
+            "uuid": {
+              "uuid": [
+                110,
+                141,
+                27,
+                77,
+                162,
+                193,
+                110,
+                2,
+                213,
+                231,
+                152,
+                66,
+                121,
+                187,
+                182,
+                0
+              ]
+            },
+            "module": {
+              "type": 2
+            },
+            "safe": true,
+            "requested": false,
+            "command_status": {
+              "type": 0
+            },
+            "state": {
+              "type": 1
+            },
+            "auto_mode": true,
+            "start_distance": 9.0,
+            "finish_distance": 37.55910110473633
+          }
+        ]
+      },
+      {
+        "stamp": {
+          "sec": 1797362561,
+          "nanosec": 510635768
+        },
+        "statuses": [
+          {
+            "stamp": {
+              "sec": 1797362561,
+              "nanosec": 508014013
+            },
+            "uuid": {
+              "uuid": [
+                110,
+                141,
+                27,
+                77,
+                162,
+                193,
+                110,
+                2,
+                213,
+                231,
+                152,
+                66,
+                121,
+                187,
+                182,
+                0
+              ]
+            },
+            "module": {
+              "type": 2
+            },
+            "safe": true,
+            "requested": false,
+            "command_status": {
+              "type": 0
+            },
+            "state": {
+              "type": 1
+            },
+            "auto_mode": true,
+            "start_distance": 9.0,
+            "finish_distance": 37.55910110473633
+          }
+        ]
+      }
+    ],
+    "baseline:/int92r/planning/auto_mode_status/static_obstacle_avoidance_left": [
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      }
+    ],
+    "baseline:/int92r/planning/auto_mode_status/static_obstacle_avoidance_right": [
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      }
+    ],
+    "baseline:/int92r/planning/auto_mode_status/lane_change_right": [
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      }
+    ]
+  },
+  "message_counts": {
+    "baseline:/int92r/planning/auto_mode_status/lane_change_left": 103,
+    "baseline:/int92r/planning/cooperate_status/static_obstacle_avoidance_left": 102,
+    "baseline:/int92r/planning/cooperate_status/static_obstacle_avoidance_right": 102,
+    "baseline:/int92r/planning/cooperate_status/lane_change_left": 102,
+    "baseline:/int92r/planning/cooperate_status/lane_change_right": 102,
+    "baseline:/int92r/planning/auto_mode_status/static_obstacle_avoidance_left": 102,
+    "baseline:/int92r/planning/auto_mode_status/static_obstacle_avoidance_right": 102,
+    "baseline:/int92r/planning/auto_mode_status/lane_change_right": 102
+  },
+  "read_only": true,
+  "approval_requests_sent": 0
+}

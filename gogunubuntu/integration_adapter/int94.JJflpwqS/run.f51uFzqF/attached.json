@@ -1,0 +1,11 @@
+{
+  "event": "attached",
+  "stage": "/tmp/int93.MzMT8PHI",
+  "observer_pid": 12150,
+  "observer_stdout": "pipe:[238909]",
+  "observer_wait_channel": "futex_wait_queue",
+  "diagnostics_mtime_ns": 1797369212964301730,
+  "observer_log_tail": "1797367173.875302 [97]    python3: selected interface \"lo\" is not multicast-capable: disabling multicast\n",
+  "private_domain": 97,
+  "observed_ns": 1797369213295681980
+}

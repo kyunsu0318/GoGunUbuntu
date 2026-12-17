@@ -1,0 +1,42 @@
+{
+  "start": {
+    "x": 14.999999999999998,
+    "y": 0.0,
+    "z": 0.0,
+    "yaw": 0.0
+  },
+  "goal": {
+    "x": 208.0,
+    "y": -3.5,
+    "z": 0.0,
+    "yaw": 0.0
+  },
+  "segments": [
+    {
+      "preferred": 5039556,
+      "primitives": [
+        3006520,
+        5039556
+      ]
+    },
+    {
+      "preferred": 5112489,
+      "primitives": [
+        5112272,
+        5112489
+      ]
+    }
+  ],
+  "expected_lanelets": [
+    5039556,
+    5112489
+  ],
+  "customer": {
+    "request_id": "3163ea3c-d127-4f4a-95f9-0258303c112a"
+  },
+  "test_only": true,
+  "obstacle": null,
+  "classification": null,
+  "classification_probability": null,
+  "driving_permitted": false
+}

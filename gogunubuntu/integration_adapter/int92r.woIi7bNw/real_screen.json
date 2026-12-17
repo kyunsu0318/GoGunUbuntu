@@ -1,0 +1,481 @@
+{
+  "candidate_pairs": [
+    {
+      "source": "A2256W000409",
+      "destination": "A2256W000410",
+      "length_and_avoid_return_screen": true,
+      "boundary_verified": true,
+      "junction_evidence": false,
+      "both_directions_allowed": true,
+      "directional_double_stripe": true,
+      "both_outer_edges": [
+        {
+          "station_samples": 335,
+          "ordered_samples": 335,
+          "max_geometric_offset_m": 0.9415863358787361,
+          "min_parking_offset_m": 1.1091542611372878,
+          "max_shiftable_ratio": 0.6108081018271955,
+          "min_offset_shortfall_m": 0.29164725491619625,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 335,
+          "ordered_samples": 335,
+          "max_geometric_offset_m": 0.7714057733779822,
+          "min_parking_offset_m": 1.0530874228972853,
+          "max_shiftable_ratio": 0.5624971286220747,
+          "min_offset_shortfall_m": 0.3257102602880557,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": true,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000409",
+      "destination": "A2256W000411",
+      "length_and_avoid_return_screen": false,
+      "boundary_verified": false,
+      "junction_evidence": false,
+      "both_directions_allowed": true,
+      "directional_double_stripe": true,
+      "both_outer_edges": [
+        {
+          "station_samples": 0,
+          "ordered_samples": 0,
+          "max_geometric_offset_m": null,
+          "min_parking_offset_m": null,
+          "max_shiftable_ratio": null,
+          "min_offset_shortfall_m": null,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 0,
+          "ordered_samples": 0,
+          "max_geometric_offset_m": null,
+          "min_parking_offset_m": null,
+          "max_shiftable_ratio": null,
+          "min_offset_shortfall_m": null,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000420",
+      "destination": "A2256W000430",
+      "length_and_avoid_return_screen": true,
+      "boundary_verified": true,
+      "junction_evidence": false,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 166,
+          "ordered_samples": 166,
+          "max_geometric_offset_m": 0.7755754356356788,
+          "min_parking_offset_m": 1.0461352597499556,
+          "max_shiftable_ratio": 0.5639774150688684,
+          "min_offset_shortfall_m": 0.32457561993944095,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 166,
+          "ordered_samples": 166,
+          "max_geometric_offset_m": 0.762411246439265,
+          "min_parking_offset_m": 1.0615013797035193,
+          "max_shiftable_ratio": 0.55960437935729,
+          "min_offset_shortfall_m": 0.3275176741526722,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": true,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000361",
+      "destination": "A2256W000366",
+      "length_and_avoid_return_screen": false,
+      "boundary_verified": true,
+      "junction_evidence": true,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 88,
+          "ordered_samples": 88,
+          "max_geometric_offset_m": 0.838157676749592,
+          "min_parking_offset_m": 1.0402751158142838,
+          "max_shiftable_ratio": 0.5832904401408944,
+          "min_offset_shortfall_m": 0.31140023686494867,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 85,
+          "ordered_samples": 85,
+          "max_geometric_offset_m": 0.7612189475308511,
+          "min_parking_offset_m": 1.0435403437427728,
+          "max_shiftable_ratio": 0.5593006640893562,
+          "min_offset_shortfall_m": 0.32759641981044085,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000343",
+      "destination": "A2256W000344",
+      "length_and_avoid_return_screen": false,
+      "boundary_verified": true,
+      "junction_evidence": false,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 17,
+          "ordered_samples": 17,
+          "max_geometric_offset_m": 0.8104048358858531,
+          "min_parking_offset_m": 1.0605703510825237,
+          "max_shiftable_ratio": 0.5745913151247222,
+          "min_offset_shortfall_m": 0.31791689756735053,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 17,
+          "ordered_samples": 17,
+          "max_geometric_offset_m": 0.7834784296389112,
+          "min_parking_offset_m": 1.0557491548055193,
+          "max_shiftable_ratio": 0.5664127504127449,
+          "min_offset_shortfall_m": 0.3231046111813962,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000315",
+      "destination": "A2256W000310",
+      "length_and_avoid_return_screen": false,
+      "boundary_verified": true,
+      "junction_evidence": true,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 131,
+          "ordered_samples": 131,
+          "max_geometric_offset_m": 0.9567357900219934,
+          "min_parking_offset_m": 1.037821491085326,
+          "max_shiftable_ratio": 0.6145865991460605,
+          "min_offset_shortfall_m": 0.2886357053556582,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 131,
+          "ordered_samples": 131,
+          "max_geometric_offset_m": 0.8451839267315222,
+          "min_parking_offset_m": 1.0,
+          "max_shiftable_ratio": 0.5849476971556693,
+          "min_offset_shortfall_m": 0.31072649854754,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000290",
+      "destination": "A2256W000291",
+      "length_and_avoid_return_screen": false,
+      "boundary_verified": false,
+      "junction_evidence": true,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 19,
+          "ordered_samples": 19,
+          "max_geometric_offset_m": 1.0502856916178755,
+          "min_parking_offset_m": 1.0667832146385017,
+          "max_shiftable_ratio": 0.780279059970722,
+          "min_offset_shortfall_m": 0.02654514544934994,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 19,
+          "ordered_samples": 19,
+          "max_geometric_offset_m": 0.7616477604726768,
+          "min_parking_offset_m": 1.0845432162786117,
+          "max_shiftable_ratio": 0.5593582243273642,
+          "min_offset_shortfall_m": 0.32766885610314067,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000298",
+      "destination": "A2256W000317",
+      "length_and_avoid_return_screen": false,
+      "boundary_verified": true,
+      "junction_evidence": false,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 17,
+          "ordered_samples": 17,
+          "max_geometric_offset_m": 0.6947202632150244,
+          "min_parking_offset_m": 1.0186702200377138,
+          "max_shiftable_ratio": 0.5365823959424693,
+          "min_offset_shortfall_m": 0.3410502256692367,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 17,
+          "ordered_samples": 17,
+          "max_geometric_offset_m": 0.5759272592945757,
+          "min_parking_offset_m": 1.0,
+          "max_shiftable_ratio": 0.48977424428660266,
+          "min_offset_shortfall_m": 0.42407274070542433,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000202",
+      "destination": "A2256W000009",
+      "length_and_avoid_return_screen": false,
+      "boundary_verified": false,
+      "junction_evidence": false,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 125,
+          "ordered_samples": 91,
+          "max_geometric_offset_m": 0.9989483127438731,
+          "min_parking_offset_m": 1.238751866035013,
+          "max_shiftable_ratio": 0.624755434044893,
+          "min_offset_shortfall_m": 0.2802060677487558,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 125,
+          "ordered_samples": 91,
+          "max_geometric_offset_m": 0.8432180162877563,
+          "min_parking_offset_m": 1.0830277796942984,
+          "max_shiftable_ratio": 0.5865411712433822,
+          "min_offset_shortfall_m": 0.30687075173547584,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000205",
+      "destination": "A2256W000314",
+      "length_and_avoid_return_screen": false,
+      "boundary_verified": false,
+      "junction_evidence": true,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 24,
+          "ordered_samples": 23,
+          "max_geometric_offset_m": 0.9417962550649271,
+          "min_parking_offset_m": 1.2189185485280682,
+          "max_shiftable_ratio": 0.6108512147457227,
+          "min_offset_shortfall_m": 0.2916252162594327,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 23,
+          "ordered_samples": 23,
+          "max_geometric_offset_m": 1.044072792243174,
+          "min_parking_offset_m": 1.1267592911479765,
+          "max_shiftable_ratio": 0.6390260355243153,
+          "min_offset_shortfall_m": 0.26300733808237253,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000304",
+      "destination": "A2256W000307",
+      "length_and_avoid_return_screen": true,
+      "boundary_verified": true,
+      "junction_evidence": false,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 447,
+          "ordered_samples": 447,
+          "max_geometric_offset_m": 0.8353319403134587,
+          "min_parking_offset_m": 1.0508030657436358,
+          "max_shiftable_ratio": 0.5827964220405506,
+          "min_offset_shortfall_m": 0.3113215513311236,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 447,
+          "ordered_samples": 447,
+          "max_geometric_offset_m": 0.8987626642908513,
+          "min_parking_offset_m": 1.0,
+          "max_shiftable_ratio": 0.599853507147587,
+          "min_offset_shortfall_m": 0.2998802091195345,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": true,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000172",
+      "destination": "A2256W000176",
+      "length_and_avoid_return_screen": false,
+      "boundary_verified": false,
+      "junction_evidence": false,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 80,
+          "ordered_samples": 18,
+          "max_geometric_offset_m": 0.6777637557454204,
+          "min_parking_offset_m": 1.0,
+          "max_shiftable_ratio": 0.5307097221927257,
+          "min_offset_shortfall_m": 0.34390775680213737,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 80,
+          "ordered_samples": 18,
+          "max_geometric_offset_m": 0.6854575207658034,
+          "min_parking_offset_m": 1.0,
+          "max_shiftable_ratio": 0.5332466906416162,
+          "min_offset_shortfall_m": 0.34289582157343257,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000163",
+      "destination": "A2256W000160",
+      "length_and_avoid_return_screen": false,
+      "boundary_verified": true,
+      "junction_evidence": false,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 83,
+          "ordered_samples": 83,
+          "max_geometric_offset_m": 0.8178096425103831,
+          "min_parking_offset_m": 1.053776562294998,
+          "max_shiftable_ratio": 0.576846278226631,
+          "min_offset_shortfall_m": 0.3163707079629299,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 84,
+          "ordered_samples": 83,
+          "max_geometric_offset_m": 0.7476007427184121,
+          "min_parking_offset_m": 1.0,
+          "max_shiftable_ratio": 0.5547929480760693,
+          "min_offset_shortfall_m": 0.33042412448434333,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000014",
+      "destination": "A2256W000280",
+      "length_and_avoid_return_screen": false,
+      "boundary_verified": false,
+      "junction_evidence": false,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 73,
+          "ordered_samples": 46,
+          "max_geometric_offset_m": 1.006578689002359,
+          "min_parking_offset_m": 1.0,
+          "max_shiftable_ratio": 0.7415594309322999,
+          "min_offset_shortfall_m": 0.07932611863996075,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 73,
+          "ordered_samples": 46,
+          "max_geometric_offset_m": 0.7595556952217801,
+          "min_parking_offset_m": 1.0779115893070088,
+          "max_shiftable_ratio": 0.5586804051474553,
+          "min_offset_shortfall_m": 0.32808615147764764,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    },
+    {
+      "source": "A2256W000741",
+      "destination": "A2256W000740",
+      "length_and_avoid_return_screen": true,
+      "boundary_verified": true,
+      "junction_evidence": true,
+      "both_directions_allowed": true,
+      "directional_double_stripe": false,
+      "both_outer_edges": [
+        {
+          "station_samples": 435,
+          "ordered_samples": 435,
+          "max_geometric_offset_m": 0.8547858836207811,
+          "min_parking_offset_m": 1.0184276753505135,
+          "max_shiftable_ratio": 0.5876659666176793,
+          "min_offset_shortfall_m": 0.3088491501253652,
+          "sections_passing_parking": 0
+        },
+        {
+          "station_samples": 435,
+          "ordered_samples": 435,
+          "max_geometric_offset_m": 0.8554041780909474,
+          "min_parking_offset_m": 1.0,
+          "max_shiftable_ratio": 0.5878418660366,
+          "min_offset_shortfall_m": 0.30872410539907325,
+          "sections_passing_parking": 0
+        }
+      ],
+      "eligible_before_parking": false,
+      "screen_pass": false
+    }
+  ],
+  "pairs_passing_length_and_boundary_no_junction": [
+    "A2256W000409",
+    "A2256W000420",
+    "A2256W000304"
+  ],
+  "selected": [],
+  "outer_geometry_basis": "MGeo measured boundaries; no assumed pavement outside the marked corridor",
+  "installed_parking_thresholds": {
+    "avoidance.target_filtering.parked_vehicle.min_road_shoulder_width": 0.5,
+    "avoidance.target_filtering.parked_vehicle.th_offset_from_centerline": 1.0,
+    "avoidance.target_filtering.parked_vehicle.th_shiftable_ratio": 0.8
+  }
+}

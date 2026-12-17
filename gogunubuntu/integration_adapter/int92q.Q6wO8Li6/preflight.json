@@ -1,0 +1,15 @@
+{
+  "status": "PARTIAL",
+  "reason": "Docker socket access denied for the current session",
+  "domain": 97,
+  "localhost_only": true,
+  "map_and_route": "INT92N PASS reused",
+  "detection": "INT92P 50 m stationary horizon and 40 m scenario reused",
+  "stopped": "Archival planned stop verified; new ROS execution unavailable",
+  "parked": "No feasible classified parking footprint inside the surveyed corridor",
+  "avoidance_by_lane_change": "Zero valid archived candidates; exact rejection not recorded",
+  "driving_permitted": false,
+  "control": "CONTROL_BLOCKED",
+  "pcd_registration": "UNRESOLVED",
+  "real_erp42_dimensions": "UNVERIFIED"
+}

@@ -1,0 +1,1656 @@
+{
+  "maps": [
+    {
+      "map": "/home/a/kcity-team-integration/integration_adapter/int76.BZoH9DzD/lanelet2_map.osm",
+      "regulatory_types": {
+        "traffic_light": 35
+      },
+      "traffic_lights": {
+        "5111111": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000072",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111107",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111110",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111119": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000062",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111115",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111118",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111123": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000062",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111115",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111122",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111130": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000082",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111126",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111129",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111137": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000078",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111133",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111136",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111144": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000003",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111140",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111143",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111151": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000118",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111147",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111150",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111159": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000075",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111155",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111158",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111168": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000045",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111164",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111167",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111175": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000040",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111171",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111174",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111179": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000045",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111164",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111178",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111187": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000067",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111183",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111186",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111191": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000067",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111183",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111190",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111195": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000075",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111155",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111194",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111203": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000123",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111199",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111202",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111210": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000077",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111206",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111209",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111217": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000084",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111213",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111216",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111225": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000052",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111221",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111224",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111229": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000123",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111199",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111228",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111236": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000047",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111232",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111235",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111243": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000007",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111239",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111242",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111250": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000051",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111246",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111249",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111257": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000069",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111253",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111256",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111264": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000085",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111260",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111263",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111271": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000093",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111267",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111270",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111279": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000046",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111275",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111278",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111283": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000046",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111275",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111282",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111290": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000091",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111286",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111289",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111297": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000106",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111293",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111296",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111304": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000096",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111300",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111303",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111311": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000100",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111307",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111310",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111319": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000115",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111315",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111318",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111323": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000115",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111315",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111322",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111330": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000076",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111326",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111329",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111338": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000014",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111334",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111337",
+              "role": "refers"
+            }
+          ]
+        }
+      },
+      "linked_lanelets": {
+        "5011782": [
+          5111111
+        ],
+        "5014979": [
+          5111119
+        ],
+        "5034664": [
+          5111203
+        ],
+        "5036674": [
+          5111217
+        ],
+        "5039882": [
+          5111229
+        ],
+        "5040418": [
+          5111236
+        ],
+        "5041367": [
+          5111250
+        ],
+        "5044923": [
+          5111304
+        ],
+        "5077363": [
+          5111319
+        ],
+        "5077659": [
+          5111323
+        ],
+        "5078081": [
+          5111330
+        ],
+        "5098746": [
+          5111144
+        ],
+        "5098983": [
+          5111151
+        ],
+        "5099118": [
+          5111159
+        ],
+        "5099175": [
+          5111175
+        ],
+        "5099517": [
+          5111187
+        ],
+        "5099574": [
+          5111191
+        ],
+        "5099922": [
+          5111195
+        ],
+        "5100366": [
+          5111210
+        ],
+        "5100564": [
+          5111225
+        ],
+        "5100621": [
+          5111257
+        ],
+        "5100756": [
+          5111264
+        ],
+        "5100816": [
+          5111271
+        ],
+        "5100909": [
+          5111279
+        ],
+        "5101002": [
+          5111283
+        ],
+        "5101152": [
+          5111297
+        ],
+        "3006456": [
+          5111137
+        ],
+        "3006464": [
+          5111130
+        ],
+        "3006480": [
+          5111168
+        ],
+        "5104470": [
+          5111123
+        ],
+        "5104821": [
+          5111179
+        ],
+        "5105958": [
+          5111243
+        ],
+        "5106198": [
+          5111290
+        ],
+        "5106486": [
+          5111311
+        ],
+        "5109585": [
+          5111338
+        ]
+      },
+      "int81_route_signals": {},
+      "approved": false
+    },
+    {
+      "map": "/home/a/kcity-team-integration/latest/hyojun-int7/ERP42_WEBAPP_INTEGRATION/01_map/lanelet2_map.osm",
+      "regulatory_types": {
+        "traffic_light": 35
+      },
+      "traffic_lights": {
+        "5111111": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000072",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111107",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111110",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111119": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000062",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111115",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111118",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111123": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000062",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111115",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111122",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111130": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000082",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111126",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111129",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111137": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000078",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111133",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111136",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111144": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000003",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111140",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111143",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111151": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000118",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111147",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111150",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111159": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000075",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111155",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111158",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111168": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000045",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111164",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111167",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111175": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000040",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111171",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111174",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111179": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000045",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111164",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111178",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111187": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000067",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111183",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111186",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111191": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000067",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111183",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111190",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111195": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000075",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111155",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111194",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111203": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000123",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111199",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111202",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111210": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000077",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111206",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111209",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111217": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000084",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111213",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111216",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111225": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000052",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111221",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111224",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111229": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000123",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111199",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111228",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111236": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000047",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111232",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111235",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111243": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000007",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111239",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111242",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111250": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000051",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111246",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111249",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111257": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000069",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111253",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111256",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111264": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000085",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111260",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111263",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111271": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000093",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111267",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111270",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111279": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000046",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111275",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111278",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111283": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000046",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111275",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111282",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111290": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000091",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111286",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111289",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111297": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000106",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111293",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111296",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111304": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000096",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111300",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111303",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111311": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000100",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111307",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111310",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111319": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000115",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111315",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111318",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111323": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000115",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111315",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111322",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111330": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000076",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111326",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111329",
+              "role": "refers"
+            }
+          ]
+        },
+        "5111338": {
+          "tags": {
+            "type": "regulatory_element",
+            "subtype": "traffic_light",
+            "source_signal": "C1256W000014",
+            "review_only": "yes"
+          },
+          "members": [
+            {
+              "type": "way",
+              "ref": "5111334",
+              "role": "ref_line"
+            },
+            {
+              "type": "way",
+              "ref": "5111337",
+              "role": "refers"
+            }
+          ]
+        }
+      },
+      "linked_lanelets": {
+        "5011782": [
+          5111111
+        ],
+        "5014979": [
+          5111119
+        ],
+        "5034664": [
+          5111203
+        ],
+        "5036674": [
+          5111217
+        ],
+        "5039882": [
+          5111229
+        ],
+        "5040418": [
+          5111236
+        ],
+        "5041367": [
+          5111250
+        ],
+        "5044923": [
+          5111304
+        ],
+        "5077363": [
+          5111319
+        ],
+        "5077659": [
+          5111323
+        ],
+        "5078081": [
+          5111330
+        ],
+        "5098746": [
+          5111144
+        ],
+        "5098983": [
+          5111151
+        ],
+        "5099118": [
+          5111159
+        ],
+        "5099175": [
+          5111175
+        ],
+        "5099517": [
+          5111187
+        ],
+        "5099574": [
+          5111191
+        ],
+        "5099922": [
+          5111195
+        ],
+        "5100366": [
+          5111210
+        ],
+        "5100564": [
+          5111225
+        ],
+        "5100621": [
+          5111257
+        ],
+        "5100756": [
+          5111264
+        ],
+        "5100816": [
+          5111271
+        ],
+        "5100909": [
+          5111279
+        ],
+        "5101002": [
+          5111283
+        ],
+        "5101152": [
+          5111297
+        ],
+        "3006456": [
+          5111137
+        ],
+        "3006464": [
+          5111130
+        ],
+        "3006480": [
+          5111168
+        ],
+        "5104470": [
+          5111123
+        ],
+        "5104821": [
+          5111179
+        ],
+        "5105958": [
+          5111243
+        ],
+        "5106198": [
+          5111290
+        ],
+        "5106486": [
+          5111311
+        ],
+        "5109585": [
+          5111338
+        ]
+      },
+      "int81_route_signals": {},
+      "approved": false
+    },
+    {
+      "map": "/home/a/kcity-team-integration/latest/hyojun-int7/ERP42_WEBAPP_INTEGRATION/01_map/lanelet2_map_erp42_centerline_test.osm",
+      "regulatory_types": {},
+      "traffic_lights": {},
+      "linked_lanelets": {},
+      "int81_route_signals": {},
+      "approved": false
+    },
+    {
+      "map": "/home/a/kcity-team-integration/latest/hyojun-int7/ERP42_WEBAPP_INTEGRATION/01_map/lanelet2_map_erp42_centerline_v2_1797087111765655325.osm",
+      "regulatory_types": {},
+      "traffic_lights": {},
+      "linked_lanelets": {},
+      "int81_route_signals": {},
+      "approved": false
+    }
+  ],
+  "test_only": true,
+  "driving_permitted": false
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "Hjb LIVE and ERP42 CITY30 only",
+  "csv_sha256": "34dda2819115418f716668b92f7170dcd3c64abd1f744017ff97a4b1ee41971d",
+  "erp42_source_sha256": "8d34005e753368e596df9f83d8dbe9bd41beae0f99dfa90fdd9f47f69c08f612",
+  "web_path_rows": 4231,
+  "web_path_xy_range": [
+    [
+      -25.048569,
+      210.566376
+    ],
+    [
+      959.086243,
+      1855.150635
+    ]
+  ],
+  "web_garage_csv_xy": [
+    -3.191398,
+    1069.876099
+  ],
+  "web_candidate_count": 41,
+  "erp42_fixed_goal_xy": [
+    -33.519830207891076,
+    -252.32047135890633
+  ],
+  "nearest_web_candidate_distance_raw_xy": 1216.645,
+  "candidates_matching_erp42_fixed_goal_under_identity": 0,
+  "erp42_builder_offsets_observed_not_applied": {
+    "DX": 135.058,
+    "DY": 1509.463
+  },
+  "tracked_tree_map_assets": [],
+  "expected_host_artifacts_present": {
+    "/home/a/morai_ws/tools/kcity_loop/kcity_loop_candidate.json": false,
+    "/home/a/morai_ws/tools/kcity_loop/kcity_loop_geometry.json": false,
+    "/home/a/morai_ws/tools/kcity_city/city30_final_review_1797142625121323453/city30_release_1797146685363937348.json": false,
+    "/home/a/city30_checkpoints/20261214_060243_579490/manifest.json": false
+  },
+  "coordinate_identity_verified": false,
+  "garage_is_actual_erp42_start_verified": false,
+  "approved_real_stops": [],
+  "erp42_route_geometry_verified": false,
+  "real_route_blocked": true
+}

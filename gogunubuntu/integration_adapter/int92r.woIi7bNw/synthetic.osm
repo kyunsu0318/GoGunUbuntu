@@ -1,0 +1,494 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" generator="INT92R synthetic algorithm fixture">
+  <MetaInfo format_version="1" map_version="1.0" />
+  <node id="8000002" lat="37.2429646036" lon="126.7744189372" visible="true">
+    <tag k="local_x" v="0.0" />
+    <tag k="local_y" v="1.75" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000006" lat="37.2430111848" lon="126.7768975537" visible="true">
+    <tag k="local_x" v="220.0" />
+    <tag k="local_y" v="1.75" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000008" lat="37.2429330783" lon="126.7744198646" visible="true">
+    <tag k="local_x" v="0.0" />
+    <tag k="local_y" v="-1.75" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000012" lat="37.2429796594" lon="126.7768984801" visible="true">
+    <tag k="local_x" v="220.0" />
+    <tag k="local_y" v="-1.75" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000014" lat="37.2429015529" lon="126.7744207921" visible="true">
+    <tag k="local_x" v="0.0" />
+    <tag k="local_y" v="-5.25" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000018" lat="37.2429481340" lon="126.7768994065" visible="true">
+    <tag k="local_x" v="220.0" />
+    <tag k="local_y" v="-5.25" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000032" visible="true" lat="37.2429704291" lon="126.7747287639">
+    <tag k="local_x" v="27.500000000" />
+    <tag k="local_y" v="1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000033" visible="true" lat="37.2429762538" lon="126.7750385908">
+    <tag k="local_x" v="55.000000000" />
+    <tag k="local_y" v="1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000034" visible="true" lat="37.2429820776" lon="126.7753484177">
+    <tag k="local_x" v="82.500000000" />
+    <tag k="local_y" v="1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000035" visible="true" lat="37.2429879007" lon="126.7756582447">
+    <tag k="local_x" v="110.000000000" />
+    <tag k="local_y" v="1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000037" visible="true" lat="37.2429389037" lon="126.7747296913">
+    <tag k="local_x" v="27.500000000" />
+    <tag k="local_y" v="-1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000038" visible="true" lat="37.2429447284" lon="126.7750395180">
+    <tag k="local_x" v="55.000000000" />
+    <tag k="local_y" v="-1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000039" visible="true" lat="37.2429505522" lon="126.7753493448">
+    <tag k="local_x" v="82.500000000" />
+    <tag k="local_y" v="-1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000040" visible="true" lat="37.2429563753" lon="126.7756591716">
+    <tag k="local_x" v="110.000000000" />
+    <tag k="local_y" v="-1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000042" visible="true" lat="37.2429073784" lon="126.7747306186">
+    <tag k="local_x" v="27.500000000" />
+    <tag k="local_y" v="-5.250000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000043" visible="true" lat="37.2429132030" lon="126.7750404452">
+    <tag k="local_x" v="55.000000000" />
+    <tag k="local_y" v="-5.250000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000044" visible="true" lat="37.2429190269" lon="126.7753502718">
+    <tag k="local_x" v="82.500000000" />
+    <tag k="local_y" v="-5.250000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000045" visible="true" lat="37.2429248499" lon="126.7756600986">
+    <tag k="local_x" v="110.000000000" />
+    <tag k="local_y" v="-5.250000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000047" visible="true" lat="37.2429488409" lon="126.7744194009">
+    <tag k="local_x" v="0.000000000" />
+    <tag k="local_y" v="0.000000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000048" visible="true" lat="37.2429604911" lon="126.7750390544">
+    <tag k="local_x" v="55.000000000" />
+    <tag k="local_y" v="0.000000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000049" visible="true" lat="37.2429721380" lon="126.7756587082">
+    <tag k="local_x" v="110.000000000" />
+    <tag k="local_y" v="0.000000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000051" visible="true" lat="37.2429173156" lon="126.7744203284">
+    <tag k="local_x" v="0.000000000" />
+    <tag k="local_y" v="-3.500000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000052" visible="true" lat="37.2429289657" lon="126.7750399816">
+    <tag k="local_x" v="55.000000000" />
+    <tag k="local_y" v="-3.500000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000053" visible="true" lat="37.2429406126" lon="126.7756596351">
+    <tag k="local_x" v="110.000000000" />
+    <tag k="local_y" v="-3.500000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000055" visible="true" lat="37.2429937229" lon="126.7759680718">
+    <tag k="local_x" v="137.500000000" />
+    <tag k="local_y" v="1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000056" visible="true" lat="37.2429995443" lon="126.7762778990">
+    <tag k="local_x" v="165.000000000" />
+    <tag k="local_y" v="1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000057" visible="true" lat="37.2430053650" lon="126.7765877263">
+    <tag k="local_x" v="192.500000000" />
+    <tag k="local_y" v="1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000059" visible="true" lat="37.2429621975" lon="126.7759689986">
+    <tag k="local_x" v="137.500000000" />
+    <tag k="local_y" v="-1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000060" visible="true" lat="37.2429680189" lon="126.7762788257">
+    <tag k="local_x" v="165.000000000" />
+    <tag k="local_y" v="-1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000061" visible="true" lat="37.2429738396" lon="126.7765886528">
+    <tag k="local_x" v="192.500000000" />
+    <tag k="local_y" v="-1.750000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000063" visible="true" lat="37.2429306721" lon="126.7759699254">
+    <tag k="local_x" v="137.500000000" />
+    <tag k="local_y" v="-5.250000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000064" visible="true" lat="37.2429364936" lon="126.7762797524">
+    <tag k="local_x" v="165.000000000" />
+    <tag k="local_y" v="-5.250000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000065" visible="true" lat="37.2429423142" lon="126.7765895794">
+    <tag k="local_x" v="192.500000000" />
+    <tag k="local_y" v="-5.250000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000067" visible="true" lat="37.2429837816" lon="126.7762783623">
+    <tag k="local_x" v="165.000000000" />
+    <tag k="local_y" v="0.000000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000068" visible="true" lat="37.2429954221" lon="126.7768980169">
+    <tag k="local_x" v="220.000000000" />
+    <tag k="local_y" v="0.000000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000071" visible="true" lat="37.2429522563" lon="126.7762792890">
+    <tag k="local_x" v="165.000000000" />
+    <tag k="local_y" v="-3.500000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000072" visible="true" lat="37.2429638967" lon="126.7768989433">
+    <tag k="local_x" v="220.000000000" />
+    <tag k="local_y" v="-3.500000000" />
+    <tag k="ele" v="0.000000000" />
+  </node>
+  <node id="8000074" lat="37.2429893735" lon="126.7744182085" visible="true">
+    <tag k="local_x" v="0.0" />
+    <tag k="local_y" v="4.5" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000075" lat="37.2429951990" lon="126.7747280353" visible="true">
+    <tag k="local_x" v="27.5" />
+    <tag k="local_y" v="4.5" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000076" lat="37.2430010237" lon="126.7750378623" visible="true">
+    <tag k="local_x" v="55.0" />
+    <tag k="local_y" v="4.5" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000077" lat="37.2430068475" lon="126.7753476893" visible="true">
+    <tag k="local_x" v="82.5" />
+    <tag k="local_y" v="4.5" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000078" lat="37.2430126706" lon="126.7756575164" visible="true">
+    <tag k="local_x" v="110.0" />
+    <tag k="local_y" v="4.5" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000080" lat="37.2429769886" lon="126.7744185728" visible="true">
+    <tag k="local_x" v="0.0" />
+    <tag k="local_y" v="3.125" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000081" lat="37.2429828140" lon="126.7747283996" visible="true">
+    <tag k="local_x" v="27.5" />
+    <tag k="local_y" v="3.125" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000082" lat="37.2429886387" lon="126.7750382265" visible="true">
+    <tag k="local_x" v="55.0" />
+    <tag k="local_y" v="3.125" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000083" lat="37.2429944626" lon="126.7753480535" visible="true">
+    <tag k="local_x" v="82.5" />
+    <tag k="local_y" v="3.125" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000084" lat="37.2430002856" lon="126.7756578806" visible="true">
+    <tag k="local_x" v="110.0" />
+    <tag k="local_y" v="3.125" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000086" lat="37.2430184928" lon="126.7759673436" visible="true">
+    <tag k="local_x" v="137.5" />
+    <tag k="local_y" v="4.5" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000087" lat="37.2430243143" lon="126.7762771709" visible="true">
+    <tag k="local_x" v="165.0" />
+    <tag k="local_y" v="4.5" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000088" lat="37.2430301349" lon="126.7765869983" visible="true">
+    <tag k="local_x" v="192.5" />
+    <tag k="local_y" v="4.5" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000089" lat="37.2430359547" lon="126.7768968258" visible="true">
+    <tag k="local_x" v="220.0" />
+    <tag k="local_y" v="4.5" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000091" lat="37.2430002856" lon="126.7756578806" visible="true">
+    <tag k="local_x" v="110.0" />
+    <tag k="local_y" v="3.125" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000092" lat="37.2430061079" lon="126.7759677077" visible="true">
+    <tag k="local_x" v="137.5" />
+    <tag k="local_y" v="3.125" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000093" lat="37.2430119293" lon="126.7762775350" visible="true">
+    <tag k="local_x" v="165.0" />
+    <tag k="local_y" v="3.125" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000094" lat="37.2430177499" lon="126.7765873623" visible="true">
+    <tag k="local_x" v="192.5" />
+    <tag k="local_y" v="3.125" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <node id="8000095" lat="37.2430235697" lon="126.7768971897" visible="true">
+    <tag k="local_x" v="220.0" />
+    <tag k="local_y" v="3.125" />
+    <tag k="ele" v="0.0" />
+  </node>
+  <way id="8000031" visible="true">
+    <nd ref="8000002" />
+    <nd ref="8000032" />
+    <nd ref="8000033" />
+    <nd ref="8000034" />
+    <nd ref="8000035" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+    <tag k="color" v="white" />
+    <tag k="lane_change" v="no" />
+    <tag k="mgeo_boundary" v="SYNTH_INNER_SHOULDER_SOLID" />
+  </way>
+  <way id="5111389" visible="true">
+    <nd ref="8000008" />
+    <nd ref="8000037" />
+    <nd ref="8000038" />
+    <nd ref="8000039" />
+    <nd ref="8000040" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="dashed" />
+    <tag k="color" v="white" />
+    <tag k="lane_change" v="yes" />
+    <tag k="mgeo_boundary" v="SYNTH_SHARED_DASHED" />
+  </way>
+  <way id="8000041" visible="true">
+    <nd ref="8000014" />
+    <nd ref="8000042" />
+    <nd ref="8000043" />
+    <nd ref="8000044" />
+    <nd ref="8000045" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+    <tag k="color" v="white" />
+    <tag k="lane_change" v="no" />
+    <tag k="mgeo_boundary" v="SYNTH_RIGHT_SOLID" />
+  </way>
+  <way id="8000046" visible="true">
+    <nd ref="8000047" />
+    <nd ref="8000048" />
+    <nd ref="8000049" />
+    <tag k="type" v="virtual" />
+    <tag k="review_role" v="centerline" />
+  </way>
+  <way id="8000050" visible="true">
+    <nd ref="8000051" />
+    <nd ref="8000052" />
+    <nd ref="8000053" />
+    <tag k="type" v="virtual" />
+    <tag k="review_role" v="centerline" />
+  </way>
+  <way id="8000054" visible="true">
+    <nd ref="8000035" />
+    <nd ref="8000055" />
+    <nd ref="8000056" />
+    <nd ref="8000057" />
+    <nd ref="8000006" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+    <tag k="color" v="white" />
+    <tag k="lane_change" v="no" />
+    <tag k="mgeo_boundary" v="SYNTH_INNER_SHOULDER_SOLID" />
+  </way>
+  <way id="5111979" visible="true">
+    <nd ref="8000040" />
+    <nd ref="8000059" />
+    <nd ref="8000060" />
+    <nd ref="8000061" />
+    <nd ref="8000012" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="dashed" />
+    <tag k="color" v="white" />
+    <tag k="lane_change" v="yes" />
+    <tag k="mgeo_boundary" v="SYNTH_SHARED_DASHED" />
+  </way>
+  <way id="8000062" visible="true">
+    <nd ref="8000045" />
+    <nd ref="8000063" />
+    <nd ref="8000064" />
+    <nd ref="8000065" />
+    <nd ref="8000018" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+    <tag k="color" v="white" />
+    <tag k="lane_change" v="no" />
+    <tag k="mgeo_boundary" v="SYNTH_RIGHT_SOLID" />
+  </way>
+  <way id="8000066" visible="true">
+    <nd ref="8000049" />
+    <nd ref="8000067" />
+    <nd ref="8000068" />
+    <tag k="type" v="virtual" />
+    <tag k="review_role" v="centerline" />
+  </way>
+  <way id="8000070" visible="true">
+    <nd ref="8000053" />
+    <nd ref="8000071" />
+    <nd ref="8000072" />
+    <tag k="type" v="virtual" />
+    <tag k="review_role" v="centerline" />
+  </way>
+  <way id="8000073" visible="true">
+    <nd ref="8000074" />
+    <nd ref="8000075" />
+    <nd ref="8000076" />
+    <nd ref="8000077" />
+    <nd ref="8000078" />
+    <tag k="type" v="road_border" />
+    <tag k="lane_change" v="no" />
+  </way>
+  <way id="8000079" visible="true">
+    <nd ref="8000080" />
+    <nd ref="8000081" />
+    <nd ref="8000082" />
+    <nd ref="8000083" />
+    <nd ref="8000084" />
+    <tag k="type" v="virtual" />
+  </way>
+  <way id="8000085" visible="true">
+    <nd ref="8000078" />
+    <nd ref="8000086" />
+    <nd ref="8000087" />
+    <nd ref="8000088" />
+    <nd ref="8000089" />
+    <tag k="type" v="road_border" />
+    <tag k="lane_change" v="no" />
+  </way>
+  <way id="8000090" visible="true">
+    <nd ref="8000091" />
+    <nd ref="8000092" />
+    <nd ref="8000093" />
+    <nd ref="8000094" />
+    <nd ref="8000095" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="3006520" visible="true">
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="one_way" v="yes" />
+    <tag k="participant:vehicle" v="yes" />
+    <tag k="speed_limit" v="30 km/h" />
+    <tag k="review_only" v="yes" />
+    <tag k="source_link" v="synthetic_source" />
+    <tag k="int92l_segment" v="1" />
+    <member type="way" ref="8000031" role="left" />
+    <member type="way" ref="5111389" role="right" />
+    <member type="way" ref="8000046" role="centerline" />
+  </relation>
+  <relation id="5039556" visible="true">
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="one_way" v="yes" />
+    <tag k="participant:vehicle" v="yes" />
+    <tag k="speed_limit" v="30 km/h" />
+    <tag k="review_only" v="yes" />
+    <tag k="source_link" v="synthetic_neighbor" />
+    <tag k="int92l_segment" v="1" />
+    <member type="way" ref="5111389" role="left" />
+    <member type="way" ref="8000041" role="right" />
+    <member type="way" ref="8000050" role="centerline" />
+  </relation>
+  <relation id="5112272" visible="true">
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="one_way" v="yes" />
+    <tag k="participant:vehicle" v="yes" />
+    <tag k="speed_limit" v="30 km/h" />
+    <tag k="review_only" v="yes" />
+    <tag k="source_link" v="synthetic_source" />
+    <tag k="int92l_segment" v="2" />
+    <member type="way" ref="8000054" role="left" />
+    <member type="way" ref="5111979" role="right" />
+    <member type="way" ref="8000066" role="centerline" />
+  </relation>
+  <relation id="5112489" visible="true">
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="one_way" v="yes" />
+    <tag k="participant:vehicle" v="yes" />
+    <tag k="speed_limit" v="30 km/h" />
+    <tag k="review_only" v="yes" />
+    <tag k="source_link" v="synthetic_neighbor" />
+    <tag k="int92l_segment" v="2" />
+    <member type="way" ref="5111979" role="left" />
+    <member type="way" ref="8000062" role="right" />
+    <member type="way" ref="8000070" role="centerline" />
+  </relation>
+  <relation id="5300001" visible="true">
+    <member type="way" ref="8000073" role="left" />
+    <member type="way" ref="8000031" role="right" />
+    <member type="way" ref="8000079" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road_shoulder" />
+    <tag k="one_way" v="yes" />
+    <tag k="participant:vehicle" v="no" />
+    <tag k="speed_limit" v="30 km/h" />
+    <tag k="review_only" v="yes" />
+    <tag k="source_link" v="synthetic_shoulder_0" />
+  </relation>
+  <relation id="5300002" visible="true">
+    <member type="way" ref="8000085" role="left" />
+    <member type="way" ref="8000054" role="right" />
+    <member type="way" ref="8000090" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road_shoulder" />
+    <tag k="one_way" v="yes" />
+    <tag k="participant:vehicle" v="no" />
+    <tag k="speed_limit" v="30 km/h" />
+    <tag k="review_only" v="yes" />
+    <tag k="source_link" v="synthetic_shoulder_1" />
+  </relation>
+</osm>

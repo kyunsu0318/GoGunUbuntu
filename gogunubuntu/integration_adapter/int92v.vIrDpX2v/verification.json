@@ -1,0 +1,67 @@
+{
+  "status": "PARTIAL",
+  "verified": [
+    "archive decoding",
+    "marker construction and ROS2 serialization",
+    "incremental trace read",
+    "RViz configuration",
+    "live staging and shell syntax",
+    "runner preflight error exits"
+  ],
+  "scenarios": {
+    "parked": {
+      "source": "INT92S archived CDR, planning factors and fixture inputs",
+      "status": "INT92S archive / PASS",
+      "baseline_markers": 12,
+      "result_markers": 21,
+      "serialized_bytes": 23101,
+      "marker_namespaces": [
+        "Baseline",
+        "Candidate / static_obstacle_avoidance",
+        "Ego",
+        "Lane boundaries",
+        "Obstacles",
+        "Path end / zero speed",
+        "Planned return",
+        "Planner final output",
+        "Planner stop",
+        "Scenario"
+      ]
+    },
+    "ablc": {
+      "source": "INT92S archived CDR, planning factors and fixture inputs",
+      "status": "INT92S archive / PARTIAL",
+      "baseline_markers": 12,
+      "result_markers": 17,
+      "serialized_bytes": 10097,
+      "marker_namespaces": [
+        "Baseline",
+        "Ego",
+        "Lane boundaries",
+        "Obstacles",
+        "Path end / zero speed",
+        "Planner final output",
+        "Scenario"
+      ]
+    }
+  },
+  "rviz2": "/opt/ros/humble/bin/rviz2",
+  "display": ":1",
+  "runtime_unverified": {
+    "rviz_rendering": "xdpyinfo cannot open :1 in the agent session",
+    "live_ablc": "docker socket permission denied in the agent session",
+    "host_dds": "CycloneDDS configuration accepted, UDP interface enumeration blocked in the agent session"
+  },
+  "isolation": {
+    "ros_domain_id": 97,
+    "ros_localhost_only": true,
+    "host_discovery_tag": "per-run",
+    "control": "CONTROL_BLOCKED"
+  },
+  "prior_pass": "Replays archived parked trial. Live runner selects only the existing ABL case.",
+  "results_retained": "Transient-local marker relay remains active until the RViz2 window closes.",
+  "real_kcity_avoidance": "UNVERIFIED",
+  "pcd_registration": "UNRESOLVED",
+  "erp42_dimensions": "UNVERIFIED",
+  "driving_permitted": false
+}

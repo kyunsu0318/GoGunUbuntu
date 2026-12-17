@@ -1,0 +1,82 @@
+{
+  "status": "PARTIAL",
+  "scenario": "normal_lane_change",
+  "routing": "PASS_SYNTHETIC_NATIVE",
+  "avoidance": "NOT_VERIFIED",
+  "pcd_registration": "UNRESOLVED",
+  "real_erp42_dimensions": "UNVERIFIED",
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false,
+  "distance_report": {
+    "fixed_ego_odometry_speed_mps": 0.0,
+    "fixture_speed_cap_mps": 4.0,
+    "detection_static_mode": false,
+    "configured_min_forward_m": 50.0,
+    "configured_max_forward_m": 150.0,
+    "stationary_unshifted_forward_range_m": 50.0,
+    "forward_range_provenance": "calculated from live parameters for zero-speed, unshifted ego",
+    "static_avoidance_nominal_prepare_m": 2.78,
+    "lane_change_configured_min_speed_mps": 2.78,
+    "lane_change_min_speed_mps": 2.78,
+    "lane_change_max_lon_acc_mps2": 1.0,
+    "lane_change_configured_prepare_duration_s": [
+      2.0,
+      4.0
+    ],
+    "lane_change_adjusted_min_prepare_duration_s": 2.78,
+    "lane_change_prepare_at_max_accel_m": 3.8641999999999994,
+    "selected_placement": null,
+    "runtime_lane_change_condition_samples": [],
+    "visual_detection_polygon_forward_m": null,
+    "visual_polygon_is_effective_filter_threshold": false
+  },
+  "planner_exclusion_markers": [],
+  "runtime_lane_change_condition_samples": [],
+  "runtime_exclusion_log": [],
+  "candidate_counts": {
+    "static_obstacle_avoidance": {
+      "received": 99,
+      "valid": 0,
+      "empty_or_single_point": 99
+    },
+    "avoidance_by_lane_change": {
+      "received": 99,
+      "valid": 0,
+      "empty_or_single_point": 99
+    },
+    "lane_change_right": {
+      "received": 99,
+      "valid": 0,
+      "empty_or_single_point": 99
+    }
+  },
+  "normal_lane_change": {
+    "candidate": {
+      "path_received": false,
+      "verified": false
+    },
+    "final": {
+      "path_received": true,
+      "verified": true,
+      "source_footprint_seen_before_target": true,
+      "initial_lateral_m": 0.0,
+      "peak_lateral_m": 3.5,
+      "target_entry_x_m": 43.19679825995718,
+      "source_return_x_m": null,
+      "terminal_deviation_from_goal_lane_center_m": 0.0,
+      "boundary_intrusions": 0
+    },
+    "obstacles_in_scenario": 0
+  },
+  "normal_lane_change_debug": {
+    "module_marker_text": [
+      "Current lanes: 3006520, 5112272 | Target lanes: 5039556, 5112489",
+      "Normal : SafeToLaneChange",
+      "lat_accel[m/s2]  | lon_accel[m/s2]  |  velocity[m/s]  |  duration[s]  |   length[m]   |  max_length_th[m]  |  path_index   \n----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\nprep_metrics:      0.000           1.000           4.000         4.000          8.000          173.988            -       \nlc_metrics:         \n                 0.400           0.640           4.170         6.770         28.231          184.000            0       \n",
+      "type: ConstantJerk | vel: 4.000[m/s] | lon_acc: 0.640[m/s2] | lat_acc: 0.400[m/s2] | t: 6.770[s] | L: 28.231[m]",
+      "vel: 4.000[m/s] | lon_acc: 1.000[m/s2] | t: 4.000[s] | L: 8.000[m]"
+    ],
+    "module_rejection_log": []
+  },
+  "reason": "Native lane-change trajectory evidence incomplete"
+}

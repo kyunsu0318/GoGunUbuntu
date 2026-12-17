@@ -1,0 +1,21 @@
+{
+  "status": "PARTIAL",
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false,
+  "runtime": {
+    "docker_socket": "/var/run/docker.sock",
+    "result": "permission denied",
+    "shell_runner_exit_code": 2,
+    "domain_requested": 97,
+    "localhost_only": true,
+    "autoware_native_loading_and_routing": "NOT_RUN",
+    "behavior_candidate_final_and_rtc": "NOT_RUN"
+  },
+  "verified_locally": [
+    "Docker access failure exits before staging or starting a node",
+    "runner shell syntax and Python syntax",
+    "INT92B fixture adapter anchors",
+    "INT92M fixture geometry parsing and footprint overlap smoke checks"
+  ],
+  "pcd_registration": "UNRESOLVED"
+}

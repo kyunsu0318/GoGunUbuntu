@@ -1,0 +1,3215 @@
+{
+  "mgeo_path": "/home/a/kcity-team-integration/integration_adapter/int92j.6r65XYPa/maps/kcity_2025/MGeo",
+  "matched_links": 532,
+  "matched_test_links": [
+    "A2256W000014",
+    "A2256W000122",
+    "A2256W000248",
+    "A2256W000263",
+    "A2256W000290"
+  ],
+  "compatible_candidates": [
+    {
+      "source": "A2256W000543",
+      "destination": "A2256W000546",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5004145,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5010963,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000449",
+      "destination": "A2256W000438",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5006568,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5026010,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000546",
+      "destination": "A2256W000543",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5010963,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5004145,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000450",
+      "destination": "A2256W000443",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5011507,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5015937,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000451",
+      "destination": "A2256W000427",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 3006568,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5021064,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000389",
+      "destination": "A2256W000392",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5011940,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5013934,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000409",
+      "destination": "A2256W000410",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5012451,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5021929,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000409",
+      "destination": "A2256W000411",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5012451,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006548,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000390",
+      "destination": "A2256W000008",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5012680,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5054992,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000411",
+      "destination": "A2256W000409",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006548,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5012451,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000385",
+      "destination": "A2256W000360",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006488,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5099295,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000392",
+      "destination": "A2256W000389",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5013934,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5011940,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000393",
+      "destination": "A2256W000400",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5014979,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5104470,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000423",
+      "destination": "A2256W000425",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5015211,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5020816,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000420",
+      "destination": "A2256W000430",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006552,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5017467,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000443",
+      "destination": "A2256W000450",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5015937,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5011507,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000440",
+      "destination": "A2256W000339",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5016022,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5031218,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000444",
+      "destination": "A2256W000447",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5016326,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5027127,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000429",
+      "destination": "A2256W000418",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5017211,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5019619,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000430",
+      "destination": "A2256W000431",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5017467,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5017723,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000430",
+      "destination": "A2256W000420",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5017467,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006552,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000431",
+      "destination": "A2256W000433",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5017723,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5027822,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000431",
+      "destination": "A2256W000430",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5017723,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5017467,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000421",
+      "destination": "A2256W000435",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5019111,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5028574,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000418",
+      "destination": "A2256W000429",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5019619,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5017211,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000418",
+      "destination": "A2256W000410",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5019619,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5021929,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000424",
+      "destination": "A2256W000432",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5020590,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5027572,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000425",
+      "destination": "A2256W000423",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5020816,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5015211,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000426",
+      "destination": "A2256W000427",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5020940,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5021064,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000427",
+      "destination": "A2256W000426",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5021064,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5020940,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000427",
+      "destination": "A2256W000451",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5021064,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006568,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000410",
+      "destination": "A2256W000418",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5021929,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5019619,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000410",
+      "destination": "A2256W000409",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5021929,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5012451,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000400",
+      "destination": "A2256W000393",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5104470,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5014979,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000347",
+      "destination": "A2256W000346",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5024736,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006476,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000344",
+      "destination": "A2256W000343",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5098569,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006472,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000346",
+      "destination": "A2256W000347",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006476,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5024736,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000346",
+      "destination": "A2256W000176",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006476,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5047575,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000321",
+      "destination": "A2256W000320",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5104677,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5025662,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000320",
+      "destination": "A2256W000321",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5025662,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5104677,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000438",
+      "destination": "A2256W000449",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5026010,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5006568,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000447",
+      "destination": "A2256W000444",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5027127,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5016326,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000432",
+      "destination": "A2256W000424",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5027572,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5020590,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000432",
+      "destination": "A2256W000153",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5027572,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006564,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000433",
+      "destination": "A2256W000431",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5027822,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5017723,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000435",
+      "destination": "A2256W000421",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5028574,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5019111,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000436",
+      "destination": "A2256W000437",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5028670,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5028747,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000437",
+      "destination": "A2256W000436",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5028747,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5028670,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000377",
+      "destination": "A2256W000374",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5098932,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006496,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000377",
+      "destination": "A2256W000376",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5098932,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5099031,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000376",
+      "destination": "A2256W000377",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5099031,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5098932,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000381",
+      "destination": "A2256W000178",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006492,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5101737,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000381",
+      "destination": "A2256W000372",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006492,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034036,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000378",
+      "destination": "A2256W000268",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5029302,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5033544,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000383",
+      "destination": "A2256W000382",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5099118,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5099922,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000366",
+      "destination": "A2256W000367",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006480,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5105148,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000366",
+      "destination": "A2256W000361",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006480,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5104821,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000352",
+      "destination": "A2256W000019",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 3006468,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5053946,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000361",
+      "destination": "A2256W000366",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5104821,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006480,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000360",
+      "destination": "A2256W000385",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5099295,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006488,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000367",
+      "destination": "A2256W000366",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5105148,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006480,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000339",
+      "destination": "A2256W000440",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5031218,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5016022,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000343",
+      "destination": "A2256W000344",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006472,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5098569,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000280",
+      "destination": "A2256W000014",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5031911,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5055642,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000280",
+      "destination": "A2256W000281",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5031911,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5032026,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000281",
+      "destination": "A2256W000280",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5032026,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5031911,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000281",
+      "destination": "A2256W000283",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5032026,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5032189,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000282",
+      "destination": "A2256W000301",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006512,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5035727,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000283",
+      "destination": "A2256W000281",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5032189,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5032026,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000283",
+      "destination": "A2256W000112",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5032189,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5056244,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000284",
+      "destination": "A2256W000285",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5032304,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5032419,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000285",
+      "destination": "A2256W000284",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5032419,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5032304,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000286",
+      "destination": "A2256W000287",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5032594,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006508,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000286",
+      "destination": "A2256W000015",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5032594,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5055476,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000287",
+      "destination": "A2256W000286",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006508,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5032594,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000258",
+      "destination": "A2256W000259",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5099517,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5099574,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000259",
+      "destination": "A2256W000258",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5099574,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5099517,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000264",
+      "destination": "A2256W000267",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006504,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5099772,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000266",
+      "destination": "A2256W000267",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5099724,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5099772,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000267",
+      "destination": "A2256W000264",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5099772,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006504,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000267",
+      "destination": "A2256W000266",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5099772,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5099724,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000268",
+      "destination": "A2256W000373",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5033544,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034181,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000268",
+      "destination": "A2256W000378",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5033544,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5029302,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000269",
+      "destination": "A2256W000374",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5101872,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006496,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000270",
+      "destination": "A2256W000273",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5033603,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5036156,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000271",
+      "destination": "A2256W000273",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5033628,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5036156,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000382",
+      "destination": "A2256W000383",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5099922,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5099118,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000370",
+      "destination": "A2256W000371",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5033824,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006484,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000372",
+      "destination": "A2256W000381",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5034036,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006492,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000372",
+      "destination": "A2256W000375",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5034036,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034327,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000373",
+      "destination": "A2256W000268",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5034181,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5033544,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000374",
+      "destination": "A2256W000269",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006496,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5101872,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000374",
+      "destination": "A2256W000377",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006496,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5098932,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000375",
+      "destination": "A2256W000372",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5034327,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034036,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000312",
+      "destination": "A2256W000313",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5034367,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034410,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000313",
+      "destination": "A2256W000312",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5034410,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034367,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000314",
+      "destination": "A2256W000205",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5034453,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5038169,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000315",
+      "destination": "A2256W000310",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5034664,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5039882,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000316",
+      "destination": "A2256W000121",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5034773,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5049346,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000317",
+      "destination": "A2256W000298",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5034804,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5035544,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000317",
+      "destination": "A2256W000191",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5034804,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5047334,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000318",
+      "destination": "A2256W000319",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5034898,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034983,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000319",
+      "destination": "A2256W000318",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5034983,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034898,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000288",
+      "destination": "A2256W000291",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5100012,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5100096,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000288",
+      "destination": "A2256W000289",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5100012,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5100054,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000289",
+      "destination": "A2256W000288",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5100054,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5100012,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000290",
+      "destination": "A2256W000291",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5035082,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5100096,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000291",
+      "destination": "A2256W000290",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5100096,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5035082,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000291",
+      "destination": "A2256W000288",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5100096,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5100012,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000293",
+      "destination": "A2256W000306",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5035226,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5038877,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000298",
+      "destination": "A2256W000317",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5035544,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034804,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000299",
+      "destination": "A2256W000079",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5035572,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5047301,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000300",
+      "destination": "A2256W000303",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 3006516,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5100228,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000301",
+      "destination": "A2256W000282",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5035727,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006512,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000303",
+      "destination": "A2256W000300",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5100228,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006516,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000272",
+      "destination": "A2256W000275",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 3006500,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5036383,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000273",
+      "destination": "A2256W000270",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5036156,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5033603,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000273",
+      "destination": "A2256W000271",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5036156,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5033628,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000274",
+      "destination": "A2256W000275",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5036268,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5036383,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000275",
+      "destination": "A2256W000272",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5036383,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006500,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000275",
+      "destination": "A2256W000274",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5036383,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5036268,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000278",
+      "destination": "A2256W000279",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5100261,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5100294,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000279",
+      "destination": "A2256W000278",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5100294,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5100261,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000221",
+      "destination": "A2256W000746",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5036774,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5096311,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000196",
+      "destination": "A2256W000199",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5037523,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5037691,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000198",
+      "destination": "A2256W000613",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5037654,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5078831,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000199",
+      "destination": "A2256W000196",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5037691,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5037523,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000202",
+      "destination": "A2256W000009",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5038066,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5056664,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000203",
+      "destination": "A2256W000077",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5038104,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5047255,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000205",
+      "destination": "A2256W000314",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5038169,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034453,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000304",
+      "destination": "A2256W000307",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 3006520,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5039556,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000306",
+      "destination": "A2256W000293",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5038877,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5035226,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000307",
+      "destination": "A2256W000304",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5039556,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006520,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000310",
+      "destination": "A2256W000315",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5039882,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034664,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000224",
+      "destination": "A2256W000225",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5100909,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5101002,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000225",
+      "destination": "A2256W000224",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5101002,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5100909,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000172",
+      "destination": "A2256W000176",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5043853,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5047575,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000153",
+      "destination": "A2256W000432",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 3006564,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5027572,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000246",
+      "destination": "A2256W000247",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5046136,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5101365,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000247",
+      "destination": "A2256W000246",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5101365,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5046136,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000139",
+      "destination": "A2256W000867",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5046251,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5073479,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000067",
+      "destination": "A2256W001100",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5046511,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5057730,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000077",
+      "destination": "A2256W000203",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5047255,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5038104,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000079",
+      "destination": "A2256W000299",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5047301,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5035572,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000191",
+      "destination": "A2256W000317",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5047334,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034804,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000176",
+      "destination": "A2256W000346",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5047575,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006476,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000176",
+      "destination": "A2256W000172",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5047575,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5043853,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000163",
+      "destination": "A2256W000160",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5048362,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5106912,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000160",
+      "destination": "A2256W000163",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5106912,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5048362,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000160",
+      "destination": "A2256W000162",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5106912,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5048664,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000162",
+      "destination": "A2256W000160",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5048664,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5106912,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000121",
+      "destination": "A2256W000316",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5049346,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5034773,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000122",
+      "destination": "A2256W000013",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5049452,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5055116,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000019",
+      "destination": "A2256W000352",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5053946,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006468,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000008",
+      "destination": "A2256W000390",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5054992,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5012680,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000013",
+      "destination": "A2256W000122",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5055116,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5049452,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000015",
+      "destination": "A2256W000286",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5055476,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5032594,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000014",
+      "destination": "A2256W000280",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5055642,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5031911,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000127",
+      "destination": "A2256W000391",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5056133,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5098513,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000112",
+      "destination": "A2256W000283",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5056244,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5032189,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000009",
+      "destination": "A2256W000202",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5056664,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5038066,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001100",
+      "destination": "A2256W000067",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5057730,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5046511,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000867",
+      "destination": "A2256W000139",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5073479,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5046251,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001164",
+      "destination": "A2256W001162",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5075429,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5076608,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001163",
+      "destination": "A2256W001162",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5075754,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5076608,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000726",
+      "destination": "A2256W000729",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5075855,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5076039,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000729",
+      "destination": "A2256W000726",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5076039,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5075855,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000716",
+      "destination": "A2256W000717",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5076162,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5076283,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000717",
+      "destination": "A2256W000716",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5076283,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5076162,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001162",
+      "destination": "A2256W001164",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5076608,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5075429,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001162",
+      "destination": "A2256W001163",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5076608,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5075754,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000759",
+      "destination": "A2256W000758",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5077363,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5077659,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000757",
+      "destination": "A2256W000758",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5077511,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5077659,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000757",
+      "destination": "A2256W000756",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5077511,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5086758,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000758",
+      "destination": "A2256W000759",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5077659,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5077363,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000758",
+      "destination": "A2256W000757",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5077659,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5077511,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000613",
+      "destination": "A2256W000198",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5078831,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5037654,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001202",
+      "destination": "A2256W001203",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5083270,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5084323,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001086",
+      "destination": "A2256W001095",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5083583,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5085868,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001178",
+      "destination": "A2256W001184",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5083698,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5084571,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001203",
+      "destination": "A2256W001202",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5084323,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5083270,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001184",
+      "destination": "A2256W001178",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5084571,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5083698,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001200",
+      "destination": "A2256W001201",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5084729,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5085983,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001095",
+      "destination": "A2256W001086",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5085868,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5083583,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001201",
+      "destination": "A2256W001200",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5085983,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5084729,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001220",
+      "destination": "A2256W001214",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5086462,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5087703,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000747",
+      "destination": "A2256W000223",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5086543,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5087794,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000178",
+      "destination": "A2256W000381",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5101737,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006492,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000756",
+      "destination": "A2256W000757",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5086758,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5077511,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000371",
+      "destination": "A2256W000370",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 3006484,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5033824,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001214",
+      "destination": "A2256W001220",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5087703,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5086462,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000223",
+      "destination": "A2256W000747",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5087794,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5086543,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000054",
+      "destination": "A2256W000849",
+      "side": "right",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 3006540,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5088976,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000849",
+      "destination": "A2256W000054",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5088976,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 3006540,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000740",
+      "destination": "A2256W000741",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5090899,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5109585,
+        "vehicle": "yes"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000741",
+      "destination": "A2256W000740",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5109585,
+        "vehicle": "yes"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5090899,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W001096",
+      "destination": "A2256W000869",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5092398,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5092474,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000869",
+      "destination": "A2256W001096",
+      "side": "right",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5092474,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5092398,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000746",
+      "destination": "A2256W000221",
+      "side": "left",
+      "permission": false,
+      "source_lanelet": {
+        "lanelet_id": 5096311,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5036774,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    },
+    {
+      "source": "A2256W000391",
+      "destination": "A2256W000127",
+      "side": "left",
+      "permission": true,
+      "source_lanelet": {
+        "lanelet_id": 5098513,
+        "vehicle": "no"
+      },
+      "destination_lanelet": {
+        "lanelet_id": 5056133,
+        "vehicle": "no"
+      },
+      "destination_exists": true,
+      "approved": false
+    }
+  ],
+  "test_only": true,
+  "driving_permitted": false
+}

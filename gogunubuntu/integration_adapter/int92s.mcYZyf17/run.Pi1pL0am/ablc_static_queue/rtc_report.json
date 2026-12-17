@@ -1,0 +1,606 @@
+{
+  "live_parameters": {
+    "avoidance_by_lane_change.enable_rtc": false,
+    "bidirectional_traffic.enable_rtc": false,
+    "goal_planner.enable_rtc": false,
+    "lane_change_left.enable_rtc": false,
+    "lane_change_right.enable_rtc": false,
+    "side_shift.enable_rtc": false,
+    "start_planner.enable_rtc": false,
+    "static_obstacle_avoidance.enable_rtc": false
+  },
+  "observed_messages": {
+    "baseline:/int92s/planning/auto_mode_status/static_obstacle_avoidance_left": [
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      }
+    ],
+    "baseline:/int92s/planning/auto_mode_status/static_obstacle_avoidance_right": [
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      }
+    ],
+    "baseline:/int92s/planning/auto_mode_status/lane_change_right": [
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      }
+    ],
+    "baseline:/int92s/planning/auto_mode_status/lane_change_left": [
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      }
+    ],
+    "baseline:/int92s/planning/cooperate_status/static_obstacle_avoidance_left": [
+      {
+        "stamp": {
+          "sec": 1797363103,
+          "nanosec": 970281289
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 67303414
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 167256973
+        },
+        "statuses": []
+      }
+    ],
+    "baseline:/int92s/planning/cooperate_status/static_obstacle_avoidance_right": [
+      {
+        "stamp": {
+          "sec": 1797363103,
+          "nanosec": 970259041
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 67285647
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 167239388
+        },
+        "statuses": []
+      }
+    ],
+    "baseline:/int92s/planning/cooperate_status/avoidance_by_lane_change_left": [
+      {
+        "stamp": {
+          "sec": 1797363103,
+          "nanosec": 970329134
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 67348886
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 167304088
+        },
+        "statuses": []
+      }
+    ],
+    "baseline:/int92s/planning/cooperate_status/avoidance_by_lane_change_right": [
+      {
+        "stamp": {
+          "sec": 1797363103,
+          "nanosec": 970324172
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 67343494
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 167299044
+        },
+        "statuses": []
+      }
+    ],
+    "baseline:/int92s/planning/cooperate_status/lane_change_left": [
+      {
+        "stamp": {
+          "sec": 1797363103,
+          "nanosec": 970316804
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 67336234
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 167291741
+        },
+        "statuses": []
+      }
+    ],
+    "baseline:/int92s/planning/cooperate_status/lane_change_right": [
+      {
+        "stamp": {
+          "sec": 1797363103,
+          "nanosec": 970309593
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 67328578
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363104,
+          "nanosec": 167284102
+        },
+        "statuses": []
+      }
+    ],
+    "obstacle:/int92s/planning/auto_mode_status/static_obstacle_avoidance_left": [
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 3
+        },
+        "is_auto_mode": true
+      }
+    ],
+    "obstacle:/int92s/planning/auto_mode_status/static_obstacle_avoidance_right": [
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 4
+        },
+        "is_auto_mode": true
+      }
+    ],
+    "obstacle:/int92s/planning/auto_mode_status/lane_change_right": [
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 2
+        },
+        "is_auto_mode": true
+      }
+    ],
+    "obstacle:/int92s/planning/auto_mode_status/lane_change_left": [
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      },
+      {
+        "module": {
+          "type": 1
+        },
+        "is_auto_mode": true
+      }
+    ],
+    "obstacle:/int92s/planning/cooperate_status/static_obstacle_avoidance_right": [
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 667591673
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 767776769
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 967722565
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 67842929
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 167826629
+        },
+        "statuses": []
+      }
+    ],
+    "obstacle:/int92s/planning/cooperate_status/static_obstacle_avoidance_left": [
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 667613051
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 767802972
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 867625210
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 67871056
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 167850415
+        },
+        "statuses": []
+      }
+    ],
+    "obstacle:/int92s/planning/cooperate_status/avoidance_by_lane_change_left": [
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 667682983
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 867695671
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 967827783
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 67922717
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 167926176
+        },
+        "statuses": []
+      }
+    ],
+    "obstacle:/int92s/planning/cooperate_status/avoidance_by_lane_change_right": [
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 667675240
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 867686636
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 967817648
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 67916847
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 167919923
+        },
+        "statuses": []
+      }
+    ],
+    "obstacle:/int92s/planning/cooperate_status/lane_change_left": [
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 667663028
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 867674791
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 967804653
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 67908961
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 268147002
+        },
+        "statuses": []
+      }
+    ],
+    "obstacle:/int92s/planning/cooperate_status/lane_change_right": [
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 667652520
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 867663710
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363112,
+          "nanosec": 967793055
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 67900896
+        },
+        "statuses": []
+      },
+      {
+        "stamp": {
+          "sec": 1797363113,
+          "nanosec": 268138937
+        },
+        "statuses": []
+      }
+    ]
+  },
+  "message_counts": {
+    "baseline:/int92s/planning/auto_mode_status/static_obstacle_avoidance_left": 3,
+    "baseline:/int92s/planning/auto_mode_status/static_obstacle_avoidance_right": 3,
+    "baseline:/int92s/planning/auto_mode_status/lane_change_right": 3,
+    "baseline:/int92s/planning/auto_mode_status/lane_change_left": 3,
+    "baseline:/int92s/planning/cooperate_status/static_obstacle_avoidance_left": 3,
+    "baseline:/int92s/planning/cooperate_status/static_obstacle_avoidance_right": 3,
+    "baseline:/int92s/planning/cooperate_status/avoidance_by_lane_change_left": 3,
+    "baseline:/int92s/planning/cooperate_status/avoidance_by_lane_change_right": 3,
+    "baseline:/int92s/planning/cooperate_status/lane_change_left": 3,
+    "baseline:/int92s/planning/cooperate_status/lane_change_right": 3,
+    "obstacle:/int92s/planning/auto_mode_status/static_obstacle_avoidance_left": 81,
+    "obstacle:/int92s/planning/auto_mode_status/static_obstacle_avoidance_right": 81,
+    "obstacle:/int92s/planning/auto_mode_status/lane_change_right": 81,
+    "obstacle:/int92s/planning/auto_mode_status/lane_change_left": 81,
+    "obstacle:/int92s/planning/cooperate_status/static_obstacle_avoidance_right": 81,
+    "obstacle:/int92s/planning/cooperate_status/static_obstacle_avoidance_left": 81,
+    "obstacle:/int92s/planning/cooperate_status/avoidance_by_lane_change_left": 81,
+    "obstacle:/int92s/planning/cooperate_status/avoidance_by_lane_change_right": 81,
+    "obstacle:/int92s/planning/cooperate_status/lane_change_left": 81,
+    "obstacle:/int92s/planning/cooperate_status/lane_change_right": 81
+  },
+  "read_only": true,
+  "approval_requests_sent": 0
+}

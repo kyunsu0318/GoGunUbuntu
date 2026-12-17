@@ -1,0 +1,16 @@
+# MORAI H2 v.R1.260527.H2 erp42.prefab, static simulation geometry.
+# Source and derivations: int43_erp42_evidence.json / INT43_REPORT.md.
+# Tire width is the maximum of the four wheel mesh AABB widths.
+# Overhangs and height use the prefab BoxCollTrigger envelope.
+/**:
+  ros__parameters:
+    wheel_radius: 0.200000003
+    wheel_width: 0.165566891
+    wheel_base: 0.782000005
+    wheel_tread: 0.972000003
+    front_overhang: 0.447078973
+    rear_overhang: 0.408935279
+    left_overhang: 0.082959175
+    right_overhang: 0.083286107
+    vehicle_height: 0.623291492
+    max_steer_angle: 0.610865238

@@ -1,0 +1,19 @@
+{
+  "event": "frame",
+  "observed_ns": 1797418694875432317,
+  "ego": null,
+  "outputs": {
+    "lidar": {
+      "frame": "Lidar3D-4",
+      "stamp_ns": 1797369732474000000,
+      "transforms": {
+        "base_link": {
+          "error": "Lookup would require extrapolation into the future.  Requested time 1797369732.474000 but the latest data is at time 1797369732.363081, when looking up transform from frame [Lidar3D-4] to frame [base_link]"
+        },
+        "map": {
+          "error": "Could not find a connection between 'map' and 'Lidar3D-4' because they are not part of the same tree.Tf has two or more unconnected trees."
+        }
+      }
+    }
+  }
+}

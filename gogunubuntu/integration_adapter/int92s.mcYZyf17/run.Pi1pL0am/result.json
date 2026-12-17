@@ -1,0 +1,424 @@
+{
+  "status": "PARTIAL",
+  "real_map": "NO_ELIGIBLE_PARKING_CORRIDOR",
+  "synthetic_algorithm": "NOT_VERIFIED",
+  "normal_lane_change_final": "PASS_REUSED_INT92R",
+  "synthetic_map_and_native_routing": "PASS_REUSED_INT92R",
+  "cases": {
+    "parked_overlap": {
+      "status": "PASS",
+      "scenario": "parked_overlap",
+      "routing": "PASS_SYNTHETIC_NATIVE",
+      "avoidance": "PASS",
+      "pcd_registration": "UNRESOLVED",
+      "real_erp42_dimensions": "UNVERIFIED",
+      "control": "CONTROL_BLOCKED",
+      "driving_permitted": false,
+      "distance_report": {
+        "fixed_ego_odometry_speed_mps": 0.0,
+        "fixture_speed_cap_mps": 4.0,
+        "detection_static_mode": false,
+        "configured_min_forward_m": 50.0,
+        "configured_max_forward_m": 150.0,
+        "stationary_unshifted_forward_range_m": 50.0,
+        "forward_range_provenance": "calculated from live parameters for zero-speed, unshifted ego",
+        "static_avoidance_nominal_prepare_m": 2.78,
+        "lane_change_configured_min_speed_mps": 2.78,
+        "lane_change_min_speed_mps": 2.78,
+        "lane_change_max_lon_acc_mps2": 1.0,
+        "lane_change_configured_prepare_duration_s": [
+          2.0,
+          4.0
+        ],
+        "lane_change_adjusted_min_prepare_duration_s": 2.78,
+        "lane_change_prepare_at_max_accel_m": 3.8641999999999994,
+        "selected_placement": {
+          "obstacle": {
+            "x": 55.0,
+            "y": 1.8,
+            "z": 0.75,
+            "yaw": 0.0
+          },
+          "object_center_distance_m": 40.0
+        },
+        "runtime_lane_change_condition_samples": [],
+        "visual_detection_polygon_forward_m": 62.88999938964844,
+        "visual_polygon_is_effective_filter_threshold": false
+      },
+      "planner_exclusion_markers": [
+        "NONE(PARKED)"
+      ],
+      "runtime_lane_change_condition_samples": [],
+      "runtime_exclusion_log": [],
+      "candidate_counts": {
+        "static_obstacle_avoidance": {
+          "received": 74,
+          "valid": 73,
+          "empty_or_single_point": 1
+        },
+        "avoidance_by_lane_change": {
+          "received": 74,
+          "valid": 0,
+          "empty_or_single_point": 74
+        },
+        "lane_change_right": {
+          "received": 74,
+          "valid": 0,
+          "empty_or_single_point": 74
+        }
+      },
+      "path_geometry": {
+        "normal": {
+          "poses": 104,
+          "scored_footprints": 968,
+          "boundary_intrusions": 0,
+          "obstacle_intersection_footprints": 44,
+          "minimum_obstacle_clearance_m": 0.0,
+          "signed_lateral_from_normal_m": [
+            0.0,
+            0.0
+          ],
+          "peak_abs_lateral_m": 0.0,
+          "past_obstacle_m": 153.0,
+          "returned_to_source_footprint_after_obstacle": true,
+          "last_path_speed_mps": 0.0
+        },
+        "final": {
+          "poses": 105,
+          "scored_footprints": 1018,
+          "boundary_intrusions": 0,
+          "obstacle_intersection_footprints": 0,
+          "minimum_obstacle_clearance_m": 0.7532815115323881,
+          "signed_lateral_from_normal_m": [
+            -0.8238672746477131,
+            -0.7269269159923232
+          ],
+          "peak_abs_lateral_m": 0.8238672746477131,
+          "past_obstacle_m": 153.0,
+          "returned_to_source_footprint_after_obstacle": true,
+          "last_path_speed_mps": 0.0
+        },
+        "candidates": {
+          "static_obstacle_avoidance": {
+            "poses": 499,
+            "scored_footprints": 997,
+            "boundary_intrusions": 0,
+            "obstacle_intersection_footprints": 0,
+            "minimum_obstacle_clearance_m": 0.859008360507238,
+            "signed_lateral_from_normal_m": [
+              -0.7927431171232991,
+              -0.43851740908147757
+            ],
+            "peak_abs_lateral_m": 0.7927431171232991,
+            "past_obstacle_m": 152.90000000000194,
+            "returned_to_source_footprint_after_obstacle": true,
+            "last_path_speed_mps": 0.0
+          }
+        },
+        "scoring": {
+          "kind": "sampled oriented footprint on physical vector corridor",
+          "max_sampling_m": 0.2,
+          "max_yaw_step_rad": 0.05,
+          "vehicle": {
+            "front": 3.79,
+            "rear": 1.1,
+            "half_width": 0.948
+          },
+          "obstacle_xy": [
+            55.0,
+            1.8
+          ],
+          "obstacle_station_m": 55.0,
+          "fixture_length_m": 220.0,
+          "normal_collision_is_against_the_later_obstacle_pose": true
+        }
+      },
+      "terminal_return_deviation_m": 0.0,
+      "terminal_return_tolerance_m": 0.2,
+      "rtc_status_observed": true,
+      "rtc_mode": "DISABLED_BY_INSTALLED_CONFIGURATION",
+      "shift_threshold_m": 0.09,
+      "final_avoidance_predicates": {
+        "baseline_intersects_obstacle": true,
+        "final_lateral_threshold": true,
+        "scored_final_footprints": true,
+        "zero_final_overlap": true,
+        "zero_final_boundary_intrusion": true,
+        "advance_8m_after_obstacle": true,
+        "source_lane_return": true,
+        "terminal_return_tolerance": true
+      },
+      "final_avoidance_verified": true,
+      "candidate_clearance_verified": {
+        "static_obstacle_avoidance": true
+      },
+      "planner_go_no_go": [
+        {
+          "fields": {
+            "SAFE": true,
+            "COMFORTABLE": true,
+            "VALID": true,
+            "READY": true,
+            "NEED APPROVAL": false
+          },
+          "count": 3
+        },
+        {
+          "fields": {
+            "SAFE": true,
+            "COMFORTABLE": true,
+            "VALID": true,
+            "READY": false,
+            "NEED APPROVAL": false
+          },
+          "count": 206
+        }
+      ],
+      "avoidance_by_lane_change_diagnostic": {
+        "candidate_counts": {
+          "received": 74,
+          "valid": 0,
+          "empty_or_single_point": 74
+        },
+        "module_debug_marker_texts": [
+          [
+            "obstacle:/int92s/behavior_path_planner/debug/lane_change_right",
+            "Insufficient data for lane change decision."
+          ]
+        ],
+        "module_exclusion_log": [],
+        "exact_exclusion": "UNDETERMINED"
+      },
+      "object_allow_avoidance": [
+        false
+      ],
+      "published_rtc_safety": [
+        false,
+        true
+      ],
+      "planner_classified_parked": true
+    },
+    "ablc_static_queue": {
+      "status": "PARTIAL",
+      "scenario": "ablc_static_queue",
+      "routing": "PASS_SYNTHETIC_NATIVE",
+      "avoidance": "NOT_VERIFIED",
+      "pcd_registration": "UNRESOLVED",
+      "real_erp42_dimensions": "UNVERIFIED",
+      "control": "CONTROL_BLOCKED",
+      "driving_permitted": false,
+      "distance_report": {
+        "fixed_ego_odometry_speed_mps": 0.0,
+        "fixture_speed_cap_mps": 4.0,
+        "detection_static_mode": false,
+        "configured_min_forward_m": 50.0,
+        "configured_max_forward_m": 150.0,
+        "stationary_unshifted_forward_range_m": 50.0,
+        "forward_range_provenance": "calculated from live parameters for zero-speed, unshifted ego",
+        "static_avoidance_nominal_prepare_m": 2.78,
+        "lane_change_configured_min_speed_mps": 2.78,
+        "lane_change_min_speed_mps": 2.78,
+        "lane_change_max_lon_acc_mps2": 1.0,
+        "lane_change_configured_prepare_duration_s": [
+          2.0,
+          4.0
+        ],
+        "lane_change_adjusted_min_prepare_duration_s": 2.78,
+        "lane_change_prepare_at_max_accel_m": 3.8641999999999994,
+        "selected_placement": {
+          "obstacle": {
+            "x": 105.0,
+            "y": 1.1,
+            "z": 0.75,
+            "yaw": 0.0
+          },
+          "additional_objects": [
+            {
+              "x": 125.0,
+              "y": 1.1,
+              "z": 0.75,
+              "yaw": 0.0
+            }
+          ],
+          "object_center_distance_m": 90.0,
+          "ablc_longitudinal_margin_parameter_m": 80.0,
+          "queue_count": 2,
+          "static_range_m": 50.0
+        },
+        "runtime_lane_change_condition_samples": [],
+        "visual_detection_polygon_forward_m": 62.790000915527344,
+        "visual_polygon_is_effective_filter_threshold": false
+      },
+      "planner_exclusion_markers": [
+        "OUT_OF_TARGET_AREA"
+      ],
+      "runtime_lane_change_condition_samples": [],
+      "runtime_exclusion_log": [],
+      "candidate_counts": {
+        "static_obstacle_avoidance": {
+          "received": 81,
+          "valid": 0,
+          "empty_or_single_point": 81
+        },
+        "avoidance_by_lane_change": {
+          "received": 81,
+          "valid": 0,
+          "empty_or_single_point": 81
+        },
+        "lane_change_right": {
+          "received": 80,
+          "valid": 0,
+          "empty_or_single_point": 80
+        }
+      },
+      "avoidance_by_lane_change": {
+        "module_evidence": {
+          "candidate_counts": {
+            "received": 81,
+            "valid": 0,
+            "empty_or_single_point": 81
+          },
+          "module_debug_marker_texts": [
+            [
+              "obstacle:/int92s/behavior_path_planner/debug/lane_change_right",
+              " |  | Normal : "
+            ],
+            [
+              "obstacle:/int92s/behavior_path_planner/debug/lane_change_right",
+              "Insufficient data for lane change decision."
+            ]
+          ],
+          "module_exclusion_log": [],
+          "exact_exclusion": "UNDETERMINED"
+        },
+        "running_rtc": false,
+        "rtc_messages": [],
+        "attributed_path": null,
+        "movement": {
+          "target": {
+            "path_received": false,
+            "verified": false
+          },
+          "source": {
+            "path_received": false,
+            "verified": false
+          }
+        },
+        "obstacle_clearance": [
+          null,
+          null
+        ],
+        "trajectory_verified": false,
+        "active_final_path_verified": false,
+        "active_final_movement": {},
+        "all_path_geometry_by_obstacle": [
+          {
+            "normal": {
+              "poses": 104,
+              "scored_footprints": 968,
+              "boundary_intrusions": 0,
+              "obstacle_intersection_footprints": 44,
+              "minimum_obstacle_clearance_m": 0.0,
+              "signed_lateral_from_normal_m": [
+                0.0,
+                0.0
+              ],
+              "peak_abs_lateral_m": 0.0,
+              "past_obstacle_m": 103.0,
+              "returned_to_source_footprint_after_obstacle": true,
+              "last_path_speed_mps": 0.0
+            },
+            "final": {
+              "poses": 104,
+              "scored_footprints": 968,
+              "boundary_intrusions": 0,
+              "obstacle_intersection_footprints": 44,
+              "minimum_obstacle_clearance_m": 0.0,
+              "signed_lateral_from_normal_m": [
+                0.0,
+                0.0
+              ],
+              "peak_abs_lateral_m": 0.0,
+              "past_obstacle_m": 103.0,
+              "returned_to_source_footprint_after_obstacle": true,
+              "last_path_speed_mps": 0.0
+            },
+            "candidates": {},
+            "scoring": {
+              "kind": "sampled oriented footprint on physical vector corridor",
+              "max_sampling_m": 0.2,
+              "max_yaw_step_rad": 0.05,
+              "vehicle": {
+                "front": 3.79,
+                "rear": 1.1,
+                "half_width": 0.948
+              },
+              "obstacle_xy": [
+                105.0,
+                1.1
+              ],
+              "obstacle_station_m": 105.0,
+              "fixture_length_m": 220.0,
+              "normal_collision_is_against_the_later_obstacle_pose": true
+            }
+          },
+          {
+            "normal": {
+              "poses": 104,
+              "scored_footprints": 968,
+              "boundary_intrusions": 0,
+              "obstacle_intersection_footprints": 44,
+              "minimum_obstacle_clearance_m": 0.0,
+              "signed_lateral_from_normal_m": [
+                0.0,
+                0.0
+              ],
+              "peak_abs_lateral_m": 0.0,
+              "past_obstacle_m": 83.0,
+              "returned_to_source_footprint_after_obstacle": true,
+              "last_path_speed_mps": 0.0
+            },
+            "final": {
+              "poses": 104,
+              "scored_footprints": 968,
+              "boundary_intrusions": 0,
+              "obstacle_intersection_footprints": 44,
+              "minimum_obstacle_clearance_m": 0.0,
+              "signed_lateral_from_normal_m": [
+                0.0,
+                0.0
+              ],
+              "peak_abs_lateral_m": 0.0,
+              "past_obstacle_m": 83.0,
+              "returned_to_source_footprint_after_obstacle": true,
+              "last_path_speed_mps": 0.0
+            },
+            "candidates": {},
+            "scoring": {
+              "kind": "sampled oriented footprint on physical vector corridor",
+              "max_sampling_m": 0.2,
+              "max_yaw_step_rad": 0.05,
+              "vehicle": {
+                "front": 3.79,
+                "rear": 1.1,
+                "half_width": 0.948
+              },
+              "obstacle_xy": [
+                125.0,
+                1.1
+              ],
+              "obstacle_station_m": 125.0,
+              "fixture_length_m": 220.0,
+              "normal_collision_is_against_the_later_obstacle_pose": true
+            }
+          }
+        ]
+      },
+      "reason": "Missing attributable AvoidanceByLaneChange path or active final, or one of the preserved geometric checks failed"
+    }
+  },
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false,
+  "pcd_registration": "UNRESOLVED",
+  "real_erp42_dimensions": "UNVERIFIED"
+}

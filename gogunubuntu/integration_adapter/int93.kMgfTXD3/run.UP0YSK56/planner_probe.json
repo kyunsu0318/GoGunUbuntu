@@ -1,0 +1,90 @@
+{
+  "map_received": true,
+  "planner": [
+    [
+      "behavior_path_planner",
+      "/planning/scenario_planning/lane_driving/behavior_planning"
+    ]
+  ],
+  "planner_inputs": {
+    "/localization/acceleration": {
+      "publishers": 1,
+      "types": [
+        "geometry_msgs/msg/AccelWithCovarianceStamped"
+      ]
+    },
+    "/localization/kinematic_state": {
+      "publishers": 1,
+      "types": [
+        "nav_msgs/msg/Odometry"
+      ]
+    },
+    "/map/vector_map": {
+      "publishers": 1,
+      "types": [
+        "autoware_map_msgs/msg/LaneletMapBin"
+      ]
+    },
+    "/perception/object_recognition/objects": {
+      "publishers": 0,
+      "types": [
+        "autoware_perception_msgs/msg/PredictedObjects"
+      ]
+    },
+    "/perception/occupancy_grid_map/map": {
+      "publishers": 0,
+      "types": [
+        "nav_msgs/msg/OccupancyGrid"
+      ]
+    },
+    "/perception/traffic_light_recognition/traffic_signals": {
+      "publishers": 0,
+      "types": [
+        "autoware_perception_msgs/msg/TrafficLightGroupArray"
+      ]
+    },
+    "/planning/mission_planning/route": {
+      "publishers": 1,
+      "types": [
+        "autoware_planning_msgs/msg/LaneletRoute"
+      ]
+    },
+    "/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner/input/lateral_offset": {
+      "publishers": 0,
+      "types": [
+        "tier4_planning_msgs/msg/LateralOffset"
+      ]
+    },
+    "/planning/scenario_planning/max_velocity": {
+      "publishers": 1,
+      "types": [
+        "autoware_internal_planning_msgs/msg/VelocityLimit"
+      ]
+    },
+    "/planning/scenario_planning/parking/costmap_generator/occupancy_grid": {
+      "publishers": 1,
+      "types": [
+        "nav_msgs/msg/OccupancyGrid"
+      ]
+    },
+    "/planning/scenario_planning/scenario": {
+      "publishers": 1,
+      "types": [
+        "autoware_internal_planning_msgs/msg/Scenario"
+      ]
+    },
+    "/system/operation_mode/state": {
+      "publishers": 0,
+      "types": [
+        "autoware_adapi_v1_msgs/msg/OperationModeState"
+      ]
+    }
+  },
+  "planner_parameters_read_only": {},
+  "topic_counts": {},
+  "abl_module_evidence": [],
+  "abl_exclusion_messages": [],
+  "abl_exclusion": "UNDETERMINED",
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false
+}

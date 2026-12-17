@@ -1,0 +1,31 @@
+{
+  "native_graph": {
+    "kind": "native_graph",
+    "sent_ns": 1797410235493742803,
+    "control_writers": [],
+    "types": {
+      "/ego_vehicle_status": [
+        "morai_ros2_msgs/msg/EgoVehicleStatus"
+      ],
+      "/object_status": [
+        "morai_ros2_msgs/msg/ObjectStatusList"
+      ],
+      "/traffic_light_status": [
+        "morai_ros2_msgs/msg/GetTrafficLightStatus"
+      ]
+    },
+    "ego_publishers": 0,
+    "object_publishers": 0,
+    "signal_publishers": 0
+  },
+  "ego": null,
+  "map_comparison": null,
+  "native_stationary_samples_confirmed": false,
+  "native_object_boxes": 0,
+  "native_signal_codes_observed": {
+    "C1256W000045": 16
+  },
+  "coordinates_corrected": false,
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false
+}

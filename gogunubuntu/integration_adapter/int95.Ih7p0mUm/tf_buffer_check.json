@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "exact_original_stamp_recovered_after_bracketing_tf": true,
+  "unresolved_frame_expired": true,
+  "latest_stamp_substitution": false,
+  "live_tf": "UNVERIFIED"
+}

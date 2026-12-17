@@ -1,0 +1,49 @@
+{
+  "mapping": [
+    {
+      "traffic_light_group_id": 5111130,
+      "morai_signal_id": "C1256W000082"
+    },
+    {
+      "traffic_light_group_id": 5111137,
+      "morai_signal_id": "C1256W000078"
+    },
+    {
+      "traffic_light_group_id": 5111151,
+      "morai_signal_id": "C1256W000118"
+    },
+    {
+      "traffic_light_group_id": 5111179,
+      "morai_signal_id": "C1256W000045"
+    },
+    {
+      "traffic_light_group_id": 5111203,
+      "morai_signal_id": "C1256W000123"
+    },
+    {
+      "traffic_light_group_id": 5111225,
+      "morai_signal_id": "C1256W000052"
+    },
+    {
+      "traffic_light_group_id": 5111236,
+      "morai_signal_id": "C1256W000047"
+    },
+    {
+      "traffic_light_group_id": 5111264,
+      "morai_signal_id": "C1256W000085"
+    },
+    {
+      "traffic_light_group_id": 5111290,
+      "morai_signal_id": "C1256W000091"
+    },
+    {
+      "traffic_light_group_id": 5111304,
+      "morai_signal_id": "C1256W000096"
+    },
+    {
+      "traffic_light_group_id": 5111338,
+      "morai_signal_id": "C1256W000014"
+    }
+  ],
+  "verified": false
+}

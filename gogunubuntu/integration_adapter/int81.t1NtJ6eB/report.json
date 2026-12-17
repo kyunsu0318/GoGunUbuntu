@@ -1,0 +1,22 @@
+{
+  "request_id": "7a94f41f-b770-4e2c-b8a9-1bf4d4e843a1",
+  "route_lanelets": [
+    5055642,
+    5035082,
+    5049452,
+    5099628,
+    5041868
+  ],
+  "expected_lanelets": [
+    5055642,
+    5035082,
+    5049452,
+    5099628,
+    5041868
+  ],
+  "route_generated": true,
+  "route_matches": true,
+  "synthetic_odometry": true,
+  "test_only": true,
+  "driving_permitted": false
+}

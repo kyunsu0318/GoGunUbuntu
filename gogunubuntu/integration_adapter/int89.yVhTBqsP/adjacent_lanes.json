@@ -1,0 +1,107 @@
+{
+  "test_only": true,
+  "lane_change_approved": false,
+  "driving_permitted": false,
+  "boundaries": [
+    {
+      "lanelet_id": 5055642,
+      "side": "left",
+      "boundary_id": 5055529,
+      "boundary_tags": {
+        "type": "virtual",
+        "review_role": "left"
+      },
+      "adjacent": []
+    },
+    {
+      "lanelet_id": 5055642,
+      "side": "right",
+      "boundary_id": 5055567,
+      "boundary_tags": {
+        "type": "virtual",
+        "review_role": "right"
+      },
+      "adjacent": []
+    },
+    {
+      "lanelet_id": 5035082,
+      "side": "left",
+      "boundary_id": 5035038,
+      "boundary_tags": {
+        "type": "virtual",
+        "review_role": "left"
+      },
+      "adjacent": []
+    },
+    {
+      "lanelet_id": 5035082,
+      "side": "right",
+      "boundary_id": 5035053,
+      "boundary_tags": {
+        "type": "virtual",
+        "review_role": "right"
+      },
+      "adjacent": []
+    },
+    {
+      "lanelet_id": 5049452,
+      "side": "left",
+      "boundary_id": 5049347,
+      "boundary_tags": {
+        "type": "virtual",
+        "review_role": "left"
+      },
+      "adjacent": []
+    },
+    {
+      "lanelet_id": 5049452,
+      "side": "right",
+      "boundary_id": 5049382,
+      "boundary_tags": {
+        "type": "virtual",
+        "review_role": "right"
+      },
+      "adjacent": []
+    },
+    {
+      "lanelet_id": 5099628,
+      "side": "left",
+      "boundary_id": 5099625,
+      "boundary_tags": {
+        "type": "virtual",
+        "review_role": "left"
+      },
+      "adjacent": []
+    },
+    {
+      "lanelet_id": 5099628,
+      "side": "right",
+      "boundary_id": 5099626,
+      "boundary_tags": {
+        "type": "virtual",
+        "review_role": "right"
+      },
+      "adjacent": []
+    },
+    {
+      "lanelet_id": 5041868,
+      "side": "left",
+      "boundary_id": 5041796,
+      "boundary_tags": {
+        "type": "virtual",
+        "review_role": "left"
+      },
+      "adjacent": []
+    },
+    {
+      "lanelet_id": 5041868,
+      "side": "right",
+      "boundary_id": 5041820,
+      "boundary_tags": {
+        "type": "virtual",
+        "review_role": "right"
+      },
+      "adjacent": []
+    }
+  ]
+}

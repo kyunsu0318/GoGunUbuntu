@@ -1,0 +1,548 @@
+{
+  "test_only": true,
+  "approved": false,
+  "sample_interval_m": 0.5,
+  "driving_permitted": false,
+  "lanelets": [
+    {
+      "lanelet_id": 5043853,
+      "length_m": 55.266505703196195,
+      "sampled_coverage": 0.0,
+      "join_gap_m": null
+    },
+    {
+      "lanelet_id": 5104821,
+      "length_m": 46.784568218043084,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5047407,
+      "length_m": 23.70220992017601,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5098983,
+      "length_m": 15.600186327640193,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5054110,
+      "length_m": 19.640735873396217,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5099460,
+      "length_m": 18.440912598073623,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5053619,
+      "length_m": 102.32436617101646,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5041215,
+      "length_m": 12.894764728875007,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5051082,
+      "length_m": 20.851158301263656,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5100756,
+      "length_m": 16.62111776242508,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5030321,
+      "length_m": 35.505923551002184,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5098686,
+      "length_m": 18.90036499053764,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5081380,
+      "length_m": 21.2521121945591,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5106198,
+      "length_m": 78.48254570185745,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5036962,
+      "length_m": 30.835725398464415,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5037026,
+      "length_m": 19.033774708312702,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5038066,
+      "length_m": 62.07604505727517,
+      "sampled_coverage": 0.5925925925925926,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5075972,
+      "length_m": 8.945722813813678,
+      "sampled_coverage": 1.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5081023,
+      "length_m": 26.144046075649356,
+      "sampled_coverage": 1.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5100471,
+      "length_m": 8.149986822539747,
+      "sampled_coverage": 1.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5038169,
+      "length_m": 11.727577161674905,
+      "sampled_coverage": 1.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5034664,
+      "length_m": 67.79941430410882,
+      "sampled_coverage": 0.7156862745098039,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5034898,
+      "length_m": 30.242350140474834,
+      "sampled_coverage": 0.7956989247311828,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5100564,
+      "length_m": 29.008393278307096,
+      "sampled_coverage": 0.7444444444444445,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5053226,
+      "length_m": 25.226483032380102,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006520,
+      "length_m": 223.38103626818372,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 9.19238842903651e-08
+    },
+    {
+      "lanelet_id": 3006524,
+      "length_m": 26.597991733404456,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006528,
+      "length_m": 18.90108663688796,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5089482,
+      "length_m": 26.265890591837337,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 1.590503022664171e-07
+    },
+    {
+      "lanelet_id": 5089205,
+      "length_m": 28.29042425250489,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5095979,
+      "length_m": 27.888828215488836,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5090939,
+      "length_m": 12.099300792820078,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5090231,
+      "length_m": 33.71682945692241,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5109585,
+      "length_m": 221.21194708482756,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5035226,
+      "length_m": 24.599714383611865,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5048362,
+      "length_m": 41.44844771415553,
+      "sampled_coverage": 0.7698412698412699,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5055642,
+      "length_m": 36.32728827068326,
+      "sampled_coverage": 1.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5035082,
+      "length_m": 12.264725515737723,
+      "sampled_coverage": 1.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5049452,
+      "length_m": 33.16354791266281,
+      "sampled_coverage": 1.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5099628,
+      "length_m": 16.61234562966507,
+      "sampled_coverage": 1.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5041868,
+      "length_m": 22.92241886387116,
+      "sampled_coverage": 1.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5040418,
+      "length_m": 137.33160073195472,
+      "sampled_coverage": 0.47342995169082125,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5038798,
+      "length_m": 25.10557329075194,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5100150,
+      "length_m": 16.105351095720064,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5035544,
+      "length_m": 8.127666522842446,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5044923,
+      "length_m": 4.143811465226837,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5051015,
+      "length_m": 37.59280307802074,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5076825,
+      "length_m": 70.83589784050763,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5081710,
+      "length_m": 18.405796061205,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5092070,
+      "length_m": 219.7544981695227,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5092211,
+      "length_m": 20.30615500764973,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5101245,
+      "length_m": 14.653568209202623,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5090122,
+      "length_m": 11.595454678111395,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5074191,
+      "length_m": 221.16547925197307,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5043391,
+      "length_m": 49.711012470030596,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5102742,
+      "length_m": 145.51845683277247,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5022002,
+      "length_m": 22.60193821939284,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5019689,
+      "length_m": 20.78706508753604,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5020042,
+      "length_m": 91.74471848081822,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 5012451,
+      "length_m": 167.33922327657163,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006552,
+      "length_m": 82.57378758536127,
+      "sampled_coverage": 0.24096385542168675,
+      "join_gap_m": 4.806922062760566e-07
+    },
+    {
+      "lanelet_id": 3006556,
+      "length_m": 149.51838704967747,
+      "sampled_coverage": 0.4,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006560,
+      "length_m": 75.33938933571577,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006564,
+      "length_m": 148.13414281098892,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006568,
+      "length_m": 39.836188016917504,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006572,
+      "length_m": 78.08138329174857,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006576,
+      "length_m": 18.10286820365073,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006580,
+      "length_m": 118.98567726359484,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006584,
+      "length_m": 113.11198341735596,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006588,
+      "length_m": 11.13405486727981,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006592,
+      "length_m": 11.248479388335785,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006596,
+      "length_m": 33.52198793142804,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006600,
+      "length_m": 18.858359843507746,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006448,
+      "length_m": 72.62886327300677,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006452,
+      "length_m": 21.232246274085817,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006456,
+      "length_m": 20.55254692005176,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006460,
+      "length_m": 37.092029087116636,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006464,
+      "length_m": 17.082140326681234,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006468,
+      "length_m": 28.937054800262988,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    },
+    {
+      "lanelet_id": 3006472,
+      "length_m": 8.028045040435494,
+      "sampled_coverage": 0.0,
+      "join_gap_m": 0.0
+    }
+  ],
+  "covered_runs": [
+    [
+      {
+        "lanelet_id": 5055642,
+        "length_m": 36.32728827068326,
+        "sampled_coverage": 1.0,
+        "join_gap_m": 0.0
+      },
+      {
+        "lanelet_id": 5035082,
+        "length_m": 12.264725515737723,
+        "sampled_coverage": 1.0,
+        "join_gap_m": 0.0
+      },
+      {
+        "lanelet_id": 5049452,
+        "length_m": 33.16354791266281,
+        "sampled_coverage": 1.0,
+        "join_gap_m": 0.0
+      },
+      {
+        "lanelet_id": 5099628,
+        "length_m": 16.61234562966507,
+        "sampled_coverage": 1.0,
+        "join_gap_m": 0.0
+      },
+      {
+        "lanelet_id": 5041868,
+        "length_m": 22.92241886387116,
+        "sampled_coverage": 1.0,
+        "join_gap_m": 0.0
+      }
+    ],
+    [
+      {
+        "lanelet_id": 5075972,
+        "length_m": 8.945722813813678,
+        "sampled_coverage": 1.0,
+        "join_gap_m": 0.0
+      },
+      {
+        "lanelet_id": 5081023,
+        "length_m": 26.144046075649356,
+        "sampled_coverage": 1.0,
+        "join_gap_m": 0.0
+      },
+      {
+        "lanelet_id": 5100471,
+        "length_m": 8.149986822539747,
+        "sampled_coverage": 1.0,
+        "join_gap_m": 0.0
+      },
+      {
+        "lanelet_id": 5038169,
+        "length_m": 11.727577161674905,
+        "sampled_coverage": 1.0,
+        "join_gap_m": 0.0
+      }
+    ]
+  ]
+}

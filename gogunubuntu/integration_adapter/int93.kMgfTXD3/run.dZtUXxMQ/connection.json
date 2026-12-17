@@ -1,0 +1,11 @@
+{
+  "native_graph": null,
+  "ego": null,
+  "map_comparison": null,
+  "native_stationary_samples_confirmed": false,
+  "native_object_boxes": 0,
+  "native_signal_codes_observed": {},
+  "coordinates_corrected": false,
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false
+}

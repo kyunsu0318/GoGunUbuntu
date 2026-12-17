@@ -1,0 +1,21 @@
+{
+  "status": "BLOCKED_BY_GEOMETRY",
+  "samples": 66,
+  "thresholds": {
+    "offset_m": 1.0,
+    "ratio": 0.8,
+    "fallback_shoulder_m": 0.5
+  },
+  "max_center_offset_with_envelope_m": 0.7649737565005719,
+  "lowest_classification_offset_min_m": 1.057195830965205,
+  "max_ratio_with_envelope": 0.5604311092850314,
+  "min_offset_shortfall_m": 0.3270052486998858,
+  "near_int92p_station": {
+    "station_m": 55.0,
+    "left_center_to_solid_m": 1.7235753792442834,
+    "max_center_offset_with_envelope_m": 0.7235753792442834,
+    "classification_offset_min_m": 1.058860303395427,
+    "max_ratio_with_envelope": 0.5466824108328612
+  },
+  "placement": null
+}

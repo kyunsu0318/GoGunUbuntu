@@ -1,0 +1,21 @@
+{
+  "checks_passed": true,
+  "converter_zero_speed_brakes": true,
+  "converter_default_low_speed_cap_and_steering_sign": "VERIFIED_IN_MEMORY",
+  "evaluation": "pure functions in separate Python process, no ROS import",
+  "guard_missing_cmd": "CMD 미수신/시간 초과",
+  "guard_expired_cmd": "CMD 미수신/시간 초과",
+  "guard_missing_mrm": "MRM 발행자 비정상",
+  "producer_missing_independent_safety_chain_inhibited": true,
+  "converter_unknown_angle": "ERP42 최대 조향각 미확인: 변환 차단",
+  "converter_rejects_nonfinite": "비정상 제어 수치",
+  "signal_fault": {
+    "stale_green_rejected": true,
+    "scoped_group_expired": "RED",
+    "scoped_group_unapproved_route": "RED",
+    "other_groups_missing": "UNKNOWN",
+    "planner_physical_stop_on_missing_signal": "NOT_VERIFIED"
+  },
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false
+}

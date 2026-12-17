@@ -1,0 +1,587 @@
+{
+  "coordinate_transform": {
+    "dx": 135.058,
+    "dy": 1509.463,
+    "dz": 28.92878043108094
+  },
+  "priority_pairs": [
+    {
+      "source": "A2256W000014",
+      "destination": "A2256W000280",
+      "side": "right",
+      "source_permission": true,
+      "reverse_permission": true,
+      "reverse_link": "A2256W000014",
+      "source_osm": {
+        "lanelet_id": 5055642,
+        "tags": {
+          "type": "lanelet",
+          "subtype": "road",
+          "one_way": "yes",
+          "participant:vehicle": "yes",
+          "review_only": "yes",
+          "source_link": "A2256W000014",
+          "source_speed_limit": "50",
+          "speed_limit": "30 km/h",
+          "speed_limit_review_only": "yes"
+        },
+        "members": {
+          "left": 5055529,
+          "right": 5055567,
+          "centerline": 5055605
+        }
+      },
+      "destination_osm": {
+        "lanelet_id": 5031911,
+        "tags": {
+          "type": "lanelet",
+          "subtype": "road",
+          "one_way": "yes",
+          "participant:vehicle": "no",
+          "review_only": "yes",
+          "source_link": "A2256W000280",
+          "source_speed_limit": "50"
+        },
+        "members": {
+          "left": 5031794,
+          "right": 5031833,
+          "centerline": 5031872
+        }
+      },
+      "source_marks": [
+        "B2256W000198"
+      ],
+      "destination_marks": [
+        "B2256W000198"
+      ],
+      "shared_raw_marks": [
+        "B2256W000198"
+      ],
+      "mark_details": [
+        {
+          "id": "B2256W000198",
+          "attributes": {
+            "idx": "B2256W000198",
+            "from_node_idx": "RB2256W000198S",
+            "to_node_idx": "RB2256W000198E",
+            "lane_type_def": "ngii_model2",
+            "lane_type": [
+              503
+            ],
+            "lane_sub_type": 0,
+            "lane_color": [
+              "white"
+            ],
+            "lane_shape": [
+              "broken"
+            ],
+            "lane_width": 0.15,
+            "dash_interval_L1": 3,
+            "dash_interval_L2": 5,
+            "double_line_interval": 0.1,
+            "geometry": [
+              {
+                "id": 0,
+                "method": "poly3"
+              }
+            ],
+            "pass_restr": "",
+            "lane_type_offset": [
+              0.0
+            ],
+            "line_coeff": [
+              {
+                "init_point": [
+                  -0.534736656176392,
+                  48.53718149429187
+                ],
+                "heading": -1.560315818934114,
+                "x_coeff": [
+                  0.0,
+                  36.2362665723189,
+                  -0.0015305534065129754,
+                  0.001016343216760225
+                ],
+                "y_coeff": [
+                  0.0,
+                  -4.9848436789812695e-17,
+                  -0.4763293822457373,
+                  0.32741453299567497
+                ]
+              }
+            ]
+          },
+          "point_count": 10
+        }
+      ],
+      "centerline_geometry": {
+        "median_distance_m": 2.336,
+        "max_distance_m": 3.671,
+        "median_heading_dot": 0.992,
+        "median_signed_lateral_m": -2.317
+      },
+      "boundary_alignment": [
+        {
+          "link": "A2256W000014",
+          "osm_boundary_id": 5055567,
+          "osm_boundary_tags": {
+            "type": "virtual",
+            "review_role": "right"
+          },
+          "raw_boundary_id": "B2256W000198",
+          "alignment": {
+            "median_distance_m": 1498.136,
+            "max_distance_m": 1516.167,
+            "median_heading_dot": 0.985,
+            "median_signed_lateral_m": -147.995
+          }
+        },
+        {
+          "link": "A2256W000280",
+          "osm_boundary_id": 5031794,
+          "osm_boundary_tags": {
+            "type": "virtual",
+            "review_role": "left"
+          },
+          "raw_boundary_id": "B2256W000198",
+          "alignment": {
+            "median_distance_m": 1497.369,
+            "max_distance_m": 1515.404,
+            "median_heading_dot": 1.0,
+            "median_signed_lateral_m": -144.573
+          }
+        }
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000290",
+      "destination": "A2256W000291",
+      "side": "right",
+      "source_permission": true,
+      "reverse_permission": true,
+      "reverse_link": "A2256W000290",
+      "source_osm": {
+        "lanelet_id": 5035082,
+        "tags": {
+          "type": "lanelet",
+          "subtype": "road",
+          "one_way": "yes",
+          "participant:vehicle": "yes",
+          "review_only": "yes",
+          "source_link": "A2256W000290",
+          "source_speed_limit": "50",
+          "speed_limit": "30 km/h",
+          "speed_limit_review_only": "yes"
+        },
+        "members": {
+          "left": 5035038,
+          "right": 5035053,
+          "centerline": 5035068
+        }
+      },
+      "destination_osm": {
+        "lanelet_id": 5100096,
+        "tags": {
+          "type": "lanelet",
+          "subtype": "road",
+          "one_way": "yes",
+          "participant:vehicle": "no",
+          "review_only": "yes",
+          "source_link": "A2256W000291",
+          "boundary_origin": "estimated_connector"
+        },
+        "members": {
+          "left": 5100093,
+          "right": 5100094,
+          "centerline": 5100095
+        }
+      },
+      "source_marks": [
+        "B2256W000258",
+        "B2256W001791"
+      ],
+      "destination_marks": [
+        "B2256W000258",
+        "B2256W001791"
+      ],
+      "shared_raw_marks": [
+        "B2256W000258",
+        "B2256W001791"
+      ],
+      "mark_details": [
+        {
+          "id": "B2256W000258",
+          "attributes": {
+            "idx": "B2256W000258",
+            "from_node_idx": "RB2256W000258S",
+            "to_node_idx": "RB2256W000258E",
+            "lane_type_def": "ngii_model2",
+            "lane_type": [
+              506
+            ],
+            "lane_sub_type": 0,
+            "lane_color": [
+              "white"
+            ],
+            "lane_shape": [
+              "solid"
+            ],
+            "lane_width": 0.15,
+            "dash_interval_L1": 3,
+            "dash_interval_L2": 3,
+            "double_line_interval": 0.1,
+            "geometry": [
+              {
+                "id": 0,
+                "method": "poly3"
+              }
+            ],
+            "pass_restr": "",
+            "lane_type_offset": [
+              0.0
+            ],
+            "line_coeff": [
+              {
+                "init_point": [
+                  -0.2697843731730245,
+                  2.8970809509046376
+                ],
+                "heading": -1.5719270071171039,
+                "x_coeff": [
+                  0.0,
+                  2.8518371137133904,
+                  -6.364342276439852e-05,
+                  4.2428948509503146e-05
+                ],
+                "y_coeff": [
+                  0.0,
+                  -7.750367680604329e-32,
+                  8.447493563072087e-16,
+                  -3.520878891297952e-16
+                ]
+              }
+            ]
+          },
+          "point_count": 2
+        },
+        {
+          "id": "B2256W001791",
+          "attributes": {
+            "idx": "B2256W001791",
+            "from_node_idx": "RB2256W001791S",
+            "to_node_idx": "RB2256W001791E",
+            "lane_type_def": "ngii_model2",
+            "lane_type": [
+              503
+            ],
+            "lane_sub_type": 0,
+            "lane_color": [
+              "white"
+            ],
+            "lane_shape": [
+              "broken"
+            ],
+            "lane_width": 0.15,
+            "dash_interval_L1": 3,
+            "dash_interval_L2": 5,
+            "double_line_interval": 0.1,
+            "geometry": [
+              {
+                "id": 0,
+                "method": "poly3"
+              }
+            ],
+            "pass_restr": "",
+            "lane_type_offset": [
+              0.0
+            ],
+            "line_coeff": [
+              {
+                "init_point": [
+                  -0.3038811918813735,
+                  12.301858525723219
+                ],
+                "heading": -1.5625778114959297,
+                "x_coeff": [
+                  0.0,
+                  9.404898583243508,
+                  1.1358258724449515e-05,
+                  -0.0001697609429923178
+                ],
+                "y_coeff": [
+                  0.0,
+                  5.4613860014477654e-18,
+                  -0.22525627832718345,
+                  0.1820595072558492
+                ]
+              }
+            ]
+          },
+          "point_count": 4
+        }
+      ],
+      "centerline_geometry": {
+        "median_distance_m": 3.538,
+        "max_distance_m": 3.668,
+        "median_heading_dot": 1.0,
+        "median_signed_lateral_m": -3.537
+      },
+      "boundary_alignment": [
+        {
+          "link": "A2256W000290",
+          "osm_boundary_id": 5035053,
+          "osm_boundary_tags": {
+            "type": "virtual",
+            "review_role": "right"
+          },
+          "raw_boundary_id": "B2256W000258",
+          "alignment": {
+            "median_distance_m": 1504.654,
+            "max_distance_m": 1506.074,
+            "median_heading_dot": 1.0,
+            "median_signed_lateral_m": -133.396
+          }
+        },
+        {
+          "link": "A2256W000290",
+          "osm_boundary_id": 5035053,
+          "osm_boundary_tags": {
+            "type": "virtual",
+            "review_role": "right"
+          },
+          "raw_boundary_id": "B2256W001791",
+          "alignment": {
+            "median_distance_m": 1510.755,
+            "max_distance_m": 1515.438,
+            "median_heading_dot": 1.0,
+            "median_signed_lateral_m": -143.97
+          }
+        },
+        {
+          "link": "A2256W000291",
+          "osm_boundary_id": 5100093,
+          "osm_boundary_tags": {
+            "type": "virtual",
+            "review_role": "left"
+          },
+          "raw_boundary_id": "B2256W000258",
+          "alignment": {
+            "median_distance_m": 1504.716,
+            "max_distance_m": 1506.136,
+            "median_heading_dot": 1.0,
+            "median_signed_lateral_m": -133.396
+          }
+        },
+        {
+          "link": "A2256W000291",
+          "osm_boundary_id": 5100093,
+          "osm_boundary_tags": {
+            "type": "virtual",
+            "review_role": "left"
+          },
+          "raw_boundary_id": "B2256W001791",
+          "alignment": {
+            "median_distance_m": 1510.817,
+            "max_distance_m": 1515.5,
+            "median_heading_dot": 1.0,
+            "median_signed_lateral_m": -143.971
+          }
+        }
+      ],
+      "approved": false
+    }
+  ],
+  "route_candidates": [
+    {
+      "source": "A2256W000409",
+      "destination": "A2256W000410",
+      "side": "left",
+      "source_lanelet": 5012451,
+      "destination_lanelet": 5021929,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000041"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000409",
+      "destination": "A2256W000411",
+      "side": "right",
+      "source_lanelet": 5012451,
+      "destination_lanelet": 3006548,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000038"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000420",
+      "destination": "A2256W000430",
+      "side": "left",
+      "source_lanelet": 3006552,
+      "destination_lanelet": 5017467,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000034"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000361",
+      "destination": "A2256W000366",
+      "side": "left",
+      "source_lanelet": 5104821,
+      "destination_lanelet": 3006480,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000485",
+        "B2256W001881"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000343",
+      "destination": "A2256W000344",
+      "side": "left",
+      "source_lanelet": 3006472,
+      "destination_lanelet": 5098569,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000488"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000315",
+      "destination": "A2256W000310",
+      "side": "right",
+      "source_lanelet": 5034664,
+      "destination_lanelet": 5039882,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000265",
+        "B2256W001769"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000290",
+      "destination": "A2256W000291",
+      "side": "right",
+      "source_lanelet": 5035082,
+      "destination_lanelet": 5100096,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000258",
+        "B2256W001791"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000298",
+      "destination": "A2256W000317",
+      "side": "right",
+      "source_lanelet": 5035544,
+      "destination_lanelet": 5034804,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W001708"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000202",
+      "destination": "A2256W000009",
+      "side": "right",
+      "source_lanelet": 5038066,
+      "destination_lanelet": 5056664,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000222"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000205",
+      "destination": "A2256W000314",
+      "side": "right",
+      "source_lanelet": 5038169,
+      "destination_lanelet": 5034453,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000206"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000304",
+      "destination": "A2256W000307",
+      "side": "right",
+      "source_lanelet": 3006520,
+      "destination_lanelet": 5039556,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000137"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000172",
+      "destination": "A2256W000176",
+      "side": "left",
+      "source_lanelet": 5043853,
+      "destination_lanelet": 5047575,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000473",
+        "B2256W002056",
+        "B2256W002057"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000163",
+      "destination": "A2256W000160",
+      "side": "right",
+      "source_lanelet": 5048362,
+      "destination_lanelet": 5106912,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W001805"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000014",
+      "destination": "A2256W000280",
+      "side": "right",
+      "source_lanelet": 5055642,
+      "destination_lanelet": 5031911,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000198"
+      ],
+      "approved": false
+    },
+    {
+      "source": "A2256W000741",
+      "destination": "A2256W000740",
+      "side": "right",
+      "source_lanelet": 5109585,
+      "destination_lanelet": 5090899,
+      "destination_vehicle": "no",
+      "shared_raw_marks": [
+        "B2256W000140",
+        "B2256W000203"
+      ],
+      "approved": false
+    }
+  ],
+  "both_vehicle_yes": [],
+  "test_only": true,
+  "approved": false,
+  "driving_permitted": false
+}

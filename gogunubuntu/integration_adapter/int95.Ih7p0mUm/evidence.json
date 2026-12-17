@@ -1,0 +1,83 @@
+{
+  "status": "PARTIAL",
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false,
+  "h3": {
+    "asset": "/home/a/Downloads/MoraiLauncher_Lin/MoraiLauncher_Lin_Data/Bundle/v.R1.260701.H3/erp42.vehicle",
+    "sha256": "dceb7a5771ea3cec330ff1803123ae0e06cd878394ce630d7927684b85ca813a",
+    "byte_identical_to_int43_asset": true,
+    "body_width_height_length_m": [
+      1.1382453441619873,
+      0.6232914924621582,
+      1.638014316558838
+    ],
+    "front_axle_from_prefab_root_m": 0.386,
+    "rear_axle_from_prefab_root_m": -0.396,
+    "wheelbase_m": 0.782,
+    "active_rear_axle_to_base_link": "UNVERIFIED"
+  },
+  "lidar": {
+    "profile": "/home/a/Downloads/MoraiLauncher_Lin/MoraiLauncher_Lin_Data/SaveFile/Sensor/26.R1.H3/SensorInfo_WeGo_ERP42.json",
+    "profile_sha256": "53707b2e67c1f9546ce73117b05adb6836afc18868c9a3f49ea40b0a667b44db",
+    "team_profile_sha256": "1653ff82a875898e8664d694b3be97308a559edf07a7f2c1d8fcbc584e459b7e",
+    "network_profile": "/home/a/Downloads/MoraiLauncher_Lin/MoraiLauncher_Lin_Data/SaveFile/Network/26.R1.H3/NetworkInfo_WeGo_ERP42.json",
+    "sensor_id": 4,
+    "native": {
+      "handlerType": 0,
+      "Topic": "/lidar/points",
+      "ROS2MessageOnOff": true,
+      "frameID": "Lidar3D-4",
+      "childFrameID": ""
+    },
+    "position_m": [
+      0.425,
+      0.021,
+      0.6
+    ],
+    "rpy_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mount_parent": "UNVERIFIED",
+    "latest_tf_evidence": {
+      "base_link": {
+        "error": "Lookup would require extrapolation into the future.  Requested time 1797369633.107000 but the latest data is at time 1797369632.962881, when looking up transform from frame [Lidar3D-4] to frame [base_link]"
+      },
+      "map": {
+        "error": "Could not find a connection between 'map' and 'Lidar3D-4' because they are not part of the same tree.Tf has two or more unconnected trees."
+      }
+    }
+  },
+  "pcd": {
+    "bounds_min_xyz": [
+      -96.27702331542969,
+      -99.34261322021484,
+      -2.726130247116089
+    ],
+    "bounds_max_xyz": [
+      237.45797729492188,
+      1773.217529296875,
+      12.510470390319824
+    ],
+    "active_ego_xyz": [
+      -14.047355651855469,
+      -223.94190979003906,
+      28.461830139160156
+    ],
+    "ego_y_south_of_coverage_m": 124.59929656982422,
+    "ego_z_above_pcd_max_m": 15.951359748840332,
+    "registration": "UNRESOLVED_NO_AUTHORIZED_TRANSFORM_OR_MATCHING_MAP"
+  },
+  "prior_live": {
+    "hz": {
+      "/localization/kinematic_state": 9.596175639057373,
+      "/int93/lidar/raw": 9.378570934968424
+    },
+    "ground_pairs": {},
+    "predicted_objects_publishers": [],
+    "latest_perception": {},
+    "final_trajectory_samples": 0,
+    "native_signal_coverage": "1/11 supplied in INT94 baseline"
+  }
+}

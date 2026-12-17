@@ -1,0 +1,19 @@
+{
+  "status": "PARTIAL",
+  "real_candidates_examined": 15,
+  "real_selected": 0,
+  "real_map": "NO_ELIGIBLE_PARKING_CORRIDOR",
+  "real_map_loading_and_routing": "PRIOR_PASS_REUSED_NO_NEW_MAP",
+  "synthetic_map_structure": "PASS",
+  "synthetic_native_loading_and_routing": "NOT_RUN",
+  "normal_lane_change": "NOT_RUN",
+  "static_parked_vehicle_avoidance_return": "NOT_RUN",
+  "avoidance_by_lane_change": "NOT_RUN",
+  "runtime_execution_blocker": "Docker socket access denied",
+  "domain_id": 97,
+  "localhost_only": true,
+  "pcd_registration": "UNRESOLVED",
+  "real_erp42_dimensions": "UNVERIFIED",
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false
+}

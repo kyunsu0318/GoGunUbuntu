@@ -1,0 +1,34 @@
+{
+  "classification_expected": "CAR parked on mapped synthetic shoulder",
+  "shoulder_width_m": 2.75,
+  "lanes_width_m": [
+    3.5,
+    3.5
+  ],
+  "obstacle_pose": {
+    "x": 55.0,
+    "y": 2.02,
+    "z": 0.75,
+    "yaw": 0.0
+  },
+  "obstacle_envelope_overlap_source_m2": 3.066000000000002,
+  "raw_source_link_tags_are_synthetic": true,
+  "longitudinal_edges": [
+    [
+      "3006520",
+      "5112272"
+    ],
+    [
+      "5039556",
+      "5112489"
+    ],
+    [
+      "5300001",
+      "5300002"
+    ]
+  ],
+  "shared_dashed": [
+    5111389,
+    5111979
+  ]
+}

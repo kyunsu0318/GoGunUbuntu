@@ -1,0 +1,22 @@
+{
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false,
+  "ros_graph": "existing INT93 domain 97 localhost private discovery tag",
+  "pipeline": [
+    {"component": "existing Native relay", "output": "/int93/lidar/raw", "type": "sensor_msgs/msg/PointCloud2", "evidence": "Lidar3D-4, XYZI, 16-byte point layout, 28800 points in observed frame"},
+    {"component": "INT95 exact timestamp queue", "preview_output": "/int95/lidar/time_ready", "type": "sensor_msgs/msg/PointCloud2", "evidence": "original sensor timestamp and payload preserved"},
+    {"component": "existing Autoware ground segmentation", "input_contract": "installed filter point schema, original header stamp, confirmed sensor to base_link TF", "output_contract": "non-ground PointCloud2"},
+    {"component": "existing Autoware obstacle detector", "input_contract": "installed detector schema and calibrated ground-filter output", "output_contract": "DetectedObjects or stock feature-cluster conversion"},
+    {"component": "existing Autoware multi_object_tracker", "input_contract": "autoware_perception_msgs/msg/DetectedObjects, real pose and shape estimates", "output_contract": "autoware_perception_msgs/msg/TrackedObjects"},
+    {"component": "existing Autoware map_based_prediction", "input_contract": "tracked objects with persistent IDs, verified map-frame TF and vector map", "output": "/perception/object_recognition/objects", "type": "autoware_perception_msgs/msg/PredictedObjects"},
+    {"component": "existing behavior and motion planners", "input_contract": "real predicted objects, valid active route, installed planner inputs and traffic/occupancy dependencies", "output": "/planning/trajectory", "type": "autoware_planning_msgs/msg/Trajectory"}
+  ],
+  "activation_checks": [
+    "Confirm active pose reference and H3 mounting parent before configuring sensor TF. Existing TF writers stay untouched.",
+    "Use installed LiDAR-only graph and configuration from the team's matching checkpoint. The native XYZI layout is not asserted to provide ring, return type or timing.",
+    "If the chosen stock perception graph requires a pointcloud map, provide a registered K-City 2025 PCD covering the actual ego area first.",
+    "Compare live topic identities, existing owners and endpoint QoS. Do not create a second ground filter, tracker or destination publisher.",
+    "Confirm the final trajectory from the planning validator and matched, live planner inputs. Candidate/reference/debug trajectories are diagnostic only."
+  ],
+  "runtime_staging": "run.sh inventories installed package shares and launch files, reads real graph, signal states and final trajectory, and can expose an exact-timestamp preview cloud. No unverified component launch or planner inputs are injected."
+}

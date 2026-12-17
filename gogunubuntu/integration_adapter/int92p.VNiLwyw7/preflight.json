@@ -1,0 +1,16 @@
+{
+  "status": "PARTIAL",
+  "reason": "Docker socket access denied in the Codex session",
+  "domain": 97,
+  "localhost_only": true,
+  "map_and_route": "INT92N PASS reused by hash",
+  "runtime_detection_range": null,
+  "runtime_lane_change_preparation": null,
+  "valid_candidates": null,
+  "final_lateral_displacement_m": null,
+  "collision_boundary_return_rtc": "NOT_RUN",
+  "pcd_registration": "UNRESOLVED",
+  "real_erp42_dimensions": "UNVERIFIED",
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false
+}

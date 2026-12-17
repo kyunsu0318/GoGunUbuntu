@@ -1,0 +1,1865 @@
+{
+  "route_method": "matched directed left/right boundary endpoint node IDs, vehicle=yes only",
+  "active_map": "lanelet2_map.osm",
+  "osm_sha256": "1f5a782f54297aafae5c06b6a6e3efde894bfba8eca85af89df91e64cb40a3ba",
+  "start": {
+    "xy": [
+      -14.0868883,
+      -224.0942841
+    ],
+    "osm_geometry": {
+      "inside_lanelets": [
+        "5043853"
+      ],
+      "inside_vehicle_allowed": [
+        "5043853"
+      ],
+      "inside_vehicle_disallowed": [],
+      "nearest_polygon_edge_m": 1.481,
+      "nearest_lanelet_id": "5043853",
+      "edge_z_minus_csv_z": null
+    },
+    "centerline_projection": {
+      "offset_xy_m": 0.012818416182765602,
+      "s_m": 30.35838696163846,
+      "map_z_m": 28.463056461111623,
+      "tangent_deg": 60.98251165311366,
+      "length_m": 55.266505703196195
+    }
+  },
+  "goal": {
+    "xy": [
+      -33.519830207891076,
+      -252.32047135890633
+    ],
+    "osm_geometry": {
+      "inside_lanelets": [
+        "3006472"
+      ],
+      "inside_vehicle_allowed": [
+        "3006472"
+      ],
+      "inside_vehicle_disallowed": [],
+      "nearest_polygon_edge_m": 1.752,
+      "nearest_lanelet_id": "5098569",
+      "edge_z_minus_csv_z": null
+    },
+    "centerline_projection": {
+      "offset_xy_m": 0.005774039032235997,
+      "s_m": 4.014033190630914,
+      "map_z_m": 28.485987946860426,
+      "tangent_deg": 61.54106422986268,
+      "length_m": 8.028045040435494
+    }
+  },
+  "alternate_map_start_goal": {
+    "lanelet2_map_erp42_centerline_test.osm": [
+      {
+        "inside_lanelets": [],
+        "inside_vehicle_allowed": [],
+        "inside_vehicle_disallowed": [],
+        "nearest_polygon_edge_m": 1313.227,
+        "nearest_lanelet_id": "1002058",
+        "edge_z_minus_csv_z": null
+      },
+      {
+        "inside_lanelets": [],
+        "inside_vehicle_allowed": [],
+        "inside_vehicle_disallowed": [],
+        "nearest_polygon_edge_m": 1341.939,
+        "nearest_lanelet_id": "1002058",
+        "edge_z_minus_csv_z": null
+      }
+    ],
+    "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": [
+      {
+        "inside_lanelets": [],
+        "inside_vehicle_allowed": [],
+        "inside_vehicle_disallowed": [],
+        "nearest_polygon_edge_m": 1313.227,
+        "nearest_lanelet_id": "1002058",
+        "edge_z_minus_csv_z": null
+      },
+      {
+        "inside_lanelets": [],
+        "inside_vehicle_allowed": [],
+        "inside_vehicle_disallowed": [],
+        "nearest_polygon_edge_m": 1341.939,
+        "nearest_lanelet_id": "1002058",
+        "edge_z_minus_csv_z": null
+      }
+    ]
+  },
+  "allowed_lanelets": 80,
+  "directed_successor_edges": 80,
+  "reachable_allowed_lanelets_from_start": 80,
+  "allowed_lanelets_with_one_successor": 80,
+  "start_to_goal_straight_line_m": 34.26889082492042,
+  "route_lanelet_ids": [
+    "5043853",
+    "5104821",
+    "5047407",
+    "5098983",
+    "5054110",
+    "5099460",
+    "5053619",
+    "5041215",
+    "5051082",
+    "5100756",
+    "5030321",
+    "5098686",
+    "5081380",
+    "5106198",
+    "5036962",
+    "5037026",
+    "5038066",
+    "5075972",
+    "5081023",
+    "5100471",
+    "5038169",
+    "5034664",
+    "5034898",
+    "5100564",
+    "5053226",
+    "3006520",
+    "3006524",
+    "3006528",
+    "5089482",
+    "5089205",
+    "5095979",
+    "5090939",
+    "5090231",
+    "5109585",
+    "5035226",
+    "5048362",
+    "5055642",
+    "5035082",
+    "5049452",
+    "5099628",
+    "5041868",
+    "5040418",
+    "5038798",
+    "5100150",
+    "5035544",
+    "5044923",
+    "5051015",
+    "5076825",
+    "5081710",
+    "5092070",
+    "5092211",
+    "5101245",
+    "5090122",
+    "5074191",
+    "5043391",
+    "5102742",
+    "5022002",
+    "5019689",
+    "5020042",
+    "5012451",
+    "3006552",
+    "3006556",
+    "3006560",
+    "3006564",
+    "3006568",
+    "3006572",
+    "3006576",
+    "3006580",
+    "3006584",
+    "3006588",
+    "3006592",
+    "3006596",
+    "3006600",
+    "3006448",
+    "3006452",
+    "3006456",
+    "3006460",
+    "3006464",
+    "3006468",
+    "3006472"
+  ],
+  "reverse_route_lanelet_ids": [
+    "3006472",
+    "5043853"
+  ],
+  "route_source_links": [
+    "A2256W000172",
+    "A2256W000361",
+    "A2256W000189",
+    "A2256W000358",
+    "A2256W000004",
+    "A2256W000256",
+    "A2256W000031",
+    "A2256W000255",
+    "A2256W000099",
+    "A2256W000234",
+    "A2256W000342",
+    "A2256W000348",
+    "A2256W000216",
+    "A2256W000213",
+    "A2256W000222",
+    "A2256W000220",
+    "A2256W000202",
+    "A2256W000728",
+    "A2256W000599",
+    "A2256W000207",
+    "A2256W000205",
+    "A2256W000315",
+    "A2256W000318",
+    "A2256W000308",
+    "A2256W000083",
+    "A2256W000304",
+    "A2256W000148",
+    "A2256W000146",
+    "A2256W000135",
+    "A2256W000132",
+    "A2256W000133",
+    "A2256W000164",
+    "A2256W000149",
+    "A2256W000741",
+    "A2256W000293",
+    "A2256W000163",
+    "A2256W000014",
+    "A2256W000290",
+    "A2256W000122",
+    "A2256W000263",
+    "A2256W000248",
+    "A2256W000250",
+    "A2256W000305",
+    "A2256W000292",
+    "A2256W000298",
+    "A2256W000143",
+    "A2256W000098",
+    "A2256W001150",
+    "A2256W001152",
+    "A2256W001210",
+    "A2256W001218",
+    "A2256W000158",
+    "A2256W000417",
+    "A2256W000868",
+    "A2256W000168",
+    "A2256W000419",
+    "A2256W000415",
+    "A2256W000404",
+    "A2256W000406",
+    "A2256W000409",
+    "A2256W000420",
+    "A2256W000408",
+    "A2256W000445",
+    "A2256W000153",
+    "A2256W000451",
+    "A2256W000446",
+    "A2256W000448",
+    "A2256W000126",
+    "A2256W000128",
+    "A2256W000333",
+    "A2256W000154",
+    "A2256W000332",
+    "A2256W000751",
+    "A2256W000748",
+    "A2256W000338",
+    "A2256W000335",
+    "A2256W000331",
+    "A2256W000351",
+    "A2256W000352",
+    "A2256W000343"
+  ],
+  "web_stops": [
+    {
+      "source_csv_index": 100,
+      "xyz": [
+        21.049599,
+        1113.663208,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 577.208,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.899
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001909"
+          ],
+          "inside_vehicle_allowed": [
+            "1001909"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.199,
+          "nearest_lanelet_id": "1001909",
+          "edge_z_minus_csv_z": 1.299
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001909"
+          ],
+          "inside_vehicle_allowed": [
+            "1001909"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.199,
+          "nearest_lanelet_id": "1001909",
+          "edge_z_minus_csv_z": 1.299
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 200,
+      "xyz": [
+        45.499317,
+        1157.279785,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 626.017,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.899
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001915"
+          ],
+          "inside_vehicle_allowed": [
+            "1001915"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.645,
+          "nearest_lanelet_id": "1001912",
+          "edge_z_minus_csv_z": 1.334
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001915"
+          ],
+          "inside_vehicle_allowed": [
+            "1001915"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.645,
+          "nearest_lanelet_id": "1001912",
+          "edge_z_minus_csv_z": 1.334
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 300,
+      "xyz": [
+        69.73542,
+        1200.9375,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 674.943,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.898
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001918"
+          ],
+          "inside_vehicle_allowed": [
+            "1001918"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.109,
+          "nearest_lanelet_id": "1001918",
+          "edge_z_minus_csv_z": 1.321
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001918"
+          ],
+          "inside_vehicle_allowed": [
+            "1001918"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.109,
+          "nearest_lanelet_id": "1001918",
+          "edge_z_minus_csv_z": 1.321
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 400,
+      "xyz": [
+        94.296791,
+        1244.512817,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 723.971,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.892
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001924"
+          ],
+          "inside_vehicle_allowed": [
+            "1001924"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.726,
+          "nearest_lanelet_id": "1001924",
+          "edge_z_minus_csv_z": 1.342
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001924"
+          ],
+          "inside_vehicle_allowed": [
+            "1001924"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.726,
+          "nearest_lanelet_id": "1001924",
+          "edge_z_minus_csv_z": 1.342
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 500,
+      "xyz": [
+        117.928612,
+        1288.448975,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 773.142,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.892
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001930"
+          ],
+          "inside_vehicle_allowed": [
+            "1001930"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.645,
+          "nearest_lanelet_id": "1001930",
+          "edge_z_minus_csv_z": 1.369
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001930"
+          ],
+          "inside_vehicle_allowed": [
+            "1001930"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.645,
+          "nearest_lanelet_id": "1001930",
+          "edge_z_minus_csv_z": 1.369
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 600,
+      "xyz": [
+        135.184128,
+        1335.370483,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 823.123,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.892
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001936"
+          ],
+          "inside_vehicle_allowed": [
+            "1001936"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.591,
+          "nearest_lanelet_id": "1001936",
+          "edge_z_minus_csv_z": 1.437
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001936"
+          ],
+          "inside_vehicle_allowed": [
+            "1001936"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.591,
+          "nearest_lanelet_id": "1001936",
+          "edge_z_minus_csv_z": 1.437
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 700,
+      "xyz": [
+        138.276779,
+        1385.204712,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 871.362,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.893
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001942"
+          ],
+          "inside_vehicle_allowed": [
+            "1001942"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.966,
+          "nearest_lanelet_id": "1001942",
+          "edge_z_minus_csv_z": 1.417
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001942"
+          ],
+          "inside_vehicle_allowed": [
+            "1001942"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.966,
+          "nearest_lanelet_id": "1001942",
+          "edge_z_minus_csv_z": 1.417
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 800,
+      "xyz": [
+        140.647202,
+        1435.134766,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 919.61,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.898
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001948"
+          ],
+          "inside_vehicle_allowed": [
+            "1001948"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.704,
+          "nearest_lanelet_id": "1001948",
+          "edge_z_minus_csv_z": 1.508
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001948"
+          ],
+          "inside_vehicle_allowed": [
+            "1001948"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.704,
+          "nearest_lanelet_id": "1001948",
+          "edge_z_minus_csv_z": 1.508
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 900,
+      "xyz": [
+        140.581924,
+        1484.88562,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 967.111,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.899
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001954"
+          ],
+          "inside_vehicle_allowed": [
+            "1001954"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.868,
+          "nearest_lanelet_id": "1001954",
+          "edge_z_minus_csv_z": 1.59
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001954"
+          ],
+          "inside_vehicle_allowed": [
+            "1001954"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.868,
+          "nearest_lanelet_id": "1001954",
+          "edge_z_minus_csv_z": 1.59
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 1000,
+      "xyz": [
+        140.449493,
+        1535.269043,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1015.379,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.908
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001960"
+          ],
+          "inside_vehicle_allowed": [
+            "1001960"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.759,
+          "nearest_lanelet_id": "1001960",
+          "edge_z_minus_csv_z": 1.598
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001960"
+          ],
+          "inside_vehicle_allowed": [
+            "1001960"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.759,
+          "nearest_lanelet_id": "1001960",
+          "edge_z_minus_csv_z": 1.598
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 1100,
+      "xyz": [
+        139.666489,
+        1585.038452,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1062.992,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.91
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001966"
+          ],
+          "inside_vehicle_allowed": [
+            "1001966"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.949,
+          "nearest_lanelet_id": "1001966",
+          "edge_z_minus_csv_z": 1.568
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001966"
+          ],
+          "inside_vehicle_allowed": [
+            "1001966"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.949,
+          "nearest_lanelet_id": "1001966",
+          "edge_z_minus_csv_z": 1.568
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 1200,
+      "xyz": [
+        137.467392,
+        1634.971191,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1110.559,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.91
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001972"
+          ],
+          "inside_vehicle_allowed": [
+            "1001972"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.187,
+          "nearest_lanelet_id": "1001972",
+          "edge_z_minus_csv_z": 1.565
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001972"
+          ],
+          "inside_vehicle_allowed": [
+            "1001972"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.187,
+          "nearest_lanelet_id": "1001972",
+          "edge_z_minus_csv_z": 1.565
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 1300,
+      "xyz": [
+        115.610962,
+        1678.962158,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1147.86,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.925
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001978"
+          ],
+          "inside_vehicle_allowed": [
+            "1001978"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.205,
+          "nearest_lanelet_id": "1001978",
+          "edge_z_minus_csv_z": 1.551
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001978"
+          ],
+          "inside_vehicle_allowed": [
+            "1001978"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.205,
+          "nearest_lanelet_id": "1001978",
+          "edge_z_minus_csv_z": 1.551
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 1400,
+      "xyz": [
+        72.538155,
+        1703.142456,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1161.872,
+          "nearest_lanelet_id": "5073371",
+          "edge_z_minus_csv_z": 28.933
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001984"
+          ],
+          "inside_vehicle_allowed": [
+            "1001984"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.239,
+          "nearest_lanelet_id": "1001984",
+          "edge_z_minus_csv_z": 1.517
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001984"
+          ],
+          "inside_vehicle_allowed": [
+            "1001984"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.239,
+          "nearest_lanelet_id": "1001984",
+          "edge_z_minus_csv_z": 1.517
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 1500,
+      "xyz": [
+        39.036083,
+        1738.118042,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1189.703,
+          "nearest_lanelet_id": "5073371",
+          "edge_z_minus_csv_z": 28.932
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001990"
+          ],
+          "inside_vehicle_allowed": [
+            "1001990"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.704,
+          "nearest_lanelet_id": "1001990",
+          "edge_z_minus_csv_z": 1.445
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001990"
+          ],
+          "inside_vehicle_allowed": [
+            "1001990"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.704,
+          "nearest_lanelet_id": "1001990",
+          "edge_z_minus_csv_z": 1.445
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 1600,
+      "xyz": [
+        35.953133,
+        1787.826782,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1238.091,
+          "nearest_lanelet_id": "5073371",
+          "edge_z_minus_csv_z": 28.932
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1001996"
+          ],
+          "inside_vehicle_allowed": [
+            "1001996"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.706,
+          "nearest_lanelet_id": "1001996",
+          "edge_z_minus_csv_z": 1.362
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1001996"
+          ],
+          "inside_vehicle_allowed": [
+            "1001996"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.706,
+          "nearest_lanelet_id": "1001996",
+          "edge_z_minus_csv_z": 1.362
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 1700,
+      "xyz": [
+        40.464073,
+        1836.368042,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1286.686,
+          "nearest_lanelet_id": "5073371",
+          "edge_z_minus_csv_z": 28.934
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1002002"
+          ],
+          "inside_vehicle_allowed": [
+            "1002002"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.334,
+          "nearest_lanelet_id": "1002002",
+          "edge_z_minus_csv_z": 1.336
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1002002"
+          ],
+          "inside_vehicle_allowed": [
+            "1002002"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.334,
+          "nearest_lanelet_id": "1002002",
+          "edge_z_minus_csv_z": 1.336
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 1800,
+      "xyz": [
+        84.681374,
+        1852.730591,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1310.858,
+          "nearest_lanelet_id": "5073371",
+          "edge_z_minus_csv_z": 28.933
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1002008"
+          ],
+          "inside_vehicle_allowed": [
+            "1002008"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.84,
+          "nearest_lanelet_id": "1002005",
+          "edge_z_minus_csv_z": 1.347
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1002008"
+          ],
+          "inside_vehicle_allowed": [
+            "1002008"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.84,
+          "nearest_lanelet_id": "1002005",
+          "edge_z_minus_csv_z": 1.347
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 1900,
+      "xyz": [
+        134.627472,
+        1855.140259,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1323.685,
+          "nearest_lanelet_id": "5073371",
+          "edge_z_minus_csv_z": 28.933
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1002011"
+          ],
+          "inside_vehicle_allowed": [
+            "1002011"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.604,
+          "nearest_lanelet_id": "1002011",
+          "edge_z_minus_csv_z": 1.348
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1002011"
+          ],
+          "inside_vehicle_allowed": [
+            "1002011"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.604,
+          "nearest_lanelet_id": "1002011",
+          "edge_z_minus_csv_z": 1.348
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 2000,
+      "xyz": [
+        178.526169,
+        1835.369629,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1314.82,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.91
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [
+            "1002017"
+          ],
+          "inside_vehicle_allowed": [
+            "1002017"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.004,
+          "nearest_lanelet_id": "1002017",
+          "edge_z_minus_csv_z": 1.374
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [
+            "1002017"
+          ],
+          "inside_vehicle_allowed": [
+            "1002017"
+          ],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1.004,
+          "nearest_lanelet_id": "1002017",
+          "edge_z_minus_csv_z": 1.374
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 2100,
+      "xyz": [
+        195.500732,
+        1789.039917,
+        -0.503708
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1274.491,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.902
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.394,
+          "nearest_lanelet_id": "1002023",
+          "edge_z_minus_csv_z": 1.382
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 0.394,
+          "nearest_lanelet_id": "1002023",
+          "edge_z_minus_csv_z": 1.382
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 2200,
+      "xyz": [
+        197.197815,
+        1739.105591,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1226.949,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.91
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 3.826,
+          "nearest_lanelet_id": "1002029",
+          "edge_z_minus_csv_z": 1.454
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 3.826,
+          "nearest_lanelet_id": "1002029",
+          "edge_z_minus_csv_z": 1.454
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 2300,
+      "xyz": [
+        198.395264,
+        1689.067505,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1179.288,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.899
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 6.258,
+          "nearest_lanelet_id": "1002035",
+          "edge_z_minus_csv_z": 1.512
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 6.258,
+          "nearest_lanelet_id": "1002035",
+          "edge_z_minus_csv_z": 1.512
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 2400,
+      "xyz": [
+        201.820313,
+        1639.471313,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1132.883,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.899
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 4.301,
+          "nearest_lanelet_id": "1002041",
+          "edge_z_minus_csv_z": 1.526
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 4.301,
+          "nearest_lanelet_id": "1002041",
+          "edge_z_minus_csv_z": 1.526
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 2500,
+      "xyz": [
+        202.188858,
+        1589.3125,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1085.227,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.893
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 4.3,
+          "nearest_lanelet_id": "1002047",
+          "edge_z_minus_csv_z": 1.555
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 4.3,
+          "nearest_lanelet_id": "1002047",
+          "edge_z_minus_csv_z": 1.555
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 2600,
+      "xyz": [
+        202.310089,
+        1539.30835,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 1037.81,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.892
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 4.168,
+          "nearest_lanelet_id": "1002053",
+          "edge_z_minus_csv_z": 1.588
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 4.168,
+          "nearest_lanelet_id": "1002053",
+          "edge_z_minus_csv_z": 1.588
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 2700,
+      "xyz": [
+        202.377441,
+        1489.298462,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 990.589,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.888
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 42.428,
+          "nearest_lanelet_id": "1002053",
+          "edge_z_minus_csv_z": 1.59
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 42.428,
+          "nearest_lanelet_id": "1002053",
+          "edge_z_minus_csv_z": 1.59
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 2800,
+      "xyz": [
+        202.534424,
+        1439.274658,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 943.555,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.89
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 59.628,
+          "nearest_lanelet_id": "1001948",
+          "edge_z_minus_csv_z": 1.512
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 59.628,
+          "nearest_lanelet_id": "1001948",
+          "edge_z_minus_csv_z": 1.512
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 2900,
+      "xyz": [
+        204.647324,
+        1389.398071,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 897.657,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.899
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 62.58,
+          "nearest_lanelet_id": "1001945",
+          "edge_z_minus_csv_z": 1.424
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 62.58,
+          "nearest_lanelet_id": "1001945",
+          "edge_z_minus_csv_z": 1.424
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 3000,
+      "xyz": [
+        209.395752,
+        1339.629028,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 853.17,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.905
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 71.622,
+          "nearest_lanelet_id": "1001939",
+          "edge_z_minus_csv_z": 1.455
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 71.622,
+          "nearest_lanelet_id": "1001939",
+          "edge_z_minus_csv_z": 1.455
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 3100,
+      "xyz": [
+        210.270859,
+        1289.74646,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 807.533,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.912
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 82.915,
+          "nearest_lanelet_id": "1001936",
+          "edge_z_minus_csv_z": 1.408
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 82.915,
+          "nearest_lanelet_id": "1001936",
+          "edge_z_minus_csv_z": 1.408
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 3200,
+      "xyz": [
+        209.485809,
+        1239.779053,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 761.437,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.902
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 102.039,
+          "nearest_lanelet_id": "1001930",
+          "edge_z_minus_csv_z": 1.366
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 102.039,
+          "nearest_lanelet_id": "1001930",
+          "edge_z_minus_csv_z": 1.366
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 3300,
+      "xyz": [
+        209.365479,
+        1189.784302,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 715.937,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.889
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 125.54,
+          "nearest_lanelet_id": "1001927",
+          "edge_z_minus_csv_z": 1.323
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 125.54,
+          "nearest_lanelet_id": "1001927",
+          "edge_z_minus_csv_z": 1.323
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 3400,
+      "xyz": [
+        209.422165,
+        1139.798706,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 670.987,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.88
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 149.868,
+          "nearest_lanelet_id": "1001921",
+          "edge_z_minus_csv_z": 1.316
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 149.868,
+          "nearest_lanelet_id": "1001921",
+          "edge_z_minus_csv_z": 1.316
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 3500,
+      "xyz": [
+        207.211533,
+        1089.951904,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 625.631,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.852
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 171.607,
+          "nearest_lanelet_id": "1001915",
+          "edge_z_minus_csv_z": 1.298
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 171.607,
+          "nearest_lanelet_id": "1001915",
+          "edge_z_minus_csv_z": 1.298
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 3600,
+      "xyz": [
+        187.979919,
+        1044.112305,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 576.089,
+          "nearest_lanelet_id": "5081192",
+          "edge_z_minus_csv_z": 28.853
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 176.996,
+          "nearest_lanelet_id": "1001909",
+          "edge_z_minus_csv_z": 1.292
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 176.996,
+          "nearest_lanelet_id": "1001909",
+          "edge_z_minus_csv_z": 1.292
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 3700,
+      "xyz": [
+        149.547867,
+        1012.905396,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 530.723,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.88
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 158.789,
+          "nearest_lanelet_id": "1002058",
+          "edge_z_minus_csv_z": 1.301
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 158.789,
+          "nearest_lanelet_id": "1002058",
+          "edge_z_minus_csv_z": 1.301
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 3800,
+      "xyz": [
+        105.465019,
+        989.087219,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 490.152,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.894
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 138.063,
+          "nearest_lanelet_id": "1002058",
+          "edge_z_minus_csv_z": 1.301
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 138.063,
+          "nearest_lanelet_id": "1002058",
+          "edge_z_minus_csv_z": 1.301
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 3900,
+      "xyz": [
+        61.166687,
+        965.779053,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 451.043,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.909
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 133.305,
+          "nearest_lanelet_id": "1002058",
+          "edge_z_minus_csv_z": 1.301
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 133.305,
+          "nearest_lanelet_id": "1002058",
+          "edge_z_minus_csv_z": 1.301
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 4000,
+      "xyz": [
+        12.905921,
+        963.438354,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 431.667,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.887
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 125.503,
+          "nearest_lanelet_id": "1002058",
+          "edge_z_minus_csv_z": 1.301
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 125.503,
+          "nearest_lanelet_id": "1002058",
+          "edge_z_minus_csv_z": 1.301
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    },
+    {
+      "source_csv_index": 4100,
+      "xyz": [
+        -20.826542,
+        998.463623,
+        -0.511265
+      ],
+      "map_matches": {
+        "lanelet2_map.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 454.891,
+          "nearest_lanelet_id": "5070701",
+          "edge_z_minus_csv_z": 28.91
+        },
+        "lanelet2_map_erp42_centerline_test.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 95.584,
+          "nearest_lanelet_id": "1002058",
+          "edge_z_minus_csv_z": 1.301
+        },
+        "lanelet2_map_erp42_centerline_v2_1797087111765655325.osm": {
+          "inside_lanelets": [],
+          "inside_vehicle_allowed": [],
+          "inside_vehicle_disallowed": [],
+          "nearest_polygon_edge_m": 95.584,
+          "nearest_lanelet_id": "1002058",
+          "edge_z_minus_csv_z": 1.301
+        }
+      },
+      "reachable_allowed_lanelets_active_map": []
+    }
+  ],
+  "centerline_length_between_xy_projections_m": 3983.602099843898,
+  "max_centerline_join_gap_m": 4.806922062760566e-07
+}

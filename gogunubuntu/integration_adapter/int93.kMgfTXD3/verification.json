@@ -1,0 +1,44 @@
+{
+  "status": "PARTIAL",
+  "map": {
+    "source": "INT76 and hyojun original, byte-identical",
+    "sha256": "1f5a782f54297aafae5c06b6a6e3efde894bfba8eca85af89df91e64cb40a3ba",
+    "centerline_segments": 27768,
+    "projection": "Local",
+    "runtime_loading": "NOT_RUN"
+  },
+  "verified": [
+    "host ROS2 native message definitions",
+    "actual map geometry probe",
+    "stationary estimator and RViz marker serialization",
+    "launch description construction and shell syntax"
+  ],
+  "avoidance_by_lane_change_previous": {
+    "candidate_counts": {
+      "received": 83,
+      "valid": 0,
+      "empty_or_single_point": 83
+    },
+    "module_debug_marker_texts": [
+      [
+        "obstacle:/int92s/behavior_path_planner/debug/lane_change_right",
+        " |  | Normal : "
+      ],
+      [
+        "obstacle:/int92s/behavior_path_planner/debug/lane_change_right",
+        "Insufficient data for lane change decision."
+      ]
+    ],
+    "exact_exclusion": "UNDETERMINED"
+  },
+  "live_abl_exclusion": "UNDETERMINED",
+  "morai_native_stationary_connection": "NOT_RUN_DOCKER_ACCESS_DENIED",
+  "live_signal_bridge": "PENDING_VERIFIED_SOURCE_REGULATORY_MAPPING_AND_WORKER",
+  "native_visualization": "Raw Ego, object geometry and signal codes on RViz; MORAI-side path overlay requires a verified visualization interface.",
+  "native_ingress": "Read-only team Native topics. Isolated odometry preview only, no planner input published from unverified Native frames.",
+  "real_kcity_avoidance": "UNVERIFIED",
+  "pcd_registration": "UNVERIFIED",
+  "erp42_vehicle_dimensions": "UNVERIFIED",
+  "control": "CONTROL_BLOCKED",
+  "driving_permitted": false
+}

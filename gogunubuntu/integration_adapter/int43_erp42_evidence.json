@@ -1,0 +1,149 @@
+{
+  "bundle_path": "/home/a/Downloads/MoraiLauncher_Lin/MoraiLauncher_Lin_Data/Bundle/v.R1.260527.H2/erp42.vehicle",
+  "bundle_sha256": "dceb7a5771ea3cec330ff1803123ae0e06cd878394ce630d7927684b85ca813a",
+  "prefab_path": "assets/assetbundle/vehicle/erp42.prefab",
+  "prefab_root_gameobject_path_id": -7347759565341470806,
+  "prefab_root_transform_path_id": -70061766879258474,
+  "vpp_controller_path_id": 2556154126197283682,
+  "native_asset": "MORAI H2 v.R1.260527.H2 simulation prefab; no runtime parameter dump",
+  "local_axes": "Unity prefab local x right, y up, z forward (axle transforms)",
+  "body_envelope": {
+    "component": "BoxCollTrigger",
+    "component_path_id": -3394335786294629590,
+    "transform_path_id": 3857006460347632095,
+    "vMin": [
+      -0.5689591765403748,
+      -0.0038042664527893066,
+      -0.8049352765083313
+    ],
+    "vMax": [
+      0.5692861080169678,
+      0.6194872260093689,
+      0.8330789804458618
+    ],
+    "vSize": [
+      1.1382453441619873,
+      0.6232914924621582,
+      1.638014316558838
+    ]
+  },
+  "wheels": [
+    {
+      "axle": "frontAxle",
+      "side": "leftWheel",
+      "collider_path_id": -1035661957332920475,
+      "collider_transform_id": -6595642812580219504,
+      "collider_xyz_m": [
+        -0.4860000014305115,
+        0.19900000095367432,
+        0.38600000739097595
+      ],
+      "collider_radius_m": 0.20000000298023224,
+      "visual_mesh_path_id": -2940611030587318159,
+      "visual_local_aabb": {
+        "m_Center": {
+          "x": 0.0014050677418708801,
+          "y": -2.2351741790771484e-08,
+          "z": 2.9802322387695312e-08
+        },
+        "m_Extent": {
+          "x": 0.08278339356184006,
+          "y": 0.20139330625534058,
+          "z": 0.20230789482593536
+        }
+      },
+      "visual_wheel_width_m": 0.16556678712368011
+    },
+    {
+      "axle": "frontAxle",
+      "side": "rightWheel",
+      "collider_path_id": -1979208023132203287,
+      "collider_transform_id": 8556413863217417010,
+      "collider_xyz_m": [
+        0.4860000014305115,
+        0.19900000095367432,
+        0.38600000739097595
+      ],
+      "collider_radius_m": 0.20000000298023224,
+      "visual_mesh_path_id": 7373111919356043580,
+      "visual_local_aabb": {
+        "m_Center": {
+          "x": -0.0014050863683223724,
+          "y": -2.905726432800293e-07,
+          "z": -5.960464477539063e-08
+        },
+        "m_Extent": {
+          "x": 0.08278344571590424,
+          "y": 0.20214518904685974,
+          "z": 0.20156092941761017
+        }
+      },
+      "visual_wheel_width_m": 0.16556689143180847
+    },
+    {
+      "axle": "rearAxle",
+      "side": "leftWheel",
+      "collider_path_id": 2830206572437897338,
+      "collider_transform_id": 7079659349091698830,
+      "collider_xyz_m": [
+        -0.4860000014305115,
+        0.19900000095367432,
+        -0.3959999978542328
+      ],
+      "collider_radius_m": 0.20000000298023224,
+      "visual_mesh_path_id": 2134305465643943080,
+      "visual_local_aabb": {
+        "m_Center": {
+          "x": 0.0,
+          "y": 1.4901161193847656e-08,
+          "z": 2.2351741790771484e-08
+        },
+        "m_Extent": {
+          "x": 0.08278319984674454,
+          "y": 0.20139329135417938,
+          "z": 0.2023085057735443
+        }
+      },
+      "visual_wheel_width_m": 0.16556639969348907
+    },
+    {
+      "axle": "rearAxle",
+      "side": "rightWheel",
+      "collider_path_id": 5776439118267274217,
+      "collider_transform_id": -4217663223919934793,
+      "collider_xyz_m": [
+        0.4860000014305115,
+        0.19900000095367432,
+        -0.3959999978542328
+      ],
+      "collider_radius_m": 0.20000000298023224,
+      "visual_mesh_path_id": -821102385691604133,
+      "visual_local_aabb": {
+        "m_Center": {
+          "x": -0.001077059656381607,
+          "y": 7.450580596923828e-09,
+          "z": -7.450580596923828e-09
+        },
+        "m_Extent": {
+          "x": 0.08278322219848633,
+          "y": 0.2013932764530182,
+          "z": 0.20230790972709656
+        }
+      },
+      "visual_wheel_width_m": 0.16556644439697266
+    }
+  ],
+  "steering_max_degrees": 35.0,
+  "resolved_parameters": {
+    "wheel_radius": 0.20000000298023224,
+    "wheel_width": 0.16556689143180847,
+    "wheel_base": 0.7820000052452087,
+    "wheel_tread": 0.972000002861023,
+    "front_overhang": 0.44707897305488586,
+    "rear_overhang": 0.4089352786540985,
+    "left_overhang": 0.08295917510986328,
+    "right_overhang": 0.0832861065864563,
+    "vehicle_height": 0.6232914924621582,
+    "max_steer_angle": 0.6108652381980153
+  }
+}

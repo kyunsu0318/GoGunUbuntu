@@ -1,0 +1,26 @@
+{
+  "maps": [
+    {
+      "map": "/home/a/selfcar_ws/src/beginner_tutorials_answer/scripts/lib/mgeo_data/kcity",
+      "raw_links": 352,
+      "matched_links": 0,
+      "matched_test_links": [],
+      "raw_candidates": 162,
+      "compatible_candidates": [],
+      "boundary_file_exists": false,
+      "approved": false
+    },
+    {
+      "map": "/home/a/morai_project_backup/20261110/mgeo_data/kcity",
+      "raw_links": 352,
+      "matched_links": 0,
+      "matched_test_links": [],
+      "raw_candidates": 162,
+      "compatible_candidates": [],
+      "boundary_file_exists": false,
+      "approved": false
+    }
+  ],
+  "test_only": true,
+  "driving_permitted": false
+}

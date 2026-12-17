@@ -1,0 +1,48 @@
+{
+  "start": {
+    "x": 14.999999999999998,
+    "y": 0.0,
+    "z": 0.0,
+    "yaw": 0.0
+  },
+  "goal": {
+    "x": 208.0,
+    "y": 0.0,
+    "z": 0.0,
+    "yaw": 0.0
+  },
+  "segments": [
+    {
+      "preferred": 3006520,
+      "primitives": [
+        3006520
+      ]
+    },
+    {
+      "preferred": 5112272,
+      "primitives": [
+        5112272
+      ]
+    }
+  ],
+  "expected_lanelets": [
+    3006520,
+    5112272
+  ],
+  "customer": {
+    "request_id": "52bc76af-5e66-4980-b524-28576c30f5e3"
+  },
+  "test_only": true,
+  "obstacle": {
+    "obstacle": {
+      "x": 55.0,
+      "y": 2.02,
+      "z": 0.75,
+      "yaw": 0.0
+    },
+    "object_center_distance_m": 40.0
+  },
+  "classification": "CAR",
+  "classification_probability": 1.0,
+  "driving_permitted": false
+}

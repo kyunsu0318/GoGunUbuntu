@@ -1,0 +1,25 @@
+{
+  "points": 104,
+  "length_m": 202.0,
+  "path_generated": true,
+  "avoidance_response": {
+    "obstacle_distance_m": 40.0,
+    "fresh_path_messages": 16,
+    "candidate_messages": 16,
+    "final_path_deviation_m": 0.6179035280900058,
+    "candidate_deviation_m": 0.5940082797163402,
+    "synthetic_inputs": true,
+    "avoidance_verified": false,
+    "lane_change_verified": false,
+    "driving_permitted": false
+  },
+  "fixture_route_lanelets": [
+    3006520,
+    5112272
+  ],
+  "synthetic_inputs": true,
+  "avoidance_verified": false,
+  "lane_change_verified": false,
+  "test_only": true,
+  "driving_permitted": false
+}
