@@ -1,0 +1,13 @@
+test_age_boundary (__main__.GateTests) ... ok
+test_future (__main__.GateTests) ... ok
+test_invalid_mode (__main__.GateTests) ... ok
+test_live_block (__main__.GateTests) ... ok
+test_nonfinite (__main__.GateTests) ... ok
+test_speed_and_steering (__main__.GateTests) ... ok
+test_undefined_acceleration (__main__.GateTests) ... ok
+test_valid_offline (__main__.GateTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

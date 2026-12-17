@@ -1,0 +1,11 @@
+/**:
+  ros__parameters:
+    # ERROR is reported on /diagnostics when no valid map -> base_link TF arrives in this time.
+    valid_transform_timeout_sec: 1.0
+
+    # Before the first valid TF, report WARN during this startup grace period, then ERROR.
+    startup_grace_period_sec: 2.0
+    diagnostic_period_sec: 0.5
+
+    # Accepted quaternions are not modified; their norm must be within this distance of 1.0.
+    quaternion_norm_tolerance: 0.001

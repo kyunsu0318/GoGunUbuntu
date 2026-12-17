@@ -1,0 +1,17 @@
+test_all_healthy (__main__.SensorTests) ... ok
+test_before_timeout (__main__.SensorTests) ... ok
+test_future_timestamp (__main__.SensorTests) ... ok
+test_invalid_clock (__main__.SensorTests) ... ok
+test_invalid_container (__main__.SensorTests) ... ok
+test_invalid_flag (__main__.SensorTests) ... ok
+test_invalid_sample (__main__.SensorTests) ... ok
+test_invalid_sensor (__main__.SensorTests) ... ok
+test_invalid_timestamp (__main__.SensorTests) ... ok
+test_missing_all (__main__.SensorTests) ... ok
+test_missing_each_sensor (__main__.SensorTests) ... ok
+test_timeout_boundary (__main__.SensorTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.000s
+
+OK

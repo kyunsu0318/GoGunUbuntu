@@ -1,0 +1,17 @@
+test_invalid_flags (__main__.ValidationTests) ... ok
+test_invalid_limits (__main__.ValidationTests) ... ok
+test_invalid_mode (__main__.ValidationTests) ... ok
+test_invalid_numeric_types (__main__.ValidationTests) ... ok
+test_invalid_object (__main__.ValidationTests) ... ok
+test_invalid_reference (__main__.ValidationTests) ... ok
+test_invalid_stamps (__main__.ValidationTests) ... ok
+test_live_block (__main__.ValidationTests) ... ok
+test_nonfinite_values (__main__.ValidationTests) ... ok
+test_stale_command (__main__.ValidationTests) ... ok
+test_valid_acceleration_mode (__main__.ValidationTests) ... ok
+test_valid_control (__main__.ValidationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK

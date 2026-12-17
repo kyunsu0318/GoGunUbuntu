@@ -1,0 +1,33 @@
+# These values match the standalone scan_ground_filter configuration installed with
+# autoware_ground_segmentation 0.53.0 in the autoware-morai container. They have not been
+# tuned or validated against MORAI K-City LiDAR data.
+/**:
+  ros__parameters:
+    # The scan algorithm operates in base_link. A source cloud in porter_lidar requires a
+    # timestamp-compatible standard TF from porter_lidar to base_link. The downstream planner
+    # separately requires the base_link to map transform.
+    input_frame: base_link
+    output_frame: base_link
+    max_queue_size: 5
+    use_indices: false
+    latched_indices: false
+    approximate_sync: false
+
+    global_slope_max_angle_deg: 10.0
+    local_slope_max_angle_deg: 13.0
+    split_points_distance_tolerance: 0.2
+    use_virtual_ground_point: true
+    split_height_distance: 0.2
+    non_ground_height_threshold: 0.20
+    grid_size_m: 0.5
+    gnd_grid_buffer_size: 4
+    detection_range_z_max: 2.5
+    elevation_grid_mode: true
+    low_priority_region_x: -20.0
+    center_pcl_shift: 0.0
+    radial_divider_angle_deg: 1.0
+    use_recheck_ground_cluster: true
+    recheck_start_distance: 20.0
+    use_lowest_point: true
+
+    publish_processing_time_detail: false

@@ -1,0 +1,20 @@
+test_clock_regression (__main__.IntegrationTests) ... ok
+test_continuous_commands (__main__.IntegrationTests) ... ok
+test_duplicate_command (__main__.IntegrationTests) ... ok
+test_healthy_tick (__main__.IntegrationTests) ... ok
+test_late_command_cannot_bypass_timeout (__main__.IntegrationTests) ... ok
+test_live_block (__main__.IntegrationTests) ... ok
+test_manual_stop (__main__.IntegrationTests) ... ok
+test_missing_sensor (__main__.IntegrationTests) ... ok
+test_no_auto_recovery (__main__.IntegrationTests) ... ok
+test_sensor_fault_during_tick (__main__.IntegrationTests) ... ok
+test_speed_fault (__main__.IntegrationTests) ... ok
+test_stale_sensor (__main__.IntegrationTests) ... ok
+test_startup_block (__main__.IntegrationTests) ... ok
+test_valid (__main__.IntegrationTests) ... ok
+test_watchdog_timeout (__main__.IntegrationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.003s
+
+OK

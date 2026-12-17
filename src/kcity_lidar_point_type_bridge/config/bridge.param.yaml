@@ -1,0 +1,30 @@
+/**:
+  ros__parameters:
+    # The actual MORAI intensity distribution must be measured before runtime use.
+    # Use [0.0, 1.0] here instead if the publisher emits normalized intensity.
+    input_intensity_min: 0.0
+    input_intensity_max: 255.0
+
+    # "clamp" preserves finite points outside the configured range at 0/255.
+    # "drop" removes those points.
+    out_of_range_policy: "clamp"
+
+    # Verified read-only from the current MORAI v.R1.260527.H2 Porter2 sensor save file:
+    # SensorInfo_2013_Hyundai_Porter2.json, m_TargetUniqueID=0, Lidar3DList[0].
+    # MORAI publishes sensor-local XYZ while its configured ROS 2 frameID is /map.
+    coordinate_transform.enabled: true
+    coordinate_transform.extrinsics_verified: true
+    coordinate_transform.expected_input_frame: "/map"
+    coordinate_transform.source_coordinates_frame: "morai_lidar"
+    coordinate_transform.output_frame: "base_link"
+    coordinate_transform.translation.x: 2.58
+    coordinate_transform.translation.y: 0.0
+    coordinate_transform.translation.z: 1.59
+    coordinate_transform.rotation.x: 0.0
+    coordinate_transform.rotation.y: 0.0
+    coordinate_transform.rotation.z: 0.0
+    coordinate_transform.rotation.w: 1.0
+
+    # SensorDataQoS: best effort, volatile, keep-last with this depth.
+    qos_depth: 5
+    report_every_n_messages: 100

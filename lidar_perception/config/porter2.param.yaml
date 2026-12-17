@@ -1,0 +1,27 @@
+/kcity/lidar_perception/perception:
+  ros__parameters:
+    # [0, 255] is provisional. Detection uses geometry and retains finite zero intensity.
+    input_intensity_min: 0.0
+    input_intensity_max: 255.0
+    out_of_range_policy: clamp
+    coordinate_transform:
+      enabled: true
+      extrinsics_verified: true
+      expected_input_frame: /map
+      source_coordinates_frame: morai_lidar
+      output_frame: base_link
+      translation: {x: 2.58, y: 0.0, z: 1.59}
+      rotation: {x: 0.0, y: 0.0, z: 0.0, w: 1.0}
+    roi:
+      min_m: [3.8, -8.0, -0.8]
+      max_m: [45.0, 8.0, 3.5]
+    ground:
+      seed_z_m: 0.0
+      global_slope_deg: 10.0
+      local_slope_deg: 13.0
+      radial_bin_deg: 1.0
+      height_tolerance_m: 0.13
+      anchor_gap_m: 1.0
+    cluster:
+      voxel_size_m: 0.36
+      min_points: 4

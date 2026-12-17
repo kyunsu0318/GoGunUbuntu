@@ -1,0 +1,18 @@
+# Reference for the MORAI UI and preflight. This YAML is not a MORAI import file.
+vehicle: 2013_Hyundai_Porter2
+simulator: v.R1.260527.H2
+sensor_file: SensorInfo_2013_Hyundai_Porter2.json
+target_id: 0
+sensor_id: 2
+sensor_type: 2
+lidar3DType: 0
+model: VLP16 Puck
+native_comm_type: 9
+sensor_period_s: 0.1
+frequency_index: 1
+intensity_type: 0
+topic: /lidar/points
+header_frame: /map
+coordinates: sensor_local
+position_m: [2.58, 0.0, 1.59]
+rotation_rpy_deg: [0.0, 0.0, 0.0]

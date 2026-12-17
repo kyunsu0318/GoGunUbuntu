@@ -1,0 +1,16 @@
+test_before_timeout (__main__.WatchdogTests) ... ok
+test_clock_regression (__main__.WatchdogTests) ... ok
+test_duplicate_command (__main__.WatchdogTests) ... ok
+test_fresh_command_refresh (__main__.WatchdogTests) ... ok
+test_invalid_clock (__main__.WatchdogTests) ... ok
+test_invalid_command (__main__.WatchdogTests) ... ok
+test_live_request (__main__.WatchdogTests) ... ok
+test_startup_blocked (__main__.WatchdogTests) ... ok
+test_timeout_boundary (__main__.WatchdogTests) ... ok
+test_timeout_remains_blocked (__main__.WatchdogTests) ... ok
+test_valid_command (__main__.WatchdogTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.000s
+
+OK

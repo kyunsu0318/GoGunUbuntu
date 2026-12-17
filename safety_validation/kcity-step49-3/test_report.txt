@@ -1,0 +1,17 @@
+test_acceleration_boundary (__main__.MotionLimitTests) ... ok
+test_acceleration_mode (__main__.MotionLimitTests) ... ok
+test_jerk (__main__.MotionLimitTests) ... ok
+test_live_block (__main__.MotionLimitTests) ... ok
+test_nonfinite (__main__.MotionLimitTests) ... ok
+test_reverse_block (__main__.MotionLimitTests) ... ok
+test_speed_boundary (__main__.MotionLimitTests) ... ok
+test_stale (__main__.MotionLimitTests) ... ok
+test_steering_boundary (__main__.MotionLimitTests) ... ok
+test_steering_rate (__main__.MotionLimitTests) ... ok
+test_undefined_acceleration (__main__.MotionLimitTests) ... ok
+test_zero_command (__main__.MotionLimitTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
