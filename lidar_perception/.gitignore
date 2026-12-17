@@ -1,9 +1,0 @@
-/build/
-/install/
-/log/
-/build.*/
-/current
-__pycache__/
-.pytest_cache/
-*.py[cod]
-*.zip
