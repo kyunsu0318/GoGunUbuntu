@@ -91,3 +91,6 @@ q_xyzw = [0, 0, 0, 1]
 | STEP 47 | 두 보관 장면의 회귀 재생에 동일한 화물 상자 관측 영역 사용. 경로·차량 제어 코드는 배포 대상에서 제외 |
 
 [검증 보고서](docs/VERIFICATION.md)에 시험 결과, 재사용 범위와 미검증 항목을 기록했습니다. 소스와 설정의 라이선스는 [LICENSE](LICENSE)와 [NOTICE](NOTICE)에서 확인할 수 있습니다.
+
+## GoGunUbuntu Autonomous Driving
+LiDAR perception for the GoGunUbuntu project.
