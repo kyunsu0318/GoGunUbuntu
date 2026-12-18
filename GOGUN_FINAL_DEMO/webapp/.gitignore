@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.lock
+live_requests/
+gogun_last_route_attempt.json
+gogun_live_goal.json
+gogun_route_status.json
+dynamic_targets.json
+live_lanelet_map.json
+erp42_stop_goal_rules.json
+erp42_trial_candidates.json
+gogun_v4_dynamic_trial_review.json
+*backup*
+.env
